@@ -7,10 +7,10 @@ const root = 'https://ssdev.superagent.ru/TestApp/'
 export const environment = {
   API: {
     categories: {
-      readList: 'assets/product-categories.json',
+      readList: 'data/product-categories.json',
     },
     products: {
-      readList: 'assets/products.json',
+      readList: 'data/products.json',
     },
     root,
   },
