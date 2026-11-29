@@ -4,10 +4,10 @@ import type { Observable } from 'rxjs'
 import { map } from 'rxjs/operators'
 
 // # Internal modules
+import { backendAPI } from '~be/backend-api.const'
 import { BackendAPIService } from '~be/backend-api/backend-api.service'
 import type { PSProductForBE } from '~be/ps-products/ps-products-for-be.type'
 import type { PSProduct } from '~entities/ps-products/ps-products.type'
-import { environment } from '~environments/environment'
 import type { PSProductsServiceReadList } from '~integrator/data-access/ps-products/products-service.type'
 
 @Service()
@@ -21,7 +21,7 @@ export class PSProductsHTTPService implements PSProductsServiceReadList {
   // region ## Public API
   public readList(): Observable<readonly PSProduct[]> {
     return this.#backendAPIService
-      .get<readonly PSProductForBE[]>(environment.API.products.readList)
+      .get<readonly PSProductForBE[]>(backendAPI.products.readList)
       .pipe(map((products: readonly PSProductForBE[]): readonly PSProduct[] => products.map(convertProduct)))
   }
   // endregion ## Public API

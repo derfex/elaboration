@@ -5,7 +5,7 @@
 const root = ''
 
 export const environment = {
-  API: {
+  backendAPI: {
     categories: {
       readList: root + 'data/product-categories.json',
     },
