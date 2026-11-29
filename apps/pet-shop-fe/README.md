@@ -4,17 +4,19 @@
 
 ## User story
 
-As a buyer on a website, I want to see the entire list of products with prices, select several items and add to an order to make a purchase.
+As a buyer on a website,
+I want to see the entire list of products with prices, select several items and add to an order to make a purchase.
 There should be an option to edit the order.
 
 ## Details
 
-API:
+Backend API:
 https://ssdev.superagent.ru/TestApp/swagger/#/Values
 
 ## Acceptance criteria
 
-* [x] The page displays a table with products, columns: selected (checkbox), category (`category`), product (`name`), price (`price`).
+* [x] The page displays a table with products, columns:
+  selected (checkbox), category (`category`), product (`name`), price (`price`).
 * [x] A user can select multiple rows by checking the box in the table.
 * [x] After clicking the “Add to cart” button, the selected items are no longer displayed in the product list.
 * [x] It should be possible to select products by a specific category.
