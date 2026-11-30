@@ -4,11 +4,11 @@ import { type Observable, of } from 'rxjs'
 
 // # Internal modules
 import type { PSProduct } from '~entities/ps-products/ps-products.type'
-import { psProducts } from '~integrator/data-access/build-in/storages/pet-shop.data'
+import { psProducts } from '~integrator/data-access/generators/storages/pet-shop.data'
 import type { PSProductsServiceReadList } from '~integrator/data-access/ps-products/products-service.type'
 
 @Service()
-export class PSProductsLocalService implements PSProductsServiceReadList {
+export class PSProductsGeneratorService implements PSProductsServiceReadList {
   readonly #observable: Observable<readonly PSProduct[]> = of(psProducts)
 
   public readList(): Observable<readonly PSProduct[]> {

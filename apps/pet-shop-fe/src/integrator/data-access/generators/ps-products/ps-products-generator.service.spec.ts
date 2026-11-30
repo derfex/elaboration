@@ -1,12 +1,12 @@
 import { TestBed } from '@angular/core/testing'
 
-import { PSProductsLocalService } from './ps-products-local.service'
+import { PSProductsGeneratorService } from './ps-products-generator.service'
 
-describe('PSProductsLocalService', (): void => {
+describe('PSProductsGeneratorService', (): void => {
   beforeEach((): TestBed => TestBed.configureTestingModule({}))
 
   it('should be created', (): void => {
-    const service: PSProductsLocalService = TestBed.inject(PSProductsLocalService)
+    const service = TestBed.inject(PSProductsGeneratorService)
     expect(service).toBeTruthy()
   })
 })

@@ -1,7 +1,7 @@
 // # Internal modules
 import type { PSProduct } from '~entities/ps-products/ps-products.type'
-import { PSProductCategoriesStorage } from '~integrator/data-access/build-in/storages/ps-categories/ps-product-categories-storage'
-import { PSProductsStorage } from '~integrator/data-access/build-in/storages/ps-products/ps-products-storage'
+import { PSProductCategoriesStorage } from '~integrator/data-access/generators/storages/ps-categories/ps-product-categories-storage'
+import { PSProductsStorage } from '~integrator/data-access/generators/storages/ps-products/ps-products-storage'
 
 const psProductCategoriesStorage = new PSProductCategoriesStorage()
 {
