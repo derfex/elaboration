@@ -6,7 +6,7 @@ describe('PSCategoriesForBEService', (): void => {
   beforeEach((): TestBed => TestBed.configureTestingModule({}))
 
   it('should be created', (): void => {
-    const service: PSCategoriesForBEService = TestBed.inject(PSCategoriesForBEService)
+    const service = TestBed.inject(PSCategoriesForBEService)
     expect(service).toBeTruthy()
   })
 })
