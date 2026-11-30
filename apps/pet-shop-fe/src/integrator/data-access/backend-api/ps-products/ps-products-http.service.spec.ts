@@ -1,12 +1,12 @@
 import { TestBed } from '@angular/core/testing'
 
-import { PSProductsHTTPService } from './ps-products-http.service'
+import { PSProductsForBEService } from './ps-products-http.service'
 
-describe('PSProductsHTTPService', (): void => {
+describe('PSProductsForBEService', (): void => {
   beforeEach(() => TestBed.configureTestingModule({}))
 
   it('should be created', (): void => {
-    const service: PSProductsHTTPService = TestBed.inject(PSProductsHTTPService)
+    const service = TestBed.inject(PSProductsForBEService)
     expect(service).toBeTruthy()
   })
 })

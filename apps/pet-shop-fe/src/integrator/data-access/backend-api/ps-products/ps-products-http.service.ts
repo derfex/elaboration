@@ -11,7 +11,7 @@ import type { PSProduct } from '~entities/ps-products/ps-products.type'
 import type { PSProductsServiceReadList } from '~integrator/data-access/ps-products/products-service.type'
 
 @Service()
-export class PSProductsHTTPService implements PSProductsServiceReadList {
+export class PSProductsForBEService implements PSProductsServiceReadList {
   // region ## Properties
   // region ### Injected
   readonly #backendAPIService = inject(BackendAPIService)

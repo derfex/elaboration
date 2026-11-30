@@ -4,7 +4,7 @@ import type { Observable } from 'rxjs'
 import { map } from 'rxjs/operators'
 
 // # Internal modules
-import { PSProductsHTTPService } from '~be/ps-products/ps-products-http.service'
+import { PSProductsForBEService } from '~be/ps-products/ps-products-http.service'
 import type { PSProduct } from '~entities/ps-products/ps-products.type'
 import { PSProductsGeneratorService } from '~integrator/data-access/generators/ps-products/ps-products-generator.service'
 import type { PSProductTableItem } from '~ui/ps-products/ps-products.type'
@@ -13,18 +13,18 @@ import type { PSProductTableItem } from '~ui/ps-products/ps-products.type'
 export class PSProductsMediatorService {
   // region ## Properties
   // region ### Injected
+  readonly psProductsForBEService = inject(PSProductsForBEService)
   readonly psProductsGeneratorService = inject(PSProductsGeneratorService)
-  readonly psProductsHTTPService = inject(PSProductsHTTPService)
   // endregion ### Injected
 
-  // TODO: Create a possibility to change `#preferHTTPService`.
-  #preferHTTPService = true
+  // TODO: Create a possibility to change `#preferForBEService`.
+  #preferForBEService = true
   // endregion ## Properties
 
   // region ## Public API
   public readList(): Observable<readonly PSProductTableItem[]> {
-    if (this.#preferHTTPService) {
-      return this.#readListFromHTTPService()
+    if (this.#preferForBEService) {
+      return this.#readListFromForBEService()
     }
     return this.#readListFromGeneratorService()
   }
@@ -35,8 +35,8 @@ export class PSProductsMediatorService {
     return product
   }
 
-  #readListFromGeneratorService(): Observable<readonly PSProductTableItem[]> {
-    return this.psProductsGeneratorService
+  #readListFromForBEService(): Observable<readonly PSProductTableItem[]> {
+    return this.psProductsForBEService
       .readList()
       .pipe(
         map((products: readonly PSProduct[]): readonly PSProductTableItem[] =>
@@ -45,8 +45,8 @@ export class PSProductsMediatorService {
       )
   }
 
-  #readListFromHTTPService(): Observable<readonly PSProductTableItem[]> {
-    return this.psProductsHTTPService
+  #readListFromGeneratorService(): Observable<readonly PSProductTableItem[]> {
+    return this.psProductsGeneratorService
       .readList()
       .pipe(
         map((products: readonly PSProduct[]): readonly PSProductTableItem[] =>
