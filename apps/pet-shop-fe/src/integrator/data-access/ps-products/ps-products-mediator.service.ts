@@ -6,7 +6,7 @@ import { map } from 'rxjs/operators'
 // # Internal modules
 import { PSProductsHTTPService } from '~be/ps-products/ps-products-http.service'
 import type { PSProduct } from '~entities/ps-products/ps-products.type'
-import { PSProductsLocalService } from '~integrator/data-access/build-in/ps-products/ps-products-local.service'
+import { PSProductsLocalService } from '~integrator/data-access/generators/ps-products/ps-products-generator.service'
 import type { PSProductTableItem } from '~ui/ps-products/ps-products.type'
 
 @Service()
