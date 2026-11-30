@@ -4,7 +4,7 @@ import type { Observable } from 'rxjs'
 import { map } from 'rxjs/operators'
 
 // # Internal modules
-import { PSProductsForBEService } from '~be/ps-products/ps-products-http.service'
+import { PSProductsForBEService } from '~be/ps-products/ps-products-for-be.service'
 import type { PSProduct } from '~entities/ps-products/ps-products.type'
 import { PSProductsGeneratorService } from '~integrator/data-access/generators/ps-products/ps-products-generator.service'
 import type { PSProductTableItem } from '~ui/ps-products/ps-products.type'

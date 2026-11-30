@@ -1,6 +1,6 @@
 import { TestBed } from '@angular/core/testing'
 
-import { PSProductsForBEService } from './ps-products-http.service'
+import { PSProductsForBEService } from './ps-products-for-be.service'
 
 describe('PSProductsForBEService', (): void => {
   beforeEach(() => TestBed.configureTestingModule({}))
