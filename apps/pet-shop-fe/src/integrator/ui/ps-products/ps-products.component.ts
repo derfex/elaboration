@@ -45,10 +45,12 @@ import type { PSProductTableItem } from '~ui/ps-products/ps-products.type'
   templateUrl: './ps-products.component.html',
 })
 export class PSProductsComponent implements OnInit {
-  // region ## Properties
+  // region ## Public API
   public readonly filter = input.required<number>()
   public readonly items = input.required<readonly PSProductTableItem[]>()
+  // endregion ## Public API
 
+  // region ## Properties
   protected dataSource: MatTableDataSource<PSProductTableItem> = new MatTableDataSource<PSProductTableItem>([])
   protected selection = new SelectionModel<PSProductTableItem>(true, [])
   protected readonly tableDisplayedColumns: TableDisplayedColumns = ['action', 'number', 'name', 'category', 'price']
