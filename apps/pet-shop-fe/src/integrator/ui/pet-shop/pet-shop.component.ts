@@ -1,5 +1,5 @@
 // # External modules
-import { ChangeDetectorRef, Component, DestroyRef, inject, type OnInit } from '@angular/core'
+import { ChangeDetectorRef, Component, computed, DestroyRef, inject, type OnInit, signal } from '@angular/core'
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop'
 import { MatButton } from '@angular/material/button'
 
@@ -34,6 +34,11 @@ export class PetShopComponent implements OnInit {
   readonly #psProductsMediatorService = inject(PSProductsMediatorService)
   // endregion ### Injected
 
+  readonly #productsInListSelected = signal<readonly PSProductTableItem[]>([])
+
+  protected readonly addToCartButtonDisabled = computed<boolean>(() => !this.#productsInListSelected().length)
+  protected readonly addToCartButtonText = 'Add to cart'
+
   protected productsInList: readonly PSProductTableItem[] = []
   protected productsInCart: readonly PSProductTableItem[] = []
 
@@ -49,9 +54,13 @@ export class PetShopComponent implements OnInit {
   // endregion ## Lifecycle hooks
 
   // region ## Methods
-  protected addToCart(productsComponent: PSProductsComponent): void {
+  protected addToCartButtonClickHandler(productsComponent: PSProductsComponent): void {
     this.#psCartService.addProducts(productsComponent.selected)
     productsComponent.clearSelection()
+  }
+
+  protected productsComponentSelectionChangedHandler(selected: readonly PSProductTableItem[]): void {
+    this.#productsInListSelected.set(selected)
   }
 
   #fetchProductsToCart(): void {

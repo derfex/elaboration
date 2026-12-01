@@ -2,15 +2,15 @@
 // `ng build --prod` replaces `environment.ts` with `environment.prod.ts`.
 // The list of file replacements can be found in `angular.json`.
 
-const root = 'https://ssdev.superagent.ru/TestApp/'
+const root = ''
 
 export const environment = {
-  API: {
+  backendAPI: {
     categories: {
-      readList: 'assets/product-categories.json',
+      readList: root + 'data/product-categories.json',
     },
     products: {
-      readList: 'assets/products.json',
+      readList: root + 'data/products.json',
     },
     root,
   },

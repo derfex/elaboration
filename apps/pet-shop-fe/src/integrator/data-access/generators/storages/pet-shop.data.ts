@@ -1,7 +1,8 @@
 // # Internal modules
+import type { PSProductCategory } from '~entities/ps-product-categories/ps-product-categories.type'
 import type { PSProduct } from '~entities/ps-products/ps-products.type'
-import { PSProductCategoriesStorage } from '~integrator/data-access/data/ps-categories/ps-product-categories-storage'
-import { PSProductsStorage } from '~integrator/data-access/data/ps-products/ps-products-storage'
+import { PSProductCategoriesStorage } from '~integrator/data-access/generators/storages/ps-categories/ps-product-categories-storage'
+import { PSProductsStorage } from '~integrator/data-access/generators/storages/ps-products/ps-products-storage'
 
 const psProductCategoriesStorage = new PSProductCategoriesStorage()
 {
@@ -35,4 +36,5 @@ const psProductsStorage = new PSProductsStorage()
   })
 }
 
+export const psProductCategories: readonly PSProductCategory[] = psProductCategoriesStorage.readList()
 export const psProducts: readonly PSProduct[] = psProductsStorage.readList()

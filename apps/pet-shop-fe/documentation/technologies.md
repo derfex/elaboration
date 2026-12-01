@@ -17,6 +17,8 @@
   - `computed`
   - `effect`
   - `input`
+  - `output`
+  - `signal`
 
 - `@angular/core/rxjs-interop`
   - `takeUntilDestroyed`
@@ -30,6 +32,7 @@
 
 - `@angular/cdk/collections`
   - `SelectionModel`
+  - `type SelectionChange`
 
 ### `@angular/common`
 
@@ -57,7 +60,7 @@
 
 ### Templates
 
-- conditions: `@if`
+- conditions: `@if`, `@else`
 - cycles: `@for (… of …; track …)`, `@empty`
 
 ## CSS
@@ -99,6 +102,15 @@ Basic syntax only.
 
 - `as const`
 - `readonly`
+
+## Vite
+
+- `defineConfig`
+- `type UserConfig`
+
+## Web API
+
+- Console API
 
 # Dependencies
 

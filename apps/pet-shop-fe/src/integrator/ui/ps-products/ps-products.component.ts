@@ -1,6 +1,6 @@
 // # External modules
-import { SelectionModel } from '@angular/cdk/collections'
-import { Component, effect, input, type OnInit } from '@angular/core'
+import { type SelectionChange, SelectionModel } from '@angular/cdk/collections'
+import { Component, effect, input, type OnInit, output } from '@angular/core'
 import { MatCheckbox } from '@angular/material/checkbox'
 import { MatSort, MatSortModule, type Sort } from '@angular/material/sort'
 import {
@@ -45,10 +45,14 @@ import type { PSProductTableItem } from '~ui/ps-products/ps-products.type'
   templateUrl: './ps-products.component.html',
 })
 export class PSProductsComponent implements OnInit {
-  // region ## Properties
+  // region ## Public API
   public readonly filter = input.required<number>()
   public readonly items = input.required<readonly PSProductTableItem[]>()
 
+  protected readonly selectionChanged = output<readonly PSProductTableItem[]>()
+  // endregion ## Public API
+
+  // region ## Properties
   protected dataSource: MatTableDataSource<PSProductTableItem> = new MatTableDataSource<PSProductTableItem>([])
   protected selection = new SelectionModel<PSProductTableItem>(true, [])
   protected readonly tableDisplayedColumns: TableDisplayedColumns = ['action', 'number', 'name', 'category', 'price']
@@ -66,8 +70,8 @@ export class PSProductsComponent implements OnInit {
 
   // region ## Lifecycle hooks
   public ngOnInit(): void {
-    this.dataSource.filterPredicate = ({ category }: PSProductTableItem, filter: string): boolean =>
-      category.id === +filter
+    this.#initDataSourceFilterPredicate()
+    this.#initSelectionChangedEmission()
   }
   // endregion ## Lifecycle hooks
 
@@ -123,6 +127,7 @@ export class PSProductsComponent implements OnInit {
   }
 
   public get selected(): readonly PSProductTableItem[] {
+    // TODO: Deprecated.
     return this.selection.selected
   }
 
@@ -130,6 +135,17 @@ export class PSProductsComponent implements OnInit {
     this.selection.clear()
   }
   // endregion ### Selection
+
+  #initDataSourceFilterPredicate(): void {
+    this.dataSource.filterPredicate = ({ category }: PSProductTableItem, filter: string): boolean =>
+      category.id === +filter
+  }
+
+  #initSelectionChangedEmission(): void {
+    this.selection.changed.subscribe(({ source }: SelectionChange<PSProductTableItem>): void => {
+      this.selectionChanged.emit(source.selected)
+    })
+  }
   // endregion ## Methods
 }
 

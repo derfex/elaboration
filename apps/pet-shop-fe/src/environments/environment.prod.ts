@@ -1,7 +1,7 @@
 const root = 'https://ssdev.superagent.ru/TestApp/'
 
 export const environment = {
-  API: {
+  backendAPI: {
     categories: {
       readList: root + 'Values/GetParents',
     },

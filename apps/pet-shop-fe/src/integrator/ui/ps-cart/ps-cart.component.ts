@@ -44,12 +44,15 @@ import type { PSProductTableItem } from '~ui/ps-products/ps-products.type'
   templateUrl: './ps-cart.component.html',
 })
 export class PSCartComponent {
+  // region ## Public API
+  public readonly items = input.required<readonly PSProductTableItem[]>()
+  // endregion ## Public API
+
   // region ## Properties
   // region ### Injected
   readonly #psCartService = inject(PSCartService)
   // endregion ### Injected
 
-  public readonly items = input.required<readonly PSProductTableItem[]>()
   protected readonly dataSource = computed<MatTableDataSource<PSProductTableItem>>(
     // TODO: Do we need to clone objects within `items()`?
     () => new MatTableDataSource<PSProductTableItem>([...this.items()]),

@@ -3,13 +3,13 @@ import { inject, Service } from '@angular/core'
 import type { Observable } from 'rxjs'
 
 // # Internal modules
+import { backendAPI } from '~be/backend-api.const'
 import { BackendAPIService } from '~be/backend-api/backend-api.service'
-import type { PSProductCategoryForBE } from '~be/ps-categories/ps-categories-for-be.type'
+import type { PSProductCategoryForBE } from '~be/ps-product-categories/ps-product-categories-for-be.type'
 import type { PSProductCategory } from '~entities/ps-product-categories/ps-product-categories.type'
-import { environment } from '~environments/environment.dev'
 
 @Service()
-export class PSCategoriesForBEService {
+export class PSProductCategoriesForBEService {
   // region ## Properties
   // region ### Injected
   readonly #backendAPIService = inject(BackendAPIService)
@@ -18,7 +18,7 @@ export class PSCategoriesForBEService {
 
   // region ## Public API
   public readList(): Observable<readonly PSProductCategory[]> {
-    return this.#backendAPIService.get<readonly PSProductCategoryForBE[]>(environment.API.categories.readList)
+    return this.#backendAPIService.get<readonly PSProductCategoryForBE[]>(backendAPI.categories.readList)
   }
   // endregion ## Public API
 }
