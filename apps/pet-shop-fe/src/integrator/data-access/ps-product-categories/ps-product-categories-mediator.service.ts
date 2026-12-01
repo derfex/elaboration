@@ -6,6 +6,7 @@ import { map } from 'rxjs/operators'
 // # Internal modules
 import { PSProductCategoriesForBEService } from '~be/ps-product-categories/ps-product-categories-for-be.service'
 import type { PSProductCategory } from '~entities/ps-product-categories/ps-product-categories.type'
+import { psProductCategoriesConfiguration } from '~integrator/data-access/data-access-configuration'
 import { PSProductCategoriesGeneratorService } from '~integrator/data-access/generators/ps-product-categories/ps-product-categories-generator.service'
 import type { PSProductCategoriesServiceReadList } from '~integrator/data-access/ps-product-categories/product-categories-service.type'
 
@@ -14,7 +15,7 @@ export class PSProductCategoriesMediatorService {
   // region ## Properties
   // region ### Configuration
   // TODO: Create a possibility to change `#preferForBEService`.
-  readonly #preferForBEService = true
+  readonly #preferForBEService = psProductCategoriesConfiguration.preferForBEService
   // endregion ### Configuration
   // region ### Injected
   readonly #psProductCategoriesForBEService = inject(PSProductCategoriesForBEService)
