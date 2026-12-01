@@ -7,6 +7,7 @@ import { map } from 'rxjs/operators'
 import { PSProductsForBEService } from '~be/ps-products/ps-products-for-be.service'
 import type { PSProduct } from '~entities/ps-products/ps-products.type'
 import { PSProductsGeneratorService } from '~integrator/data-access/generators/ps-products/ps-products-generator.service'
+import type { PSProductsServiceReadList } from '~integrator/data-access/ps-products/products-service.type'
 import type { PSProductTableItem } from '~ui/ps-products/ps-products.type'
 
 @Service()
@@ -34,17 +35,15 @@ export class PSProductsMediatorService {
   }
 
   #readListFromForBEService(): Observable<readonly PSProductTableItem[]> {
-    return this.#psProductsForBEService
-      .readList()
-      .pipe(
-        map((products: readonly PSProduct[]): readonly PSProductTableItem[] =>
-          products.map(this.#convertProductToTableItem),
-        ),
-      )
+    return this.#readListFromService(this.#psProductsForBEService)
   }
 
   #readListFromGeneratorService(): Observable<readonly PSProductTableItem[]> {
-    return this.#psProductsGeneratorService
+    return this.#readListFromService(this.#psProductsGeneratorService)
+  }
+
+  #readListFromService(service: PSProductsServiceReadList): Observable<readonly PSProductTableItem[]> {
+    return service
       .readList()
       .pipe(
         map((products: readonly PSProduct[]): readonly PSProductTableItem[] =>
