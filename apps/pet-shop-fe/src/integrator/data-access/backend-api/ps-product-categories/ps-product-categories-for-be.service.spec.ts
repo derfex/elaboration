@@ -1,12 +1,12 @@
 import { TestBed } from '@angular/core/testing'
 
-import { PSCategoriesForBEService } from './ps-categories-for-be.service'
+import { PSProductCategoriesForBEService } from './ps-product-categories-for-be.service'
 
-describe('PSCategoriesForBEService', (): void => {
+describe('PSProductCategoriesForBEService', (): void => {
   beforeEach((): TestBed => TestBed.configureTestingModule({}))
 
   it('should be created', (): void => {
-    const service = TestBed.inject(PSCategoriesForBEService)
+    const service = TestBed.inject(PSProductCategoriesForBEService)
     expect(service).toBeTruthy()
   })
 })

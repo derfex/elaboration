@@ -5,11 +5,11 @@ import type { Observable } from 'rxjs'
 // # Internal modules
 import { backendAPI } from '~be/backend-api.const'
 import { BackendAPIService } from '~be/backend-api/backend-api.service'
-import type { PSProductCategoryForBE } from '~be/ps-categories/ps-categories-for-be.type'
+import type { PSProductCategoryForBE } from '~be/ps-product-categories/ps-product-categories-for-be.type'
 import type { PSProductCategory } from '~entities/ps-product-categories/ps-product-categories.type'
 
 @Service()
-export class PSCategoriesForBEService {
+export class PSProductCategoriesForBEService {
   // region ## Properties
   // region ### Injected
   readonly #backendAPIService = inject(BackendAPIService)
