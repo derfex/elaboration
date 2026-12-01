@@ -17,6 +17,8 @@
   - `computed`
   - `effect`
   - `input`
+  - `output`
+  - `signal`
 
 - `@angular/core/rxjs-interop`
   - `takeUntilDestroyed`
@@ -30,6 +32,7 @@
 
 - `@angular/cdk/collections`
   - `SelectionModel`
+  - `type SelectionChange`
 
 ### `@angular/common`
 

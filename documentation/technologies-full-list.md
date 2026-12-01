@@ -33,6 +33,7 @@ Goals:
   - `effect`
   - `input`
   - `linkedSignal`
+  - `output`
   - `signal`
   - `viewChild`
   - `type InputSignal`
@@ -50,6 +51,7 @@ Goals:
 
 - `@angular/cdk/collections`
   - `SelectionModel`
+  - `type SelectionChange`
 
 ### `@angular/common`
 

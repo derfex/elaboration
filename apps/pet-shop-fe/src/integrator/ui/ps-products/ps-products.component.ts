@@ -1,6 +1,6 @@
 // # External modules
-import { SelectionModel } from '@angular/cdk/collections'
-import { Component, effect, input, type OnInit } from '@angular/core'
+import { type SelectionChange, SelectionModel } from '@angular/cdk/collections'
+import { Component, effect, input, type OnInit, output } from '@angular/core'
 import { MatCheckbox } from '@angular/material/checkbox'
 import { MatSort, MatSortModule, type Sort } from '@angular/material/sort'
 import {
@@ -48,6 +48,8 @@ export class PSProductsComponent implements OnInit {
   // region ## Public API
   public readonly filter = input.required<number>()
   public readonly items = input.required<readonly PSProductTableItem[]>()
+
+  protected readonly selectionChanged = output<readonly PSProductTableItem[]>()
   // endregion ## Public API
 
   // region ## Properties
@@ -69,6 +71,7 @@ export class PSProductsComponent implements OnInit {
   // region ## Lifecycle hooks
   public ngOnInit(): void {
     this.#initDataSourceFilterPredicate()
+    this.#initSelectionChangedEmission()
   }
   // endregion ## Lifecycle hooks
 
@@ -124,6 +127,7 @@ export class PSProductsComponent implements OnInit {
   }
 
   public get selected(): readonly PSProductTableItem[] {
+    // TODO: Deprecated.
     return this.selection.selected
   }
 
@@ -135,6 +139,12 @@ export class PSProductsComponent implements OnInit {
   #initDataSourceFilterPredicate(): void {
     this.dataSource.filterPredicate = ({ category }: PSProductTableItem, filter: string): boolean =>
       category.id === +filter
+  }
+
+  #initSelectionChangedEmission(): void {
+    this.selection.changed.subscribe(({ source }: SelectionChange<PSProductTableItem>): void => {
+      this.selectionChanged.emit(source.selected)
+    })
   }
   // endregion ## Methods
 }

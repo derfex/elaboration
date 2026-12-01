@@ -8,6 +8,7 @@
         #productsComponent
         [items]="productsInList"
         [filter]="categoriesSelectComponent.selected"
+        (selectionChanged)="productsComponentSelectionChangedHandler($event)"
       />
     </div>
   </div>
@@ -15,7 +16,7 @@
     <button
       mat-raised-button
       color="accent"
-      [disabled]="addToCartButtonDisabled"
+      [disabled]="addToCartButtonDisabled()"
       (click)="addToCartButtonClickHandler(productsComponent)"
     >
       {{addToCartButtonText}}
