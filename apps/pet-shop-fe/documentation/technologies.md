@@ -10,11 +10,9 @@
 - `DestroyRef`
 - `Service`
 - `inject`
-- `injectAsync`
 - `provideBrowserGlobalErrorListeners`
 - `type ApplicationConfig`
 - `type OnInit`
-- `type ProviderToken`
 - Signals
   - `computed`
   - `effect`
@@ -89,10 +87,8 @@
 ## RxJS
 
 - `BehaviorSubject`
-- `from`
 - `map`
 - `of`
-- `switchMap`
 - `type Observable`
 
 ## SASS
@@ -103,7 +99,6 @@ Basic syntax only.
 
 - `as const`
 - `readonly`
-- `typeof`
 
 ## Vite
 

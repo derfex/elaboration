@@ -28,7 +28,6 @@ Goals:
 - `type ApplicationConfig`
 - `type ElementRef<…>`
 - `type OnInit`
-- `type ProviderToken`
 - Signals
   - `computed`
   - `effect`
@@ -158,7 +157,6 @@ Goals:
 - `debounceTime`
 - `delay`
 - `distinctUntilChanged`
-- `from`
 - `map`
 - `noop`
 - `of`
