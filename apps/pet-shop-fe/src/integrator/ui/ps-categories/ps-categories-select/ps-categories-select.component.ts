@@ -7,7 +7,7 @@ import { MatFormField, MatLabel } from '@angular/material/input'
 import { MatSelect } from '@angular/material/select'
 
 // # Internal modules
-import { PSCategoriesForBEService } from '~be/ps-categories/ps-categories-for-be.service'
+import { PSCategoriesForBEService } from '~be/ps-product-categories/ps-product-categories-for-be.service'
 import type { PSProductCategory } from '~entities/ps-product-categories/ps-product-categories.type'
 
 @Component({
