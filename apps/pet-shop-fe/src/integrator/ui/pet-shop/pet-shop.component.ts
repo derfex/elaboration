@@ -34,6 +34,9 @@ export class PetShopComponent implements OnInit {
   readonly #psProductsMediatorService = inject(PSProductsMediatorService)
   // endregion ### Injected
 
+  protected readonly addToCartButtonDisabled = false
+  protected readonly addToCartButtonText = 'Add to cart'
+
   protected productsInList: readonly PSProductTableItem[] = []
   protected productsInCart: readonly PSProductTableItem[] = []
 
@@ -49,7 +52,7 @@ export class PetShopComponent implements OnInit {
   // endregion ## Lifecycle hooks
 
   // region ## Methods
-  protected addToCart(productsComponent: PSProductsComponent): void {
+  protected addToCartButtonClickHandler(productsComponent: PSProductsComponent): void {
     this.#psCartService.addProducts(productsComponent.selected)
     productsComponent.clearSelection()
   }

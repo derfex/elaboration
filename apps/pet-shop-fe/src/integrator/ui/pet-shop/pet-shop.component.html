@@ -15,9 +15,10 @@
     <button
       mat-raised-button
       color="accent"
-      (click)="addToCart(productsComponent)"
+      [disabled]="addToCartButtonDisabled"
+      (click)="addToCartButtonClickHandler(productsComponent)"
     >
-      Add to cart
+      {{addToCartButtonText}}
     </button>
   </div>
   <div class="app-table-container">
