@@ -68,8 +68,7 @@ export class PSProductsComponent implements OnInit {
 
   // region ## Lifecycle hooks
   public ngOnInit(): void {
-    this.dataSource.filterPredicate = ({ category }: PSProductTableItem, filter: string): boolean =>
-      category.id === +filter
+    this.#initDataSourceFilterPredicate()
   }
   // endregion ## Lifecycle hooks
 
@@ -132,6 +131,11 @@ export class PSProductsComponent implements OnInit {
     this.selection.clear()
   }
   // endregion ### Selection
+
+  #initDataSourceFilterPredicate(): void {
+    this.dataSource.filterPredicate = ({ category }: PSProductTableItem, filter: string): boolean =>
+      category.id === +filter
+  }
   // endregion ## Methods
 }
 
