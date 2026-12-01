@@ -7,8 +7,8 @@ import { MatFormField, MatLabel } from '@angular/material/input'
 import { MatSelect } from '@angular/material/select'
 
 // # Internal modules
-import { PSProductCategoriesForBEService } from '~be/ps-product-categories/ps-product-categories-for-be.service'
 import type { PSProductCategory } from '~entities/ps-product-categories/ps-product-categories.type'
+import { PSProductCategoriesMediatorService } from '~integrator/data-access/ps-product-categories/ps-product-categories-mediator.service'
 
 @Component({
   imports: [
@@ -28,7 +28,7 @@ export class PSCategoriesSelectComponent implements OnInit {
   // region ## Properties
   // region ### Injected
   readonly #destroyRef = inject(DestroyRef)
-  readonly #psProductCategoriesForBEService = inject(PSProductCategoriesForBEService)
+  readonly #psProductCategoriesMediatorService = inject(PSProductCategoriesMediatorService)
   // endregion ### Injected
 
   protected items: readonly PSProductCategory[] = []
@@ -49,7 +49,7 @@ export class PSCategoriesSelectComponent implements OnInit {
 
   // region ## Methods
   #fetchCategories(): void {
-    this.#psProductCategoriesForBEService
+    this.#psProductCategoriesMediatorService
       .readList()
       .pipe(takeUntilDestroyed(this.#destroyRef))
       .subscribe({
