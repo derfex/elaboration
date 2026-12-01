@@ -12,21 +12,19 @@ import type { PSProductTableItem } from '~ui/ps-products/ps-products.type'
 @Service()
 export class PSProductsMediatorService {
   // region ## Properties
-  // region ### Injected
-  readonly psProductsForBEService = inject(PSProductsForBEService)
-  readonly psProductsGeneratorService = inject(PSProductsGeneratorService)
-  // endregion ### Injected
-
+  // region ### Configuration
   // TODO: Create a possibility to change `#preferForBEService`.
-  #preferForBEService = true
+  readonly #preferForBEService = true
+  // endregion ### Configuration
+  // region ### Injected
+  readonly #psProductsForBEService = inject(PSProductsForBEService)
+  readonly #psProductsGeneratorService = inject(PSProductsGeneratorService)
+  // endregion ### Injected
   // endregion ## Properties
 
   // region ## Public API
   public readList(): Observable<readonly PSProductTableItem[]> {
-    if (this.#preferForBEService) {
-      return this.#readListFromForBEService()
-    }
-    return this.#readListFromGeneratorService()
+    return this.#readListViaPreferredService()
   }
   // endregion ## Public API
 
@@ -36,7 +34,7 @@ export class PSProductsMediatorService {
   }
 
   #readListFromForBEService(): Observable<readonly PSProductTableItem[]> {
-    return this.psProductsForBEService
+    return this.#psProductsForBEService
       .readList()
       .pipe(
         map((products: readonly PSProduct[]): readonly PSProductTableItem[] =>
@@ -46,13 +44,20 @@ export class PSProductsMediatorService {
   }
 
   #readListFromGeneratorService(): Observable<readonly PSProductTableItem[]> {
-    return this.psProductsGeneratorService
+    return this.#psProductsGeneratorService
       .readList()
       .pipe(
         map((products: readonly PSProduct[]): readonly PSProductTableItem[] =>
           products.map(this.#convertProductToTableItem),
         ),
       )
+  }
+
+  #readListViaPreferredService(): Observable<readonly PSProductTableItem[]> {
+    if (this.#preferForBEService) {
+      return this.#readListFromForBEService()
+    }
+    return this.#readListFromGeneratorService()
   }
   // endregion ## Methods
 }
