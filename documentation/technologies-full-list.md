@@ -28,6 +28,7 @@ Goals:
 - `type ApplicationConfig`
 - `type ElementRef<…>`
 - `type OnInit`
+- `type ProviderToken`
 - Signals
   - `computed`
   - `effect`
@@ -94,8 +95,12 @@ Goals:
 
 ### Templates
 
-- conditions: `@if`, `@else`
-- cycles: `@for (… of …; track …)`, `@empty`
+- conditions:
+  - `@if`
+  - `@else`
+- cycles:
+  - `@for (… of …; track …)`
+  - `@empty`
 - `@defer`
 
 ## CSS
@@ -108,6 +113,7 @@ Goals:
 - `@media`
   - `@media (min-width: …)`
   - `@media (… <= width)`
+  - `@media (… < width)`, `@media (width > …)`
   - `@media (hover: hover)`
   - `@media (prefers-reduced-motion: no-preference)`
   - `@media screen`
@@ -125,11 +131,15 @@ Goals:
   - `const`, `let`.
   - Destructuring, object property shorthand.
   - ES6 classes.
-  - ES6 collections: `Map`, `Set`.
+  - ES6 collections:
+    - `Map`
+    - `Set`
   - ES6 modules.
   - Promises.
 
 ## Nest
+
+### `@nestjs/common`
 
 - `@Body`
 - `@Controller`
@@ -141,6 +151,17 @@ Goals:
 - `HttpException`
 - `HttpStatus`
 
+- `Logger`
+
+### `@nestjs/core`
+
+- `NestFactory`
+
+### `@nestjs/testing`
+
+- `Test`
+- `TestingModule`
+
 ## Node
 
 - `'node:fs/promises'`
@@ -149,6 +170,11 @@ Goals:
 - `'node:path'`
 
 - `__dirname`
+
+## Pinia
+
+- `createPinia`
+- `defineStore`
 
 ## RxJS
 
@@ -159,6 +185,7 @@ Goals:
 - `debounceTime`
 - `delay`
 - `distinctUntilChanged`
+- `from`
 - `map`
 - `noop`
 - `of`
@@ -171,7 +198,9 @@ Goals:
 
 ## SASS
 
-- conditions: `@if`, `@else`
+- conditions:
+  - `@if`
+  - `@else`
 - cycles: `@for $_i from $_a through $_b`
 - `@function`, `@return`
 - `@include`
@@ -230,9 +259,27 @@ Goals:
   - `ref`
   - `watch`
   - `watchEffect`
+  - `type ComputedRef`
 - Reactivity API: Advanced
   - `shallowRef`
   - `type ShallowRef`
+
+- `createApp`
+- `defineComponent`
+
+### Template
+
+- `<template v-if="…">…`
+- `<template v-for="… of …" :key="…">…`
+
+### `vue-router`
+
+- `RouterLink`
+- `RouterView`
+
+- `createRouter`
+- `createWebHistory`
+- `type RouteComponent`
 
 ## Web API
 
@@ -273,3 +320,5 @@ Goals:
 
 - Vite?
   - `import.meta.env.BASE_URL`
+
+- `import.meta.dirname`

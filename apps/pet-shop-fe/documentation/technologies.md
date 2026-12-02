@@ -60,8 +60,11 @@
 
 ### Templates
 
-- conditions: `@if`, `@else`
-- cycles: `@for (… of …; track …)`, `@empty`
+- conditions:
+  - `@if`
+  - `@else`
+- cycles:
+  - `@for (… of …; track …)`
 
 ## CSS
 
@@ -83,7 +86,9 @@
   - `const`, `let`.
   - Destructuring, object property shorthand.
   - ES6 classes.
-  - ES6 collections: `Map`, `Set`.
+  - ES6 collections:
+    - `Map`
+    - `Set`
   - ES6 modules.
   - Promises.
 
@@ -111,6 +116,10 @@ Basic syntax only.
 ## Web API
 
 - Console API
+
+## Unknown
+
+- `import.meta.dirname`
 
 # Dependencies
 

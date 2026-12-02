@@ -12,11 +12,14 @@
   - `const`, `let`.
   - Destructuring.
   - ES6 classes.
-  - ES6 collections: `Map`.
+  - ES6 collections:
+    - `Map`
   - ES6 modules.
   - Promises.
 
 ## Nest
+
+### `@nestjs/common`
 
 - `@Body`
 - `@Controller`
@@ -28,12 +31,25 @@
 - `HttpException`
 - `HttpStatus`
 
+- `Logger`
+
+### `@nestjs/core`
+
+- `NestFactory`
+
+### `@nestjs/testing`
+
+- `Test`
+- `TestingModule`
+
 ## Node
 
 - `'node:fs/promises'`
   - `access`
   - `constants`
 - `'node:path'`
+
+- `__dirname`
 
 ## TypeScript
 

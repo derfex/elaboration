@@ -58,21 +58,21 @@ Use the plugin's generator to create new projects.
 To generate a new application, use:
 
 ```sh
-npx nx g @nx/angular:app demo
+npx nx g @nx/angular:app apps/application_name
 ```
 
 ```sh
-npx nx g @nx/vue:app demo
+npx nx g @nx/vue:app apps/application_name
 ```
 
 To generate a new library, use:
 
 ```sh
-npx nx g @nx/angular:lib mylib
+npx nx g @nx/angular:lib libs/library_name
 ```
 
 ```sh
-npx nx g @nx/vue:lib mylib
+npx nx g @nx/vue:lib libs/library_name
 ```
 
 You can use `npx nx list` to get a list of installed plugins.

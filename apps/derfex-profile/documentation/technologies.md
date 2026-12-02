@@ -63,8 +63,12 @@
 
 ### Templates
 
-- conditions: `@if`
-- cycles: `@for (… of …; track …)`, `@empty`
+- conditions:
+  - `@if`
+  - `@else`
+- cycles:
+  - `@for (… of …; track …)`
+  - `@empty`
 
 ## CSS
 
@@ -87,7 +91,9 @@
   - `const`, `let`.
   - Destructuring, object property shorthand.
   - ES6 classes.
-  - ES6 collections: `Map`, `Set`.
+  - ES6 collections:
+    - `Map`
+    - `Set`
   - ES6 modules.
   - Promises.
 
@@ -111,7 +117,9 @@
 
 ## SASS
 
-- conditions: `@if`, `@else`
+- conditions:
+  - `@if`
+  - `@else`
 - cycles: `@for $_i from $_a through $_b`
 - `@function`, `@return`
 - `@include`
@@ -143,6 +151,10 @@
   - `MediaQueryListEvent`
 - Console API
 - Web Storage API
+
+## Unknown
+
+- `import.meta.dirname`
 
 # Dependencies
 

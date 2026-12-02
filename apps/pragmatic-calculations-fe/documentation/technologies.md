@@ -25,12 +25,15 @@
   - Arrow functions.
   - `const`, `let`.
   - Destructuring, object property shorthand.
-  - ES6 collections: `Map`.
+  - ES6 collections:
+    - `Map`
   - ES6 modules.
   - Promises.
 
 ## SASS
 
+- conditions:
+  - `@if`
 - `@include`
 - `@mixin`
 - `@use`
@@ -84,6 +87,23 @@
   - `shallowRef`
   - `type ShallowRef`
 
+- `createApp`
+- `defineComponent`
+
+### Template
+
+- `<template v-if="…">…`
+- `<template v-for="… of …" :key="…">…`
+
+### `vue-router`
+
+- `RouterLink`
+- `RouterView`
+
+- `createRouter`
+- `createWebHistory`
+- `type RouteComponent`
+
 ## Web API
 
 - Console API
@@ -93,6 +113,8 @@
 
 - Vite?
   - `import.meta.env.BASE_URL`
+
+- `import.meta.dirname`
 
 # Dependencies
 
