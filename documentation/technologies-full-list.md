@@ -96,8 +96,8 @@ Goals:
 ### Templates
 
 - conditions:
-    - `@if`
-    - `@else`
+  - `@if`
+  - `@else`
 - cycles:
   - `@for (… of …; track …)`
   - `@empty`
