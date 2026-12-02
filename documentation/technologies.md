@@ -89,8 +89,8 @@ Goals:
 ### Templates
 
 - conditions:
-    - `@if`
-    - `@else`
+  - `@if`
+  - `@else`
 - cycles:
   - `@for (… of …; track …)`
   - `@empty`
@@ -106,6 +106,7 @@ Goals:
 - `@media`
   - `@media (min-width: …)`
   - `@media (… <= width)`
+  - `@media (… < width)`, `@media (width > …)`
   - `@media (hover: hover)`
   - `@media (prefers-reduced-motion: no-preference)`
   - `@media screen`

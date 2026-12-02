@@ -45,6 +45,14 @@
 - `provideRouter`
 - `type Route`
 
+### Templates
+
+- conditions:
+  - `@if`
+- cycles:
+  - `@for (… of …; track …)`
+- `@defer`
+
 ## CSS
 
 - CSS flexible box layout
@@ -52,6 +60,9 @@
 - CSS Houdini
   - Custom Properties & Values
 - `@media`
+  - `@media (… <= width)`
+  - `@media (… < width)`, `@media (width > …)`
+  - `@media (hover: hover)`
 
 ## ECMAScript
 
@@ -79,6 +90,8 @@
 
 ## SASS
 
+- conditions:
+  - `@if`
 - `@include`
 - `@mixin`
 - `@use`
@@ -86,9 +99,25 @@
 ## TypeScript
 
 - `as const`
-- `asserts value is Type`
+- `asserts` (`asserts value is Type`)
+- `extends` (`<Type extends …>`)
 - `readonly`
 - `satisfies`
+
+- `ReadonlyMap<…, …>`
+
+## Vite
+
+- `defineConfig`
+- `type UserConfig`
+
+## Web API
+
+- Console API
+
+## Unknown
+
+- `import.meta.dirname`
 
 # Dependencies
 
