@@ -1,6 +1,6 @@
 import { type ComponentFixture, TestBed } from '@angular/core/testing'
+import { NxWelcomeComponent } from '~integrator/angular-example/nx-welcome/nx-welcome.component'
 import { AppComponent } from './app.component'
-import { NxWelcomeComponent } from './nx-welcome.component'
 
 describe('AppComponent', (): void => {
   beforeEach(async (): Promise<void> => {

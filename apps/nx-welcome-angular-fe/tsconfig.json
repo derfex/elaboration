@@ -13,6 +13,9 @@
     "noImplicitOverride": true,
     "noImplicitReturns": true,
     "noPropertyAccessFromIndexSignature": true,
+    "paths": {
+      "~integrator/*": ["./src/integrator/*"]
+    },
     "strict": true,
     "target": "es2022"
   },
