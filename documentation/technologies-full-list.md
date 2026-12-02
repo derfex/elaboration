@@ -252,8 +252,8 @@ Goals:
 
 ### `vue-router`
 
-- `<RouterLink>…</RouterLink>`
-- `<RouterView … />`
+- `RouterLink`
+- `RouterView`
 
 - `createRouter`
 - `createWebHistory`
