@@ -117,7 +117,9 @@
 
 ## SASS
 
-- conditions: `@if`, `@else`
+- conditions:
+  - `@if`
+  - `@else`
 - cycles: `@for $_i from $_a through $_b`
 - `@function`, `@return`
 - `@include`
@@ -149,6 +151,10 @@
   - `MediaQueryListEvent`
 - Console API
 - Web Storage API
+
+## Unknown
+
+- `import.meta.dirname`
 
 # Dependencies
 
