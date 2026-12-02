@@ -25,7 +25,8 @@
   - Arrow functions.
   - `const`, `let`.
   - Destructuring, object property shorthand.
-  - ES6 collections: `Map`.
+  - ES6 collections:
+    - `Map`
   - ES6 modules.
   - Promises.
 

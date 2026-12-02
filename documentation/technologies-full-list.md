@@ -126,7 +126,9 @@ Goals:
   - `const`, `let`.
   - Destructuring, object property shorthand.
   - ES6 classes.
-  - ES6 collections: `Map`, `Set`.
+  - ES6 collections:
+    - `Map`
+    - `Set`
   - ES6 modules.
   - Promises.
 

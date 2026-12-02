@@ -64,7 +64,8 @@
   - Arrow functions.
   - `const`, `let`.
   - ES6 classes.
-  - ES6 collections: `Map`.
+  - ES6 collections:
+    - `Map`
   - ES6 modules.
   - Promises.
 
