@@ -150,6 +150,11 @@ Goals:
 
 - `__dirname`
 
+## Pinia
+
+- `createPinia`
+- `defineStore`
+
 ## RxJS
 
 - `BehaviorSubject`
@@ -230,9 +235,27 @@ Goals:
   - `ref`
   - `watch`
   - `watchEffect`
+  - `type ComputedRef`
 - Reactivity API: Advanced
   - `shallowRef`
   - `type ShallowRef`
+
+- `createApp`
+- `defineComponent`
+
+### Template
+
+- `<template v-if="…">…`
+- `<template v-for="… of …" :key="…">…`
+
+### `vue-router`
+
+- `<RouterLink>…</RouterLink>`
+- `<RouterView … />`
+
+- `createRouter`
+- `createWebHistory`
+- `type RouteComponent`
 
 ## Web API
 
@@ -273,3 +296,5 @@ Goals:
 
 - Vite?
   - `import.meta.env.BASE_URL`
+
+- `import.meta.dirname`

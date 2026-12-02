@@ -1,17 +1,31 @@
 # Vehicles registry front-end. Technologies
 
+## CSS
+
+- CSS flexible box layout
+- CSS Houdini
+  - Custom Properties & Values
+
 ## ECMAScript
 
+- ECMAScript 2018
+  - Spread operator.
 - ECMAScript 2017
   - `async`, `await`.
   - Trailing commas.
 - ECMAScript 2015 (6)
   - Arrow functions.
   - `const`, `let`.
+  - Destructuring, object property shorthand.
   - ES6 classes.
   - ES6 collections: `Map`.
   - ES6 modules.
   - Promises.
+
+## Pinia
+
+- `createPinia`
+- `defineStore`
 
 ## SASS
 
@@ -24,12 +38,25 @@
 - `asserts` (`asserts value is Type`)
 - `readonly`
 - `satisfies`
+- `typeof`
+
+- `ReadonlyMap<…, …>`
+- `ReturnType<…>`
 
 - `declare module …`
 
 ## Vite
 
+- `defineConfig`
+- `type UserConfig`
+
 - `import.meta.env.VITE_*`
+
+## Vitest
+
+- `describe`
+- `expect`
+- `it`
 
 ## Vue
 
@@ -45,8 +72,37 @@
 - Reactivity API: Core
   - `computed`
   - `watch`
+  - `type ComputedRef`
 - Reactivity API: Advanced
   - `shallowRef`
+
+- `createApp`
+- `defineComponent`
+
+### Template
+
+- `<template v-if="…">…`
+- `<template v-for="… of …" :key="…">…`
+
+### `vue-router`
+
+- `<RouterLink>…</RouterLink>`
+- `<RouterView … />`
+
+- `createRouter`
+- `createWebHistory`
+- `type RouteComponent`
+
+## Web API
+
+- Console API
+
+## Unknown
+
+- Vite?
+  - `import.meta.env.BASE_URL`
+
+- `import.meta.dirname`
 
 # Dependencies
 
