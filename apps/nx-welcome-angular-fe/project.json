@@ -1,72 +1,66 @@
 {
-  "name": "nx-welcome-angular-fe",
   "$schema": "../../node_modules/nx/schemas/project-schema.json",
-  "projectType": "application",
+  "name": "nx-welcome-angular-fe",
   "prefix": "app",
+  "projectType": "application",
   "sourceRoot": "apps/nx-welcome-angular-fe/src",
   "tags": [],
   "targets": {
     "build": {
-      "executor": "@angular/build:application",
-      "outputs": ["{options.outputPath}"],
+      "configurations": {
+        "development": {
+          "extractLicenses": false,
+          "optimization": false,
+          "sourceMap": true
+        },
+        "production": {
+          "budgets": [
+            {
+              "maximumError": "1mb",
+              "maximumWarning": "500kb",
+              "type": "initial"
+            },
+            {
+              "maximumError": "8kb",
+              "maximumWarning": "4kb",
+              "type": "anyComponentStyle"
+            }
+          ],
+          "outputHashing": "all"
+        }
+      },
       "defaultConfiguration": "production",
+      "executor": "@angular/build:application",
       "options": {
-        "outputPath": "dist/apps/nx-welcome-angular-fe",
-        "browser": "apps/nx-welcome-angular-fe/src/main.ts",
-        "tsConfig": "apps/nx-welcome-angular-fe/tsconfig.app.json",
-        "inlineStyleLanguage": "sass",
         "assets": [
           {
             "glob": "**/*",
             "input": "apps/nx-welcome-angular-fe/public"
           }
         ],
-        "styles": ["apps/nx-welcome-angular-fe/src/styles.sass"]
+        "browser": "apps/nx-welcome-angular-fe/src/main.ts",
+        "inlineStyleLanguage": "sass",
+        "outputPath": "dist/apps/nx-welcome-angular-fe",
+        "styles": ["apps/nx-welcome-angular-fe/src/styles.sass"],
+        "tsConfig": "apps/nx-welcome-angular-fe/tsconfig.app.json"
       },
-      "configurations": {
-        "production": {
-          "budgets": [
-            {
-              "type": "initial",
-              "maximumWarning": "500kb",
-              "maximumError": "1mb"
-            },
-            {
-              "type": "anyComponentStyle",
-              "maximumWarning": "4kb",
-              "maximumError": "8kb"
-            }
-          ],
-          "outputHashing": "all"
-        },
-        "development": {
-          "optimization": false,
-          "extractLicenses": false,
-          "sourceMap": true
-        }
-      }
-    },
-    "serve": {
-      "continuous": true,
-      "executor": "@angular/build:dev-server",
-      "defaultConfiguration": "development",
-      "configurations": {
-        "production": {
-          "buildTarget": "nx-welcome-angular-fe:build:production"
-        },
-        "development": {
-          "buildTarget": "nx-welcome-angular-fe:build:development"
-        }
-      }
+      "outputs": ["{options.outputPath}"]
     },
     "lint": {
       "executor": "@nx/eslint:lint"
     },
-    "test": {
-      "executor": "@angular/build:unit-test",
-      "options": {
-        "watch": false
-      }
+    "serve": {
+      "configurations": {
+        "development": {
+          "buildTarget": "nx-welcome-angular-fe:build:development"
+        },
+        "production": {
+          "buildTarget": "nx-welcome-angular-fe:build:production"
+        }
+      },
+      "continuous": true,
+      "defaultConfiguration": "development",
+      "executor": "@angular/build:dev-server"
     },
     "serve-static": {
       "continuous": true,
@@ -74,8 +68,14 @@
       "options": {
         "buildTarget": "nx-welcome-angular-fe:build",
         "port": 4200,
-        "staticFilePath": "dist/apps/nx-welcome-angular-fe/browser",
-        "spa": true
+        "spa": true,
+        "staticFilePath": "dist/apps/nx-welcome-angular-fe/browser"
+      }
+    },
+    "test": {
+      "executor": "@angular/build:unit-test",
+      "options": {
+        "watch": false
       }
     }
   }

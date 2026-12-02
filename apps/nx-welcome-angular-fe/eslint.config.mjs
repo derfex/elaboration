@@ -1,27 +1,27 @@
-import nx from '@nx/eslint-plugin'
+import esLintNXPlugin from '@nx/eslint-plugin'
 import baseConfig from '../../eslint.config.mjs'
 
 export default [
-  ...nx.configs['flat/angular'],
-  ...nx.configs['flat/angular-template'],
+  ...esLintNXPlugin.configs['flat/angular'],
+  ...esLintNXPlugin.configs['flat/angular-template'],
   ...baseConfig,
   {
     files: ['**/*.ts'],
     rules: {
-      '@angular-eslint/directive-selector': [
-        'error',
-        {
-          type: 'attribute',
-          prefix: 'app',
-          style: 'camelCase',
-        },
-      ],
       '@angular-eslint/component-selector': [
         'error',
         {
-          type: 'element',
           prefix: 'app',
           style: 'kebab-case',
+          type: 'element',
+        },
+      ],
+      '@angular-eslint/directive-selector': [
+        'error',
+        {
+          prefix: 'app',
+          style: 'camelCase',
+          type: 'attribute',
         },
       ],
     },
