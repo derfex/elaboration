@@ -131,6 +131,8 @@ Goals:
 
 ## Nest
 
+### `@nestjs/common`
+
 - `@Body`
 - `@Controller`
 - `@Get`
@@ -140,6 +142,17 @@ Goals:
 
 - `HttpException`
 - `HttpStatus`
+
+- `Logger`
+
+### `@nestjs/core`
+
+- `NestFactory`
+
+### `@nestjs/testing`
+
+- `Test`
+- `TestingModule`
 
 ## Node
 

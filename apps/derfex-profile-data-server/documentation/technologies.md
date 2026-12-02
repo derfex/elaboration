@@ -19,6 +19,8 @@
 
 ## Nest
 
+### `@nestjs/common`
+
 - `@Body`
 - `@Controller`
 - `@Get`
@@ -29,12 +31,25 @@
 - `HttpException`
 - `HttpStatus`
 
+- `Logger`
+
+### `@nestjs/core`
+
+- `NestFactory`
+
+### `@nestjs/testing`
+
+- `Test`
+- `TestingModule`
+
 ## Node
 
 - `'node:fs/promises'`
   - `access`
   - `constants`
 - `'node:path'`
+
+- `__dirname`
 
 ## TypeScript
 
