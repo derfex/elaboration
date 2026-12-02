@@ -3,7 +3,12 @@ import { RouterModule } from '@angular/router'
 import { NxWelcomeComponent } from './nx-welcome.component'
 
 @Component({
-  imports: [NxWelcomeComponent, RouterModule],
+  imports: [
+    RouterModule,
+
+    // Provided by the app.
+    NxWelcomeComponent,
+  ],
   selector: 'app-root',
   styleUrl: './app.component.sass',
   templateUrl: './app.component.html',
