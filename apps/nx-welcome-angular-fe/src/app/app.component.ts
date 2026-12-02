@@ -5,8 +5,8 @@ import { NxWelcomeComponent } from './nx-welcome.component'
 @Component({
   imports: [NxWelcomeComponent, RouterModule],
   selector: 'app-root',
-  templateUrl: './app.component.html',
   styleUrl: './app.component.sass',
+  templateUrl: './app.component.html',
 })
 export class AppComponent {
   protected title = 'nx-welcome-angular-fe'
