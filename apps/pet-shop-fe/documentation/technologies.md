@@ -60,8 +60,11 @@
 
 ### Templates
 
-- conditions: `@if`, `@else`
-- cycles: `@for (… of …; track …)`, `@empty`
+- conditions:
+    - `@if`
+    - `@else`
+- cycles:
+  - `@for (… of …; track …)`
 
 ## CSS
 
