@@ -61,8 +61,8 @@
 ### Templates
 
 - conditions:
-    - `@if`
-    - `@else`
+  - `@if`
+  - `@else`
 - cycles:
   - `@for (… of …; track …)`
 
@@ -116,6 +116,10 @@ Basic syntax only.
 ## Web API
 
 - Console API
+
+## Unknown
+
+- `import.meta.dirname`
 
 # Dependencies
 
