@@ -188,6 +188,10 @@ Used directly by the applications:
 - [`pet-shop-fe`](../apps/pet-shop-fe)
 - [`web-invitation`](../apps/web-invitation)
 
+### `@analogjs/vitest-angular`
+
+Unused.
+
 ### `@angular-devkit/core`
 
 ### `@angular-devkit/schematics`
