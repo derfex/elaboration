@@ -9,5 +9,5 @@ import { NxWelcomeComponent } from './nx-welcome.component'
   templateUrl: './app.component.html',
 })
 export class AppComponent {
-  protected title = 'nx-welcome-angular-fe'
+  protected readonly title = 'nx-welcome-angular-fe'
 }
