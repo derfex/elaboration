@@ -71,12 +71,6 @@
         "spa": true,
         "staticFilePath": "dist/apps/nx-welcome-angular-fe/browser"
       }
-    },
-    "test": {
-      "executor": "@angular/build:unit-test",
-      "options": {
-        "watch": false
-      }
     }
   }
 }
