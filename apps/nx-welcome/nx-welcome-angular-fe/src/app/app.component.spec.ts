@@ -1,5 +1,5 @@
 import { type ComponentFixture, TestBed } from '@angular/core/testing'
-import { describe, expect, it } from 'vitest'
+import { beforeEach, describe, expect, it } from 'vitest'
 import { NxWelcomeComponent } from '~integrator/angular-example/nx-welcome/nx-welcome.component'
 import { AppComponent } from './app.component'
 

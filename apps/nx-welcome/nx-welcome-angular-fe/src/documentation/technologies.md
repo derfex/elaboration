@@ -63,6 +63,7 @@
 
 ## Vitest
 
+- `beforeEach`
 - `describe`
 - `expect`
 - `it`
