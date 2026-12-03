@@ -28,11 +28,11 @@
 - `RouterModule`
 - `provideRouter`
 - `type Route`
+
 ## CSS
 
 - CSS flexible box layout
 - CSS grid layout
-  - Custom Properties & Values
 - `@media`
   - `@media (min-width: …)`
   - `@media screen`
@@ -80,17 +80,18 @@
 
 ## Dependencies
 
-- @angular/common
-- @angular/compiler
-- @angular/core
-- @angular/platform-browser
-- @angular/router
+- `@angular/common`
+- `@angular/compiler`
+- `@angular/core`
+- `@angular/platform-browser`
+- `@angular/router`
 
 ## Dev dependencies
 
-- @nx/eslint-plugin
-- @playwright/test
-- sass
-- typescript
-- vite
-- vitest
+- `@analogjs/vite-plugin-angular`
+- `@analogjs/vitest-angular/setup-snapshots`
+- `@analogjs/vitest-angular/setup-testbed`
+- `@angular/core/testing`
+- `@nx/eslint-plugin`
+- `vite`
+- `vitest`
