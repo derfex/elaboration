@@ -6,4 +6,4 @@ It has no value.
 
 ## Launch
 
-To serve the application run `nx run nx-welcome-fe-vue:serve`.
+To serve the application run `nx run nx-welcome-vue-fe:serve`.
