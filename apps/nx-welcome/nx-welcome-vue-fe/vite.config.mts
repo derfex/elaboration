@@ -22,9 +22,7 @@ export default defineConfig(
       outDir: '../../../dist/apps/nx-welcome/nx-welcome-vue-fe',
       reportCompressedSize: true,
     },
-    plugins: [
-      viteVuePlugin(),
-    ],
+    plugins: [viteVuePlugin()],
     // Uncomment this if you are using workers.
     // worker: {
     //   plugins: () => [nxViteTsPaths()],
