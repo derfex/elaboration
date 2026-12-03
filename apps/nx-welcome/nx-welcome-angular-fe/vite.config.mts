@@ -5,10 +5,8 @@ import { defineConfig, type UserConfig } from 'vite'
 // https://vitejs.dev/config
 export default defineConfig(
   (): UserConfig => ({
-    cacheDir: '../../node_modules/.vite/apps/nx-welcome-angular-fe',
-    plugins: [
-      viteAngularPlugin(),
-    ],
+    cacheDir: '../../../node_modules/.vite/apps/nx-welcome/nx-welcome-angular-fe',
+    plugins: [viteAngularPlugin()],
     // Uncomment this if you are using workers.
     // worker: {
     //   plugins: () => [nxViteTsPaths()],
@@ -29,7 +27,7 @@ export default defineConfig(
     test: {
       coverage: {
         provider: 'v8' as const,
-        reportsDirectory: '../../coverage/apps/nx-welcome-angular-fe',
+        reportsDirectory: '../../../coverage/apps/nx-welcome/nx-welcome-angular-fe',
       },
       environment: 'jsdom',
       globals: true,

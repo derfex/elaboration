@@ -1,5 +1,5 @@
 import esLintNXPlugin from '@nx/eslint-plugin'
-import baseConfig from '../../eslint.config.mjs'
+import baseConfig from '../../../eslint.config.mjs'
 
 export default [
   ...esLintNXPlugin.configs['flat/angular'],

@@ -1,9 +1,9 @@
 {
-  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
   "name": "nx-welcome-angular-fe",
   "prefix": "app",
   "projectType": "application",
-  "sourceRoot": "apps/nx-welcome-angular-fe/src",
+  "sourceRoot": "apps/nx-welcome/nx-welcome-angular-fe/src",
   "tags": [],
   "targets": {
     "build": {
@@ -35,14 +35,14 @@
         "assets": [
           {
             "glob": "**/*",
-            "input": "apps/nx-welcome-angular-fe/public"
+            "input": "apps/nx-welcome/nx-welcome-angular-fe/public"
           }
         ],
-        "browser": "apps/nx-welcome-angular-fe/src/main.ts",
+        "browser": "apps/nx-welcome/nx-welcome-angular-fe/src/main.ts",
         "inlineStyleLanguage": "sass",
-        "outputPath": "dist/apps/nx-welcome-angular-fe",
-        "styles": ["apps/nx-welcome-angular-fe/src/styles.sass"],
-        "tsConfig": "apps/nx-welcome-angular-fe/tsconfig.app.json"
+        "outputPath": "dist/apps/nx-welcome/nx-welcome-angular-fe",
+        "styles": ["apps/nx-welcome/nx-welcome-angular-fe/src/styles.sass"],
+        "tsConfig": "apps/nx-welcome/nx-welcome-angular-fe/tsconfig.app.json"
       },
       "outputs": ["{options.outputPath}"]
     },
@@ -69,7 +69,7 @@
         "buildTarget": "nx-welcome-angular-fe:build",
         "port": 4200,
         "spa": true,
-        "staticFilePath": "dist/apps/nx-welcome-angular-fe/browser"
+        "staticFilePath": "dist/apps/nx-welcome/nx-welcome-angular-fe/browser"
       }
     }
   }
