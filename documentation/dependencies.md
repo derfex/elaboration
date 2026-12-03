@@ -190,7 +190,8 @@ Used directly by the applications:
 
 ### `@analogjs/vitest-angular`
 
-Unused.
+Used directly by the applications:
+- [`nx-welcome-angular-fe`](../apps/nx-welcome/nx-welcome-angular-fe)
 
 ### `@angular-devkit/core`
 
