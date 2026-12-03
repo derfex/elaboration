@@ -1,6 +1,15 @@
-import { expect, test } from '@playwright/test'
+import {
+  expect,
+  type PlaywrightTestArgs,
+  type PlaywrightTestOptions,
+  type PlaywrightWorkerArgs,
+  type PlaywrightWorkerOptions,
+  test,
+} from '@playwright/test'
 
-test('has title', async ({ page }): Promise<void> => {
+test('has title', async ({
+  page,
+}: PlaywrightTestArgs & PlaywrightTestOptions & PlaywrightWorkerArgs & PlaywrightWorkerOptions): Promise<void> => {
   await page.goto('/')
 
   // Expect `<h1>` to contain a substring.
