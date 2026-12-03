@@ -27,7 +27,7 @@ Goals:
 - `Renderer2`
 - `Service`
 - `ViewChild`
-- `ViewEncapsulation`
+- `ViewEncapsulation` // Not recommended.
 - `injectAsync`
 - `inject`
 - `provideBrowserGlobalErrorListeners`
@@ -178,10 +178,34 @@ Goals:
 
 - `__dirname`
 
+## Nx
+
+### `@nx/devkit`
+
+- `workspaceRoot`
+
+### `@nx/playwright/preset`
+
+- `nxE2EPreset`
+
 ## Pinia
 
 - `createPinia`
 - `defineStore`
+
+## Playwright
+
+### `@playwright/test`
+
+- `expect`
+- `test`
+- `type PlaywrightTestArgs`
+- `type PlaywrightTestOptions`
+- `type PlaywrightWorkerArgs`
+- `type PlaywrightWorkerOptions`
+
+- `defineConfig`
+- `devices`
 
 ## RxJS
 
