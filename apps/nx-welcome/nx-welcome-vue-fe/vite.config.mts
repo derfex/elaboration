@@ -46,7 +46,7 @@ export default defineConfig(
         reportsDirectory: '../../../coverage/apps/nx-welcome/nx-welcome-vue-fe',
       },
       environment: 'jsdom',
-      globals: true,
+      globals: false, // explicitly import `vitest`
       include: ['{src,tests}/**/*.{test,spec}.{js,mjs,cjs,ts,mts,cts,jsx,tsx}'],
       name: 'nx-welcome-vue-fe',
       reporters: ['default'],
