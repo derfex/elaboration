@@ -199,12 +199,10 @@ Used directly by the applications:
 
 ### `@angular/build`
 
-Used directly by the applications:
+Used directly by the applications (`project.json` only):
 - [`derfex-profile`](../apps/derfex-profile)
-- [`nx-welcome-vue`](../apps/nx-welcome-vue)
+- [`nx-welcome-angular-fe`](../apps/nx-welcome/nx-welcome-angular-fe)
 - [`pet-shop-fe`](../apps/pet-shop-fe)
-- [`pragmatic-calculations-fe`](../apps/pragmatic-calculations-fe)
-- [`vehicles-registry-fe`](../apps/vehicles-registry-fe)
 - [`web-invitation`](../apps/web-invitation)
 
 ### `@angular/cli`
