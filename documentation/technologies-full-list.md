@@ -27,8 +27,9 @@ Goals:
 - `Renderer2`
 - `Service`
 - `ViewChild`
-- `inject`
+- `ViewEncapsulation`
 - `injectAsync`
+- `inject`
 - `provideBrowserGlobalErrorListeners`
 - `provideZonelessChangeDetection` // It is not necessary in @Angular@21+.
 - `type ApplicationConfig`

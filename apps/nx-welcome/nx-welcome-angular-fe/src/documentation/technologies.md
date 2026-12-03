@@ -11,6 +11,7 @@
 ### `@angular/core`
 
 - `Component`
+- `ViewEncapsulation`
 - `provideBrowserGlobalErrorListeners`
 - `type ApplicationConfig`
 
