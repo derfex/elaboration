@@ -1,8 +1,17 @@
-import { expect, test } from '@playwright/test'
+import {
+  expect,
+  type PlaywrightTestArgs,
+  type PlaywrightTestOptions,
+  type PlaywrightWorkerArgs,
+  type PlaywrightWorkerOptions,
+  test,
+} from '@playwright/test'
 
-test('has title', async ({ page }) => {
-  await page.goto('/nx-welcome')
+test('has `<app-pet-shop/>`', async ({
+  page,
+}: PlaywrightTestArgs & PlaywrightTestOptions & PlaywrightWorkerArgs & PlaywrightWorkerOptions): Promise<void> => {
+  await page.goto('')
 
-  // Expect `h1` to contain a substring.
-  expect(await page.locator('h1').innerText()).toContain('Welcome')
+  // Expect `<app-pet-shop/>` is exists.
+  expect(await page.locator('app-pet-shop').isEnabled()).toBeDefined()
 })
