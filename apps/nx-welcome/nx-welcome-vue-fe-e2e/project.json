@@ -1,5 +1,5 @@
 {
-  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
   "implicitDependencies": ["nx-welcome-vue-fe"],
   "name": "nx-welcome-vue-fe-e2e",
   "projectType": "application",
