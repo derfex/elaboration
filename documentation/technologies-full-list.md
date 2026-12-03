@@ -4,6 +4,12 @@ Goals:
 - Have a list of technologies that can be used.
 - Identify outdated technologies that should be avoided.
 
+## Analog
+
+### `@analogjs/vitest-angular/setup-testbed`
+
+- `setupTestBed`
+
 ## Angular
 
 ### `@angular/core`
@@ -21,8 +27,9 @@ Goals:
 - `Renderer2`
 - `Service`
 - `ViewChild`
-- `inject`
+- `ViewEncapsulation`
 - `injectAsync`
+- `inject`
 - `provideBrowserGlobalErrorListeners`
 - `provideZonelessChangeDetection` // It is not necessary in @Angular@21+.
 - `type ApplicationConfig`

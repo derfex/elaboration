@@ -1,0 +1,76 @@
+{
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "name": "nx-welcome-angular-fe",
+  "prefix": "app",
+  "projectType": "application",
+  "sourceRoot": "apps/nx-welcome/nx-welcome-angular-fe/src",
+  "tags": [],
+  "targets": {
+    "build": {
+      "configurations": {
+        "development": {
+          "extractLicenses": false,
+          "optimization": false,
+          "sourceMap": true
+        },
+        "production": {
+          "budgets": [
+            {
+              "maximumError": "1mb",
+              "maximumWarning": "500kb",
+              "type": "initial"
+            },
+            {
+              "maximumError": "8kb",
+              "maximumWarning": "4kb",
+              "type": "anyComponentStyle"
+            }
+          ],
+          "outputHashing": "all"
+        }
+      },
+      "defaultConfiguration": "production",
+      "executor": "@angular/build:application",
+      "options": {
+        "assets": [
+          {
+            "glob": "**/*",
+            "input": "apps/nx-welcome/nx-welcome-angular-fe/public"
+          }
+        ],
+        "browser": "apps/nx-welcome/nx-welcome-angular-fe/src/main.ts",
+        "inlineStyleLanguage": "sass",
+        "outputPath": "dist/apps/nx-welcome/nx-welcome-angular-fe",
+        "styles": ["apps/nx-welcome/nx-welcome-angular-fe/src/styles.sass"],
+        "tsConfig": "apps/nx-welcome/nx-welcome-angular-fe/tsconfig.app.json"
+      },
+      "outputs": ["{options.outputPath}"]
+    },
+    "lint": {
+      "executor": "@nx/eslint:lint"
+    },
+    "serve": {
+      "configurations": {
+        "development": {
+          "buildTarget": "nx-welcome-angular-fe:build:development"
+        },
+        "production": {
+          "buildTarget": "nx-welcome-angular-fe:build:production"
+        }
+      },
+      "continuous": true,
+      "defaultConfiguration": "development",
+      "executor": "@angular/build:dev-server"
+    },
+    "serve-static": {
+      "continuous": true,
+      "executor": "@nx/web:file-server",
+      "options": {
+        "buildTarget": "nx-welcome-angular-fe:build",
+        "port": 4200,
+        "spa": true,
+        "staticFilePath": "dist/apps/nx-welcome/nx-welcome-angular-fe/browser"
+      }
+    }
+  }
+}

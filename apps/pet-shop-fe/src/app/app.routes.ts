@@ -6,10 +6,4 @@ export const appRoutes: Routes = [
     path: '',
     title: 'Pet-shop | Elaboration. Angular',
   },
-  {
-    loadComponent: () =>
-      import('~pages/nx-welcome-page/nx-welcome-page.component').then((c) => c.NxWelcomePageComponent),
-    path: 'nx-welcome',
-    title: 'NX welcome | Elaboration. Angular',
-  },
 ]

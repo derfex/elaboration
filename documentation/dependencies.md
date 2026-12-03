@@ -188,6 +188,11 @@ Used directly by the applications:
 - [`pet-shop-fe`](../apps/pet-shop-fe)
 - [`web-invitation`](../apps/web-invitation)
 
+### `@analogjs/vitest-angular`
+
+Used directly by the applications:
+- [`nx-welcome-angular-fe`](../apps/nx-welcome/nx-welcome-angular-fe)
+
 ### `@angular-devkit/core`
 
 ### `@angular-devkit/schematics`

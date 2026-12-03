@@ -4,11 +4,16 @@ Goals:
 - Track the technologies being used.
 - Identify outdated technologies that should be replaced.
 
+## Analog
+
+### `@analogjs/vitest-angular/setup-testbed`
+
+- `setupTestBed`
+
 ## Angular
 
 ### `@angular/core`
 
-- `ChangeDetectionStrategy.Eager`
 - `ChangeDetectorRef`
 - `Component`
 - `DOCUMENT`

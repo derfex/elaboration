@@ -1,10 +1,9 @@
-import { ChangeDetectionStrategy, Component, ViewEncapsulation } from '@angular/core'
+import { Component, ViewEncapsulation } from '@angular/core'
+import { CommonModule } from '@angular/common'
 
 @Component({
-  // eslint-disable-next-line @angular-eslint/prefer-on-push-component-change-detection
-  changeDetection: ChangeDetectionStrategy.Eager,
   encapsulation: ViewEncapsulation.None,
-  imports: [],
+  imports: [CommonModule],
   selector: 'app-nx-welcome',
   styles: [],
   template: `
@@ -378,7 +377,7 @@ import { ChangeDetectionStrategy, Component, ViewEncapsulation } from '@angular/
         <div id="welcome">
           <h1>
             <span> Hello there, </span>
-            Welcome pet-shop-fe 👋
+            Welcome nx-welcome-angular-fe 👋
           </h1>
         </div>
         <!--  HERO  -->
@@ -392,15 +391,15 @@ import { ChangeDetectionStrategy, Component, ViewEncapsulation } from '@angular/
                 xmlns="http://www.w3.org/2000/svg"
               >
                 <path
+                  d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"
                   stroke-linecap="round"
                   stroke-linejoin="round"
                   stroke-width="2"
-                  d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"
                 />
               </svg>
               <span>You&apos;re up and running</span>
             </h2>
-            <a href="./nx-welcome/#commands"> What&apos;s next? </a>
+            <a href="#commands"> What&apos;s next? </a>
           </div>
           <div class="logo-container">
             <svg
@@ -421,10 +420,10 @@ import { ChangeDetectionStrategy, Component, ViewEncapsulation } from '@angular/
             <div id="learning-materials" class="rounded shadow">
               <h2>Learning materials</h2>
               <a
-                href="https://nx.dev/getting-started/intro?utm_source=nx-project"
-                target="_blank"
-                rel="noreferrer"
                 class="list-item-link"
+                href="https://nx.dev/getting-started/intro?utm_source=nx-project"
+                rel="noreferrer"
+                target="_blank"
               >
                 <svg
                   fill="none"
@@ -433,10 +432,10 @@ import { ChangeDetectionStrategy, Component, ViewEncapsulation } from '@angular/
                   xmlns="http://www.w3.org/2000/svg"
                 >
                   <path
+                    d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"
                     stroke-linecap="round"
                     stroke-linejoin="round"
                     stroke-width="2"
-                    d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"
                   />
                 </svg>
                 <span>
@@ -450,18 +449,18 @@ import { ChangeDetectionStrategy, Component, ViewEncapsulation } from '@angular/
                   xmlns="http://www.w3.org/2000/svg"
                 >
                   <path
+                    d="M9 5l7 7-7 7"
                     stroke-linecap="round"
                     stroke-linejoin="round"
                     stroke-width="2"
-                    d="M9 5l7 7-7 7"
                   />
                 </svg>
               </a>
               <a
-                href="https://nx.dev/blog?utm_source=nx-project"
-                target="_blank"
-                rel="noreferrer"
                 class="list-item-link"
+                href="https://nx.dev/blog?utm_source=nx-project"
+                rel="noreferrer"
+                target="_blank"
               >
                 <svg
                   fill="none"
@@ -470,10 +469,10 @@ import { ChangeDetectionStrategy, Component, ViewEncapsulation } from '@angular/
                   xmlns="http://www.w3.org/2000/svg"
                 >
                   <path
+                    d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9a2 2 0 00-2-2h-2m-4-3H9M7 16h6M7 8h6v4H7V8z"
                     stroke-linecap="round"
                     stroke-linejoin="round"
                     stroke-width="2"
-                    d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9a2 2 0 00-2-2h-2m-4-3H9M7 16h6M7 8h6v4H7V8z"
                   />
                 </svg>
                 <span>
@@ -487,23 +486,23 @@ import { ChangeDetectionStrategy, Component, ViewEncapsulation } from '@angular/
                   xmlns="http://www.w3.org/2000/svg"
                 >
                   <path
+                    d="M9 5l7 7-7 7"
                     stroke-linecap="round"
                     stroke-linejoin="round"
                     stroke-width="2"
-                    d="M9 5l7 7-7 7"
                   />
                 </svg>
               </a>
               <a
-                href="https://www.youtube.com/@NxDevtools/videos?utm_source=nx-project&sub_confirmation=1"
-                target="_blank"
-                rel="noreferrer"
                 class="list-item-link"
+                href="https://www.youtube.com/@NxDevtools/videos?utm_source=nx-project&sub_confirmation=1"
+                rel="noreferrer"
+                target="_blank"
               >
                 <svg
+                  fill="currentColor"
                   role="img"
                   viewBox="0 0 24 24"
-                  fill="currentColor"
                   xmlns="http://www.w3.org/2000/svg"
                 >
                   <title>YouTube</title>
@@ -522,10 +521,10 @@ import { ChangeDetectionStrategy, Component, ViewEncapsulation } from '@angular/
                   xmlns="http://www.w3.org/2000/svg"
                 >
                   <path
+                    d="M9 5l7 7-7 7"
                     stroke-linecap="round"
                     stroke-linejoin="round"
                     stroke-width="2"
-                    d="M9 5l7 7-7 7"
                   />
                 </svg>
               </a>
@@ -542,10 +541,10 @@ import { ChangeDetectionStrategy, Component, ViewEncapsulation } from '@angular/
                   xmlns="http://www.w3.org/2000/svg"
                 >
                   <path
+                    d="M15 15l-2 5L9 9l11 4-5 2zm0 0l5 5M7.188 2.239l.777 2.897M5.136 7.965l-2.898-.777M13.95 4.05l-2.122 2.122m-5.657 5.656l-2.12 2.122"
                     stroke-linecap="round"
                     stroke-linejoin="round"
                     stroke-width="2"
-                    d="M15 15l-2 5L9 9l11 4-5 2zm0 0l5 5M7.188 2.239l.777 2.897M5.136 7.965l-2.898-.777M13.95 4.05l-2.122 2.122m-5.657 5.656l-2.12 2.122"
                   />
                 </svg>
                 <span>
@@ -559,10 +558,10 @@ import { ChangeDetectionStrategy, Component, ViewEncapsulation } from '@angular/
                   xmlns="http://www.w3.org/2000/svg"
                 >
                   <path
+                    d="M9 5l7 7-7 7"
                     stroke-linecap="round"
                     stroke-linejoin="round"
                     stroke-width="2"
-                    d="M9 5l7 7-7 7"
                   />
                 </svg>
               </a>
@@ -571,8 +570,8 @@ import { ChangeDetectionStrategy, Component, ViewEncapsulation } from '@angular/
               id="nx-repo"
               class="button-pill rounded shadow"
               href="https://github.com/nrwl/nx?utm_source=nx-project"
-              target="_blank"
               rel="noreferrer"
+              target="_blank"
             >
               <svg
                 fill="currentColor"
@@ -621,8 +620,8 @@ import { ChangeDetectionStrategy, Component, ViewEncapsulation } from '@angular/
             >
               <svg
                 height="48"
-                width="48"
                 viewBox="20 20 60 60"
+                width="48"
                 xmlns="http://www.w3.org/2000/svg"
               >
                 <path d="m22.5 22.5h60v60h-60z" />
@@ -631,9 +630,7 @@ import { ChangeDetectionStrategy, Component, ViewEncapsulation } from '@angular/
                   <path
                     d="m28.09 38 1.67-1.58a1.88 1.88 0 0 0 1.47.87c.64 0 1.06-.44 1.06-1.31v-5.98h2.58v6a3.48 3.48 0 0 1 -.87 2.6 3.56 3.56 0 0 1 -2.57.95 3.84 3.84 0 0 1 -3.34-1.55z"
                   />
-                  <path
-                    d="m36 30h7.53v2.19h-5v1.44h4.49v2h-4.42v1.49h5v2.21h-7.6z"
-                  />
+                  <path d="m36 30h7.53v2.19h-5v1.44h4.49v2h-4.42v1.49h5v2.21h-7.6z" />
                   <path d="m47.23 32.29h-2.8v-2.29h8.21v2.27h-2.81v7.1h-2.6z" />
                   <path
                     d="m29.13 43.08h4.42a3.53 3.53 0 0 1 2.55.83 2.09 2.09 0 0 1 .6 1.53 2.16 2.16 0 0 1 -1.44 2.09 2.27 2.27 0 0 1 1.86 2.29c0 1.61-1.31 2.59-3.55 2.59h-4.44zm5 2.89c0-.52-.42-.8-1.18-.8h-1.29v1.64h1.24c.79 0 1.25-.26 1.25-.81zm-.9 2.66h-1.57v1.73h1.62c.8 0 1.24-.31 1.24-.86 0-.5-.4-.87-1.27-.87z"
@@ -641,13 +638,9 @@ import { ChangeDetectionStrategy, Component, ViewEncapsulation } from '@angular/
                   <path
                     d="m38 43.08h4.1a4.19 4.19 0 0 1 3 1 2.93 2.93 0 0 1 .9 2.19 3 3 0 0 1 -1.93 2.89l2.24 3.27h-3l-1.88-2.84h-.87v2.84h-2.56zm4 4.5c.87 0 1.39-.43 1.39-1.11 0-.75-.54-1.12-1.4-1.12h-1.44v2.26z"
                   />
-                  <path
-                    d="m49.59 43h2.5l4 9.44h-2.79l-.67-1.69h-3.63l-.67 1.69h-2.71zm2.27 5.73-1-2.65-1.06 2.65z"
-                  />
+                  <path d="m49.59 43h2.5l4 9.44h-2.79l-.67-1.69h-3.63l-.67 1.69h-2.71zm2.27 5.73-1-2.65-1.06 2.65z" />
                   <path d="m56.46 43.05h2.6v9.37h-2.6z" />
-                  <path
-                    d="m60.06 43.05h2.42l3.37 5v-5h2.57v9.37h-2.26l-3.53-5.14v5.14h-2.57z"
-                  />
+                  <path d="m60.06 43.05h2.42l3.37 5v-5h2.57v9.37h-2.26l-3.53-5.14v5.14h-2.57z" />
                   <path
                     d="m68.86 51 1.45-1.73a4.84 4.84 0 0 0 3 1.13c.71 0 1.08-.24 1.08-.65 0-.4-.31-.6-1.59-.91-2-.46-3.53-1-3.53-2.93 0-1.74 1.37-3 3.62-3a5.89 5.89 0 0 1 3.86 1.25l-1.26 1.84a4.63 4.63 0 0 0 -2.62-.92c-.63 0-.94.25-.94.6 0 .42.32.61 1.63.91 2.14.46 3.44 1.16 3.44 2.91 0 1.91-1.51 3-3.79 3a6.58 6.58 0 0 1 -4.35-1.5z"
                   />
@@ -685,9 +678,9 @@ import { ChangeDetectionStrategy, Component, ViewEncapsulation } from '@angular/
               <p>Your Nx Cloud remote cache setup is almost complete.</p>
 
               <a
-                href="https://cloud.nx.app/connect/zNrHnB1QIC"
-                target="_blank"
+                href=""
                 rel="noreferrer"
+                target="_blank"
               >
                 Click here to finish
               </a>
@@ -716,11 +709,11 @@ import { ChangeDetectionStrategy, Component, ViewEncapsulation } from '@angular/
               Build, test and lint your app
             </summary>
             <pre><span># Build</span>
-nx build
+nx build 
 <span># Test</span>
-nx test
+nx test 
 <span># Lint</span>
-nx lint
+nx lint 
 <span># Run them together!</span>
 nx run-many -t build test lint</pre>
           </details>
@@ -733,15 +726,15 @@ nx run-many -t build test lint</pre>
                 xmlns="http://www.w3.org/2000/svg"
               >
                 <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  strokeWidth="2"
                   d="M8 9l3 3-3 3m5 0h3M5 20h14a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
                 />
               </svg>
               View project details
             </summary>
-            <pre>nx show project pet-shop-fe</pre>
+            <pre>nx show project nx-welcome-angular-fe</pre>
           </details>
 
           <details>
@@ -753,10 +746,10 @@ nx run-many -t build test lint</pre>
                 xmlns="http://www.w3.org/2000/svg"
               >
                 <path
+                  d="M8 9l3 3-3 3m5 0h3M5 20h14a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"
                   stroke-linecap="round"
                   stroke-linejoin="round"
                   stroke-width="2"
-                  d="M8 9l3 3-3 3m5 0h3M5 20h14a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"
                 />
               </svg>
               View interactive project graph
@@ -773,10 +766,10 @@ nx run-many -t build test lint</pre>
                 xmlns="http://www.w3.org/2000/svg"
               >
                 <path
+                  d="M8 9l3 3-3 3m5 0h3M5 20h14a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"
                   stroke-linecap="round"
                   stroke-linejoin="round"
                   stroke-width="2"
-                  d="M8 9l3 3-3 3m5 0h3M5 20h14a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"
                 />
               </svg>
               Add UI library
@@ -796,10 +789,10 @@ nx g &#64;nx/angular:component ui/src/lib/button</pre>
             xmlns="http://www.w3.org/2000/svg"
           >
             <path
+              d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"
               stroke-linecap="round"
               stroke-linejoin="round"
               stroke-width="2"
-              d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"
             />
           </svg>
         </p>
