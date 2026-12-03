@@ -14,7 +14,6 @@ Goals:
 
 ### `@angular/core`
 
-- `ChangeDetectionStrategy.Eager`
 - `ChangeDetectorRef`
 - `Component`
 - `DOCUMENT`
