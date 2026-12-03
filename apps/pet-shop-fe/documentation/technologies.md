@@ -68,10 +68,6 @@
 ## CSS
 
 - CSS flexible box layout
-- CSS grid layout
-- `@media`
-  - `@media (min-width: …)`
-  - `@media screen`
 
 ## ECMAScript
 
