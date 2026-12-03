@@ -4,7 +4,6 @@
 
 ### `@angular/core`
 
-- `ChangeDetectionStrategy.Eager`
 - `ChangeDetectorRef`
 - `Component`
 - `DestroyRef`
