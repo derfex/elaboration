@@ -60,6 +60,12 @@
 - `defineConfig`
 - `type UserConfig`
 
+## Vitest
+
+- `describe`
+- `expect`
+- `it`
+
 ## Web API
 
 - Console API
