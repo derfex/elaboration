@@ -46,7 +46,7 @@
 - Composition API
 
 - `<script lang="ts" setup>`
-- `<style lang="sass" scoped>`
+- `<style lang="scss" scoped>`
 
 - `defineProps`
 
