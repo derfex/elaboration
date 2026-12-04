@@ -1,4 +1,4 @@
-import './styles.sass'
+import './styles.scss'
 import { createApp } from 'vue'
 import App from './app/App.vue'
 import router from './router'
