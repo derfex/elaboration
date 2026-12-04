@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import NxWelcome from '|integrator/vue-example/NxWelcome.vue'
+import NxWelcome from '|ui/vue-example/NxWelcome.vue'
 </script>
 
 <template>
