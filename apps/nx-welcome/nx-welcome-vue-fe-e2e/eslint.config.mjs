@@ -1,5 +1,5 @@
 import esLintPlaywrightPlugin from 'eslint-plugin-playwright'
-import baseConfig from '../../eslint.config.mjs'
+import baseConfig from '../../../eslint.config.mjs'
 
 export default [
   esLintPlaywrightPlugin.configs['flat/recommended'],
