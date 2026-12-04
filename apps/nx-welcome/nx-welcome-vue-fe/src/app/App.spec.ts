@@ -7,6 +7,6 @@ describe('App', (): void => {
   it('renders properly', async (): Promise<void> => {
     const wrapper = mount(App, { global: { plugins: [router] } })
     await router.isReady()
-    expect(wrapper.text()).toContain('Welcome nx-welcome-vue 👋')
+    expect(wrapper.text()).toContain('Welcome nx-welcome-vue-fe 👋')
   })
 })

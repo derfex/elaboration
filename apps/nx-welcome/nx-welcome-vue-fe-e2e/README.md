@@ -8,7 +8,7 @@ It has no value.
 
 ## Launch
 
-To run `e2e` tests of `nx-welcome-vue` the application run `nx run nx-welcome-vue-fe-e2e:e2e`.
+To run `e2e` tests of `nx-welcome-vue-fe` the application run `nx run nx-welcome-vue-fe-e2e:e2e`.
 
 ## Technologies
 

@@ -159,7 +159,7 @@ A peer dependency of:
 ### `vue`
 
 Used directly by the applications:
-- [`nx-welcome-vue`](../apps/nx-welcome-vue)
+- [`nx-welcome-vue-fe`](../apps/nx-welcome/nx-welcome-vue-fe)
 - [`pragmatic-calculations-fe`](../apps/pragmatic-calculations-fe)
 - [`vehicles-registry-fe`](../apps/vehicles-registry-fe)
 
@@ -173,7 +173,7 @@ A peer dependency of:
 ### `vue-router`
 
 Used directly by the applications:
-- [`nx-welcome-vue`](../apps/nx-welcome-vue)
+- [`nx-welcome-vue-fe`](../apps/nx-welcome/nx-welcome-vue-fe)
 - [`pragmatic-calculations-fe`](../apps/pragmatic-calculations-fe)
 - [`vehicles-registry-fe`](../apps/vehicles-registry-fe)
 
@@ -318,7 +318,7 @@ Used directly by [`eslint.config.mjs`](../eslint.config.mjs).
 ### `@typescript-eslint/parser`
 
 Used directly by the applications:
-- [`nx-welcome-vue`](../apps/nx-welcome-vue)
+- [`nx-welcome-vue-fe`](../apps/nx-welcome/nx-welcome-vue-fe)
 - [`pragmatic-calculations-fe`](../apps/pragmatic-calculations-fe)
 - [`vehicles-registry-fe`](../apps/vehicles-registry-fe)
 
@@ -327,7 +327,7 @@ Used directly by the applications:
 ### `@vitejs/plugin-vue`
 
 Used directly by the applications:
-- [`nx-welcome-vue`](../apps/nx-welcome-vue)
+- [`nx-welcome-vue-fe`](../apps/nx-welcome/nx-welcome-vue-fe)
 - [`pragmatic-calculations-fe`](../apps/pragmatic-calculations-fe)
 - [`vehicles-registry-fe`](../apps/vehicles-registry-fe)
 
@@ -346,7 +346,7 @@ Used directly by the applications:
 ### `@vue/test-utils`
 
 Used directly by the applications:
-- [`nx-welcome-vue`](../apps/nx-welcome-vue)
+- [`nx-welcome-vue-fe`](../apps/nx-welcome/nx-welcome-vue-fe)
 - [`pragmatic-calculations-fe`](../apps/pragmatic-calculations-fe)
 - [`vehicles-registry-fe`](../apps/vehicles-registry-fe)
 
@@ -376,7 +376,7 @@ Used directly by the applications:
 ### `eslint-plugin-vue`
 
 Used directly by the applications:
-- [`nx-welcome-vue`](../apps/nx-welcome-vue)
+- [`nx-welcome-vue-fe`](../apps/nx-welcome/nx-welcome-vue-fe)
 - [`pragmatic-calculations-fe`](../apps/pragmatic-calculations-fe)
 - [`vehicles-registry-fe`](../apps/vehicles-registry-fe)
 
@@ -423,7 +423,7 @@ A peer dependency of:
 Used directly by the applications:
 - [`derfex-profile`](../apps/derfex-profile)
 - [`nx-welcome-angular-fe`](../apps/nx-welcome/nx-welcome-angular-fe)
-- [`nx-welcome-vue`](../apps/nx-welcome-vue)
+- [`nx-welcome-vue-fe`](../apps/nx-welcome/nx-welcome-vue-fe)
 - [`pet-shop-fe`](../apps/pet-shop-fe)
 - [`pragmatic-calculations-fe`](../apps/pragmatic-calculations-fe)
 - [`vehicles-registry-fe`](../apps/vehicles-registry-fe)
@@ -447,7 +447,7 @@ Used directly by the applications:
 
 Used directly by the applications:
 - [`nx-welcome-angular-fe`](../apps/nx-welcome/nx-welcome-angular-fe)
-- [`nx-welcome-vue`](../apps/nx-welcome-vue)
+- [`nx-welcome-vue-fe`](../apps/nx-welcome/nx-welcome-vue-fe)
 - [`pragmatic-calculations-fe`](../apps/pragmatic-calculations-fe)
 - [`vehicles-registry-fe`](../apps/vehicles-registry-fe)
 

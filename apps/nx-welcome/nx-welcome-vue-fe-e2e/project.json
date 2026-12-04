@@ -1,6 +1,6 @@
 {
   "$schema": "../../../node_modules/nx/schemas/project-schema.json",
-  "implicitDependencies": ["nx-welcome-vue"],
+  "implicitDependencies": ["nx-welcome-vue-fe"],
   "name": "nx-welcome-vue-fe-e2e",
   "projectType": "application",
   "sourceRoot": "apps/nx-welcome/nx-welcome-vue-fe-e2e/src",

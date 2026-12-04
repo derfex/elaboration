@@ -1,8 +1,12 @@
-# NX welcome Vue front-end. Technologies
+# Nx welcome Vue front-end. Technologies
 
 ## CSS
 
 - CSS flexible box layout
+- CSS grid layout
+- `@media`
+  - `@media (min-width: …)`
+  - `@media screen`
 
 ## ECMAScript
 
@@ -42,7 +46,7 @@
 - Composition API
 
 - `<script lang="ts" setup>`
-- `<style lang="sass" scoped>`
+- `<style lang="scss" scoped>`
 
 - `defineProps`
 
@@ -68,9 +72,14 @@
 
 ## Dependencies
 
-- vue
-- vue-router
+- `vue`
+- `vue-router`
 
 ## Dev dependencies
 
-- @vitejs/plugin-vue
+- `@typescript-eslint/parser`
+- `@vitejs/plugin-vue`
+- `@vue/test-utils`
+- `eslint-plugin-vue`
+- `vite`
+- `vitest`
