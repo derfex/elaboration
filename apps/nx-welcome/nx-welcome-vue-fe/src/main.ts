@@ -1,4 +1,5 @@
-import './styles.sass'
+import '||/styles.sass'
+
 import { createApp } from 'vue'
 import App from '|app/App.vue'
 import router from '|integrator/router'
