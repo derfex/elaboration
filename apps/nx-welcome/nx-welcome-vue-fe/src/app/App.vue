@@ -25,7 +25,6 @@ nav > a
   header
     display: flex
     place-items: center
-    padding-right: calc(var(--section-gap) / 2) // FIXME: `--section-gap` does not exist.
     margin-left: auto
     margin-right: auto
     max-width: 768px
