@@ -1,4 +1,4 @@
-# Nx welcome Angular front-end e2e. Technologies
+# Nx welcome Angular front-end, end-to-end. Technologies
 
 ## ECMAScript
 
