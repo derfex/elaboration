@@ -14,7 +14,7 @@
     "noImplicitReturns": true,
     "noPropertyAccessFromIndexSignature": true,
     "paths": {
-      "~integrator/*": ["./src/integrator/*"]
+      "~ui/*": ["./src/integrator/ui/*"]
     },
     "strict": true,
     "target": "es2022"
