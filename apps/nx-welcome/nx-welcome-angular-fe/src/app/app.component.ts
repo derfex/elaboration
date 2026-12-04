@@ -1,6 +1,6 @@
 import { Component } from '@angular/core'
 import { RouterModule } from '@angular/router'
-import { NxWelcomeComponent } from '~integrator/angular-example/nx-welcome/nx-welcome.component'
+import { NxWelcomeComponent } from '~ui/angular-example/nx-welcome/nx-welcome.component'
 
 @Component({
   imports: [
