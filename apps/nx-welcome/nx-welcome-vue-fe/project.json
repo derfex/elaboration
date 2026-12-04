@@ -1,6 +1,6 @@
 {
   "TODO": "correct the paths and name",
-  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
   "name": "nx-welcome-vue-fe",
   "projectType": "application",
   "sourceRoot": "apps/nx-welcome/nx-welcome-vue-fe/src",
