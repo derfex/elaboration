@@ -25,6 +25,7 @@ including directives and pipes, location services used in routing, HTTP services
 
 Used directly by the applications:
 - [`derfex-profile`](../apps/derfex-profile)
+- [`nx-welcome-angular-fe`](../apps/nx-welcome/nx-welcome-angular-fe)
 - [`pet-shop-fe`](../apps/pet-shop-fe)
 - [`web-invitation`](../apps/web-invitation)
 
@@ -34,6 +35,7 @@ TODO.
 
 Used directly by the applications:
 - [`derfex-profile`](../apps/derfex-profile)
+- [`nx-welcome-angular-fe`](../apps/nx-welcome/nx-welcome-angular-fe)
 - [`web-invitation`](../apps/web-invitation)
 
 ### `@angular/core`
@@ -42,6 +44,7 @@ Implements Angular's core functionality, low-level services, and utilities.
 
 Used directly by the applications:
 - [`derfex-profile`](../apps/derfex-profile)
+- [`nx-welcome-angular-fe`](../apps/nx-welcome/nx-welcome-angular-fe)
 - [`pet-shop-fe`](../apps/pet-shop-fe)
 - [`web-invitation`](../apps/web-invitation)
 
@@ -65,6 +68,7 @@ The web development framework for building modern apps.
 
 Used directly by the applications:
 - [`derfex-profile`](../apps/derfex-profile)
+- [`nx-welcome-angular-fe`](../apps/nx-welcome/nx-welcome-angular-fe)
 - [`pet-shop-fe`](../apps/pet-shop-fe)
 - [`web-invitation`](../apps/web-invitation)
 
@@ -83,6 +87,7 @@ Router.
 
 Used directly by the applications:
 - [`derfex-profile`](../apps/derfex-profile)
+- [`nx-welcome-angular-fe`](../apps/nx-welcome/nx-welcome-angular-fe)
 - [`pet-shop-fe`](../apps/pet-shop-fe)
 - [`web-invitation`](../apps/web-invitation)
 
@@ -130,6 +135,11 @@ A peer dependency of:
 - `@nx/nest` (optional)
 
 ### `rxjs`
+
+Used directly by the applications:
+- [`derfex-profile`](../apps/derfex-profile)
+- [`pet-shop-fe`](../apps/pet-shop-fe)
+- [`web-invitation`](../apps/web-invitation)
 
 A dependency of:
 - `@angular-devkit/core`
@@ -185,6 +195,7 @@ TODO.
 
 Used directly by the applications:
 - [`derfex-profile`](../apps/derfex-profile)
+- [`nx-welcome-angular-fe`](../apps/nx-welcome/nx-welcome-angular-fe)
 - [`pet-shop-fe`](../apps/pet-shop-fe)
 - [`web-invitation`](../apps/web-invitation)
 
@@ -199,12 +210,10 @@ Used directly by the applications:
 
 ### `@angular/build`
 
-Used directly by the applications:
+Used directly by the applications (`project.json` only):
 - [`derfex-profile`](../apps/derfex-profile)
-- [`nx-welcome-vue`](../apps/nx-welcome-vue)
+- [`nx-welcome-angular-fe`](../apps/nx-welcome/nx-welcome-angular-fe)
 - [`pet-shop-fe`](../apps/pet-shop-fe)
-- [`pragmatic-calculations-fe`](../apps/pragmatic-calculations-fe)
-- [`vehicles-registry-fe`](../apps/vehicles-registry-fe)
 - [`web-invitation`](../apps/web-invitation)
 
 ### `@angular/cli`
@@ -228,7 +237,19 @@ Used directly by the applications:
 
 ### `@nx/eslint`
 
+Used directly by the applications (`project.json` only):
+- [`derfex-profile`](../apps/derfex-profile)
+- [`nx-welcome-angular-fe`](../apps/nx-welcome/nx-welcome-angular-fe)
+- [`pet-shop-fe`](../apps/pet-shop-fe)
+- [`web-invitation`](../apps/web-invitation)
+
 ### `@nx/eslint-plugin`
+
+Used directly by the applications:
+- [`derfex-profile`](../apps/derfex-profile)
+- [`nx-welcome-angular-fe`](../apps/nx-welcome/nx-welcome-angular-fe)
+- [`pet-shop-fe`](../apps/pet-shop-fe)
+- [`web-invitation`](../apps/web-invitation)
 
 ### `@nx/jest`
 
@@ -239,6 +260,9 @@ Used directly by the applications:
 ### `@nx/node`
 
 ### `@nx/playwright`
+
+Used directly by the applications:
+- [`nx-welcome-angular-fe-e2e`](../apps/nx-welcome/nx-welcome-angular-fe-e2e)
 
 ### `@nx/vite`
 
@@ -258,6 +282,9 @@ It has been added for `derfex-profile` app's unit tests running.
 Probably it is used indirectly by every Angular app's unit tests.
 
 ### `@playwright/test`
+
+Used directly by the applications:
+- [`nx-welcome-angular-fe-e2e`](../apps/nx-welcome/nx-welcome-angular-fe-e2e)
 
 ### `@schematics/angular`
 
@@ -339,6 +366,7 @@ A peer dependency of:
 
 Used directly by the applications:
 - [`derfex-profile-e2e`](../apps/derfex-profile-e2e)
+- [`nx-welcome-angular-fe-e2e`](../apps/nx-welcome/nx-welcome-angular-fe-e2e)
 - [`nx-welcome-vue-e2e`](../apps/nx-welcome-vue-e2e)
 - [`pet-shop-fe-e2e`](../apps/pet-shop-fe-e2e)
 - [`pragmatic-calculations-fe-e2e`](../apps/pragmatic-calculations-fe-e2e)
@@ -394,6 +422,7 @@ A peer dependency of:
 
 Used directly by the applications:
 - [`derfex-profile`](../apps/derfex-profile)
+- [`nx-welcome-angular-fe`](../apps/nx-welcome/nx-welcome-angular-fe)
 - [`nx-welcome-vue`](../apps/nx-welcome-vue)
 - [`pet-shop-fe`](../apps/pet-shop-fe)
 - [`pragmatic-calculations-fe`](../apps/pragmatic-calculations-fe)
@@ -417,6 +446,7 @@ Used directly by the applications:
 ### `vitest`
 
 Used directly by the applications:
+- [`nx-welcome-angular-fe`](../apps/nx-welcome/nx-welcome-angular-fe)
 - [`nx-welcome-vue`](../apps/nx-welcome-vue)
 - [`pragmatic-calculations-fe`](../apps/pragmatic-calculations-fe)
 - [`vehicles-registry-fe`](../apps/vehicles-registry-fe)
