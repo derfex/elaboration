@@ -4,6 +4,6 @@ import NxWelcome from '../app/NxWelcome.vue'
 
 <template>
   <main>
-    <NxWelcome title="nx-welcome-vue" />
+    <NxWelcome title="nx-welcome-vue-fe" />
   </main>
 </template>
