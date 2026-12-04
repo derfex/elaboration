@@ -5,7 +5,7 @@ import { defineConfig, type UserConfig } from 'vite'
 // https://vitejs.dev/config
 export default defineConfig(
   (): UserConfig => ({
-    cacheDir: '../../node_modules/.vite/apps/nx-welcome-vue',
+    cacheDir: '../../../node_modules/.vite/apps/nx-welcome/nx-welcome-vue-fe',
     server: {
       host: 'localhost',
       port: 4200,
@@ -19,7 +19,7 @@ export default defineConfig(
         transformMixedEsModules: true,
       },
       emptyOutDir: true,
-      outDir: '../../dist/apps/nx-welcome-vue',
+      outDir: '../../../dist/apps/nx-welcome/nx-welcome-vue-fe',
       reportCompressedSize: true,
     },
     plugins: [
@@ -45,7 +45,7 @@ export default defineConfig(
     test: {
       coverage: {
         provider: 'v8' as const,
-        reportsDirectory: '../../coverage/apps/nx-welcome-vue',
+        reportsDirectory: '../../../coverage/apps/nx-welcome/nx-welcome-vue-fe',
       },
       environment: 'jsdom',
       globals: true,
