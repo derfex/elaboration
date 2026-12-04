@@ -1,4 +1,5 @@
-html {
+html
+{
   -webkit-text-size-adjust: 100%;
   font-family:
     ui-sans-serif,
@@ -19,7 +20,8 @@ html {
   tab-size: 4;
   scroll-behavior: smooth;
 }
-body {
+body
+{
   font-family: inherit;
   line-height: inherit;
   margin: 0;
@@ -27,26 +29,31 @@ body {
 h1,
 h2,
 p,
-pre {
+pre
+{
   margin: 0;
 }
 *,
 ::before,
-::after {
+::after
+{
   box-sizing: border-box;
   border-width: 0;
   border-style: solid;
   border-color: currentColor;
 }
 h1,
-h2 {
+h2
+{
   font-size: inherit;
   font-weight: inherit;
 }
-a {
+a
+{
   color: inherit;
   text-decoration: inherit;
 }
-pre {
+pre
+{
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;
 }
