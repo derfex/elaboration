@@ -1,9 +1,8 @@
 {
-  "TODO": "correct the paths and name",
-  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
   "name": "nx-welcome-vue-fe",
   "projectType": "application",
   "sourceRoot": "apps/nx-welcome/nx-welcome-vue-fe/src",
-  "// targets": "to see all targets run: nx show project nx-welcome-vue --web",
+  "// targets": "to see all targets run: nx show project nx-welcome-vue-fe --web",
   "targets": {}
 }
