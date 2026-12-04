@@ -50,7 +50,7 @@ export default defineConfig(
       environment: 'jsdom',
       globals: true,
       include: ['{src,tests}/**/*.{test,spec}.{js,mjs,cjs,ts,mts,cts,jsx,tsx}'],
-      name: 'nx-welcome-vue',
+      name: 'nx-welcome-vue-fe',
       reporters: ['default'],
       watch: false,
     },
