@@ -5,6 +5,7 @@
     "jsxImportSource": "vue",
     "moduleResolution": "bundler",
     "paths": {
+      "|app/*": ["./src/app/*"],
       "||/*": ["./src/*"]
     },
     "resolveJsonModule": true,
