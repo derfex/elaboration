@@ -1,7 +1,7 @@
 import { mount } from '@vue/test-utils'
 import { describe, expect, it } from 'vitest'
 import router from '||/integrator/router'
-import App from '||/App.vue'
+import App from './App.vue'
 
 describe('App', (): void => {
   it('renders properly', async (): Promise<void> => {
