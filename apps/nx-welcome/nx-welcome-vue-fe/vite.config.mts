@@ -22,7 +22,9 @@ export default defineConfig(
       outDir: '../../../dist/apps/nx-welcome/nx-welcome-vue-fe',
       reportCompressedSize: true,
     },
-    plugins: [viteVuePlugin()],
+    plugins: [
+      viteVuePlugin(),
+    ],
     // Uncomment this if you are using workers.
     // worker: {
     //   plugins: () => [nxViteTsPaths()],
@@ -46,7 +48,7 @@ export default defineConfig(
         reportsDirectory: '../../../coverage/apps/nx-welcome/nx-welcome-vue-fe',
       },
       environment: 'jsdom',
-      globals: false, // explicitly import `vitest`
+      globals: true,
       include: ['{src,tests}/**/*.{test,spec}.{js,mjs,cjs,ts,mts,cts,jsx,tsx}'],
       name: 'nx-welcome-vue-fe',
       reporters: ['default'],
