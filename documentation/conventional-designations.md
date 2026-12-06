@@ -4,3 +4,4 @@
 - `be` — back-end.
 - `e2e` — end-to-end.
 - `fe` — front-end.
+- `libs` — libraries.
