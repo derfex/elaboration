@@ -21,8 +21,41 @@ export default [
           allow: ['^.*/eslint(\\.base)?\\.config\\.[cm]?[jt]s$'],
           depConstraints: [
             {
-              onlyDependOnLibsWithTags: ['*'],
-              sourceTag: '*',
+              bannedExternalImports: ['@angular/*', '@nestjs/*', 'vue'],
+              onlyDependOnLibsWithTags: ['scope:shared'],
+              sourceTag: 'scope:shared',
+            },
+            {
+              onlyDependOnLibsWithTags: ['scope:shared'],
+              sourceTag: 'scope:derfex-profile-data-server',
+            },
+            {
+              onlyDependOnLibsWithTags: ['scope:shared'],
+              sourceTag: 'scope:derfex-profile-fe',
+            },
+            {
+              onlyDependOnLibsWithTags: ['scope:shared'],
+              sourceTag: 'scope:nx-welcome-angular-fe',
+            },
+            {
+              onlyDependOnLibsWithTags: ['scope:shared'],
+              sourceTag: 'scope:nx-welcome-vue-fe',
+            },
+            {
+              onlyDependOnLibsWithTags: ['scope:shared'],
+              sourceTag: 'scope:pet-shop-fe',
+            },
+            {
+              onlyDependOnLibsWithTags: ['scope:shared'],
+              sourceTag: 'scope:pragmatic-calculations-fe',
+            },
+            {
+              onlyDependOnLibsWithTags: ['scope:shared'],
+              sourceTag: 'scope:vehicles-registry-fe',
+            },
+            {
+              onlyDependOnLibsWithTags: ['scope:shared'],
+              sourceTag: 'scope:web-invitation-fe',
             },
           ],
           enforceBuildableLibDependency: true,

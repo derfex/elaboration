@@ -4,7 +4,7 @@
   "prefix": "app",
   "projectType": "application",
   "sourceRoot": "apps/derfex-profile/src",
-  "tags": [],
+  "tags": ["scope:derfex-profile-fe", "type:app"],
   "targets": {
     "build": {
       "configurations": {

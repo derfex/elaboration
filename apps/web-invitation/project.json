@@ -4,7 +4,7 @@
   "prefix": "app",
   "projectType": "application",
   "sourceRoot": "apps/web-invitation/src",
-  "tags": [],
+  "tags": ["scope:web-invitation-fe", "type:app"],
   "targets": {
     "build": {
       "configurations": {

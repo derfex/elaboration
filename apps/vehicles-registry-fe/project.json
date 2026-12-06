@@ -3,6 +3,7 @@
   "name": "vehicles-registry-fe",
   "projectType": "application",
   "sourceRoot": "apps/vehicles-registry-fe/src",
+  "tags": ["scope:vehicles-registry-fe", "type:app"],
   "// targets": "to see all targets run: nx show project vehicles-registry-fe --web",
   "targets": {}
 }
