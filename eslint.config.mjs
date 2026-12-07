@@ -57,6 +57,22 @@ export default [
               onlyDependOnLibsWithTags: ['scope:shared'],
               sourceTag: 'scope:web-invitation-fe',
             },
+            {
+              sourceTag: 'type:feature',
+              onlyDependOnLibsWithTags: [
+                'type:feature',
+                'type:ui',
+                'type:util',
+              ],
+            },
+            {
+              sourceTag: 'type:ui',
+              onlyDependOnLibsWithTags: ['type:ui', 'type:util'],
+            },
+            {
+              sourceTag: 'type:util',
+              onlyDependOnLibsWithTags: ['type:util'],
+            },
           ],
           enforceBuildableLibDependency: true,
         },
