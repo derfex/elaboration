@@ -11,7 +11,7 @@ export default defineConfig(
         reportsDirectory: '../../../coverage/libs/shared/util-dev',
       },
       environment: 'node',
-      globals: true,
+      globals: false, // explicitly import `vitest`
       include: ['{src,tests}/**/*.{test,spec}.{js,mjs,cjs,ts,mts,cts,jsx,tsx}'],
       name: 'util-dev',
       reporters: ['default'],

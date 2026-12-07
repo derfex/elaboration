@@ -1,3 +1,4 @@
+import { describe, expect, it } from 'vitest'
 import { utilDev } from './util-dev'
 
 describe('utilDev', (): void => {
