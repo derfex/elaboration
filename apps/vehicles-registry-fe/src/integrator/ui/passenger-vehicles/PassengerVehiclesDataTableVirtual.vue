@@ -93,6 +93,7 @@ interface VuetifyVDataTableRow {
           hide-default-footer
           @click:row="tableRowClickHandler"
         >
+          <!-- eslint-disable-next-line vue/valid-v-slot -->
           <template #item.name="{ value }">
             {{ value ?? '—' }}
           </template>
