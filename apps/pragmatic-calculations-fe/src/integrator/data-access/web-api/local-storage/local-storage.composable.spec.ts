@@ -1,6 +1,8 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { useLocalStorage } from './local-storage.composable'
 
+// FIXME: Node.js: `window.localStorage` is `undefined`.
+
 describe('useLocalStorage', (): void => {
   const testKey = 'test-key'
   const initialValue = { count: 0 }
