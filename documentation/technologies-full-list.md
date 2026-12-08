@@ -251,6 +251,7 @@ Goals:
 - `NoInfer<…>`
 - `ReadonlyMap<…, …>`
 - `ReadonlySet<…>`
+- `Required<…>`
 - `ReturnType<…>`
 
 - `declare module …`
@@ -272,6 +273,9 @@ Goals:
 - `expect`
 - `it`
 - `vi`
+
+- `vitest/config`
+  - `defineConfig`
 
 ## Vue
 

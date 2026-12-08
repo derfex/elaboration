@@ -262,6 +262,9 @@ Goals:
 - `it`
 - `vi`
 
+- `vitest/config`
+  - `defineConfig`
+
 ## Vue
 
 - Composition API
