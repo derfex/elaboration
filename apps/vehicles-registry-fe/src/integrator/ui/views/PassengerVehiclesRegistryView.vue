@@ -1,5 +1,6 @@
 <script lang="ts" setup>
 import { computed, shallowRef } from 'vue'
+import { RouterLink } from 'vue-router'
 import { VBtn } from 'vuetify/components/VBtn'
 import { VNavigationDrawer } from 'vuetify/components/VNavigationDrawer'
 import type { PassengerVehicle } from '../../../architecture/entities/passenger-vehicles/passenger-vehicles.type'
