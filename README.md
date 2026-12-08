@@ -4,6 +4,11 @@
 
 [List of applications](documentation/applications.md)
 
+## Code documentation
+
+[Architectural agreements](documentation/architectural-agreements/architectural-agreements.md)  
+[Path aliases](documentation/path-aliases.md)  
+
 ## Migrations
 
 [Migrations](documentation/migrations.md)
