@@ -3,7 +3,7 @@
   "name": "derfex-profile-data-server",
   "projectType": "application",
   "sourceRoot": "apps/derfex-profile-data-server/src",
-  "tags": [],
+  "tags": ["scope:derfex-profile-data-server", "type:app"],
   "targets": {
     "build": {
       "configurations": {

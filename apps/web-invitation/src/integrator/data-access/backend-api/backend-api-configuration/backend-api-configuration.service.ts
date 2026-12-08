@@ -7,7 +7,7 @@ import type {
   BackendAPIRelativeURLCodenameForBE,
   BackendAPIURLCodename,
 } from '~be/backend-api-configuration/backend-api-configuration.type'
-import { assertDefined } from '~integrator/dev/dev-error.util'
+import { assertDefined } from '~integrator/dev/util-dev.adapter'
 
 @Service()
 export class BackendAPIConfigurationService {
