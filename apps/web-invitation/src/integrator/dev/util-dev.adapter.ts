@@ -1,4 +1,4 @@
-import { assertDefined as devAssertDefined } from '~integrator/dev/dev-error.util'
+import { assertDefined as devAssertDefined } from '|@elaboration/dev'
 
 export function assertDefined<Type>(value: Type | undefined, errorMessage: string): asserts value is Type {
   const message = errorPrefix + (errorMessage || errorDefaultMessage)

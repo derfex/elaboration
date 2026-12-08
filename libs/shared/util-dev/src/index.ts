@@ -1,1 +1,1 @@
-export * from './lib/util-dev'
+export { assertDefined } from './lib/assert-defined.util'

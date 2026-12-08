@@ -15,6 +15,7 @@
     "noImplicitReturns": true,
     "noPropertyAccessFromIndexSignature": true,
     "paths": {
+      "|@elaboration/dev": ["../../libs/shared/util-dev/src/index.ts"],
       "~app/*": ["./src/app/*"],
       "~be/*": ["./src/integrator/data-access/backend-api/*"],
       "~entities/*": ["./src/architecture/entities/*"],
