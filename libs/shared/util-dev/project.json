@@ -1,0 +1,9 @@
+{
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "name": "util-dev",
+  "projectType": "library",
+  "sourceRoot": "libs/shared/util-dev/src",
+  "tags": [],
+  "// targets": "to see all targets run: nx show project util-dev --web",
+  "targets": {}
+}
