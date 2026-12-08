@@ -1,5 +1,6 @@
 <script lang="ts" setup>
 import { shallowRef, watch } from 'vue'
+import { RouterView } from 'vue-router'
 import { VApp } from 'vuetify/components/VApp'
 import { VAppBar, VAppBarNavIcon } from 'vuetify/components/VAppBar'
 import { VIcon } from 'vuetify/components/VIcon'
