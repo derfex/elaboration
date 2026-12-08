@@ -1,6 +1,6 @@
 # Nx welcome Vue front-end, end-to-end
 
-Automatically generated sample application using Nx, Vue 3, Playwright.
+Automatically generated sample application using Nx, Playwright.
 
 ## Publicity
 

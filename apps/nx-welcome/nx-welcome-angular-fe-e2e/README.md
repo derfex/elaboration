@@ -1,6 +1,6 @@
 # Nx welcome Angular front-end, end-to-end
 
-Automatically generated sample application using Nx, Angular 22, Playwright.
+Automatically generated sample application using Nx, Playwright.
 
 ## Publicity
 
