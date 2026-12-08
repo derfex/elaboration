@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { RouterView } from 'vue-router'
+import { RouterLink, RouterView } from 'vue-router'
 
 // # Uses in the template
 
