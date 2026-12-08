@@ -1,4 +1,4 @@
-# Elaboration
+# Elaboration (web front-end and node)
 
 ## Applications
 
