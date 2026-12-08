@@ -1,4 +1,4 @@
-# Nx welcome Angular front-end, end-to-end. Technologies
+# Derfex profile front-end, end-to-end. Technologies
 
 ## ECMAScript
 
