@@ -1,8 +1,13 @@
-# Elaboration
+# Elaboration (web front-end and node)
 
 ## Applications
 
 [List of applications](documentation/applications.md)
+
+## Code documentation
+
+[Architectural agreements](documentation/architectural-agreements/architectural-agreements.md)  
+[Path aliases](documentation/path-aliases.md)  
 
 ## Migrations
 

@@ -1,0 +1,11 @@
+import { assertDefined as devAssertDefined, generateDevMessageFunction } from '|@elaboration/dev'
+import { devPrefix } from './dev.utility'
+
+export function assertDefined<Type>(value: Type | undefined, errorMessage: string): asserts value is Type {
+  const message = generateDevMessageFunction(errorPrefix, errorDefaultMessage)(errorMessage)
+  return devAssertDefined<Type>(value, message)
+}
+
+const errorDefaultMessage = 'Unspecified error.'
+const errorPrefix = `${devPrefix}
+`

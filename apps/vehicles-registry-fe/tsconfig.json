@@ -4,6 +4,9 @@
     "jsx": "preserve",
     "jsxImportSource": "vue",
     "moduleResolution": "bundler",
+    "paths": {
+      "|@elaboration/dev": ["../../libs/shared/util-dev/src/index.ts"]
+    },
     "resolveJsonModule": true,
     "strict": true
   },

@@ -1,7 +1,7 @@
 import { defineStore } from 'pinia'
 import { computed, type ComputedRef, shallowRef, watch } from 'vue'
 import type { PassengerVehicle } from '../../../architecture/entities/passenger-vehicles/passenger-vehicles.type'
-import { assertDefined } from '../../dev/dev-error.utility'
+import { assertDefined } from '../../dev/util-dev.adapter'
 import type { PassengerVehicleForCreate } from '../../ui/passenger-vehicles/passenger-vehicles-for-create.type'
 import type { PassengerVehicleForUpdate } from '../../ui/passenger-vehicles/passenger-vehicles-for-details.type'
 import { usePassengerVehiclesMediator } from '../back-end-api/passenger-vehicles/passenger-vehicles-mediator.composable'
