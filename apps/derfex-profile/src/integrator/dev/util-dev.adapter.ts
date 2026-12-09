@@ -7,8 +7,4 @@ export function assertDefined<Type>(value: Type | undefined, errorMessage: strin
   return devAssertDefined<Type>(value, message)
 }
 
-const errorPrefix = `[Elaboration dev]
-`
-const devErrorUtility = new DevErrorUtility({
-  errorPrefix,
-})
+const devErrorUtility = new DevErrorUtility()
