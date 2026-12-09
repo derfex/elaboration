@@ -1,4 +1,4 @@
-import { assertDefined as devAssertDefined } from '|@elaboration/dev'
+import { assertDefined as devAssertDefined, generateDevMessageFunction } from '|@elaboration/dev'
 
 export function assertDefined<Type>(value: Type | undefined, errorMessage: string): asserts value is Type {
   const message = generateDevMessageFunction(errorPrefix, errorDefaultMessage)(errorMessage)
@@ -8,7 +8,3 @@ export function assertDefined<Type>(value: Type | undefined, errorMessage: strin
 const errorDefaultMessage = 'Unspecified error.'
 const errorPrefix = `[Elaboration dev]
 `
-
-function generateDevMessageFunction(prefix: string, defaultMessage: string): (message: string) => string {
-  return (message: string): string => prefix + (message || defaultMessage)
-}
