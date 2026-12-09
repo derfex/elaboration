@@ -1,4 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
+import { relax } from '|integrator/dev/util-dev.adapter'
 import { useLocalStorage } from './local-storage.composable'
 
 // FIXME: Node.js: `window.localStorage` is `undefined`.
@@ -9,8 +10,7 @@ describe('useLocalStorage', (): void => {
 
   beforeEach((): void => {
     window.localStorage.clear()
-    // eslint-disable-next-line @typescript-eslint/no-empty-function
-    vi.spyOn(console, 'error').mockImplementation((): void => {})
+    vi.spyOn(console, 'error').mockImplementation(relax)
   })
 
   afterEach((): void => {

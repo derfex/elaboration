@@ -5,6 +5,7 @@
     "jsxImportSource": "vue",
     "moduleResolution": "bundler",
     "paths": {
+      "|@elaboration/dev": ["../../libs/shared/util-dev/src/index.ts"],
       "|integrator/*": ["./src/integrator/*"],
       "|logic/*": ["./src/architecture/logic/*"],
       "|ui/*": ["./src/integrator/ui/*"],
