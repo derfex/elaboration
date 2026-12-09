@@ -5,7 +5,7 @@ import { type ComponentFixture, TestBed } from '@angular/core/testing'
 import { type Observable, of } from 'rxjs'
 import { LoadingNotifierService } from '~integrator/data-access/loading-notifier/loading-notifier.service'
 import { WINDOW } from '~integrator/data-access/web-api/window.token'
-import { relax } from '~integrator/dev/util-dev.adapter'
+import { relax, relaxParameters } from '~integrator/dev/util-dev.adapter'
 import { RootPageComponent } from './root-page.component'
 
 describe('RootPageComponent', (): void => {
@@ -76,8 +76,9 @@ class LoadingNotifierStubService {
     return of(false)
   }
 
-  // eslint-disable-next-line @typescript-eslint/no-empty-function, @typescript-eslint/no-unused-vars
-  public setProcessLoading(processCodename: string, loading: boolean): void {}
+  public setProcessLoading(processCodename: string, loading: boolean): void {
+    relaxParameters(processCodename, loading)
+  }
 }
 
 const WINDOWStubToken = {
