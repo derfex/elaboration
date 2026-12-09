@@ -12,10 +12,11 @@ const devErrorPrefix = `${devPrefix}
 const defaultMessage = 'Unspecified error.'
 
 export function newDevError(message: string): Error {
+*/
+function newDevError(devErrorPrefix: string, message: string, defaultMessage: string): Error {
   return new Error(devErrorPrefix + (message || defaultMessage))
 }
-*/
 
 export function generateDevMessageFunction(prefix: string, defaultMessage: string): (message: string) => string {
-  return (message: string): string => prefix + (message || defaultMessage)
+  return (message: string): string => newDevError(prefix, defaultMessage, message).message
 }
