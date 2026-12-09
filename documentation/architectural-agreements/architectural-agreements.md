@@ -1,4 +1,4 @@
-# Architectural agreements
+# Elaboration (web front-end and node). Architectural agreements
 
 ## Adapters for the internal libraries
 

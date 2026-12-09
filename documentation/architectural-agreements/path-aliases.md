@@ -1,4 +1,13 @@
-# Pragmatic calculations front-end. Code documentation. Path aliases
+# Elaboration (web front-end and node). Architectural agreements. Path aliases
+
+Purposes of using path aliases:
+
+- To shorten long path sequences to shorter ones.
+- To avoid relative paths, which require more adjustments when moving files.
+  Example: File A uses File B.
+  With a relative import path,
+  corrections will be required both when File A is moved and when File B is moved or renamed.
+  With an import path using an alias, corrections will be required only when File B is moved or renamed.
 
 ## Additional purpose
 

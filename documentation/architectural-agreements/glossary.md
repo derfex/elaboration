@@ -1,4 +1,4 @@
-# Architectural agreements. Glossary
+# Elaboration (web front-end and node). Architectural agreements. Glossary
 
 ## Cohesion
 
