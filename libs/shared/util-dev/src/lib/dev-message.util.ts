@@ -1,21 +1,13 @@
 // TODO: Reorganize.
 //  Transform `newDevError(1)` to `generateDevMessageFunction(2)`.
 /*
-
-export function assertDefined<Type>(value: Type | undefined, message: string): asserts value is Type {
-  if (value !== undefined) return
-  throw newDevError(message)
-}
-
-const devErrorPrefix = `${devPrefix}
-`
-const defaultMessage = 'Unspecified error.'
-
 export function newDevError(message: string): Error {
-  return new Error(devErrorPrefix + (message || defaultMessage))
+/**/
+function generateDevMessage(message: string, prefix: string, defaultMessage: string): string {
+  const devErrorPrefix = prefix + ''
+  return devErrorPrefix + (message || defaultMessage)
 }
-*/
 
 export function generateDevMessageFunction(prefix: string, defaultMessage: string): (message: string) => string {
-  return (message: string): string => prefix + (message || defaultMessage)
+  return (message: string): string => generateDevMessage(message, prefix, defaultMessage)
 }

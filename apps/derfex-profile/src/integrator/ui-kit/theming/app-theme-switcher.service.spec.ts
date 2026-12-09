@@ -1,6 +1,6 @@
 import { TestBed } from '@angular/core/testing'
 import { MediaQueryService } from '~integrator/data-access/web-api/media-query/media-query.service'
-import { relax } from '~temp-libs/dev/relax.utility'
+import { relax } from '~integrator/dev/util-dev.adapter'
 import { AppThemeSwitcherService } from './app-theme-switcher.service'
 
 describe('UTThemeSwitcherService', (): void => {
