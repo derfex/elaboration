@@ -1,5 +1,6 @@
 import { type ComponentFixture, TestBed } from '@angular/core/testing'
 import { type Observable, of } from 'rxjs'
+import { relax } from '~integrator/dev/util-dev.adapter'
 import { AppThemeSwitcherService } from '~ui-kit/theming/app-theme-switcher.service'
 import type { ThemeColorSchemeCodename } from '~ui-kit/theming/theming.type'
 import { ColorSchemeSwitcherComponent } from './color-scheme-switcher.component'
@@ -28,6 +29,5 @@ class AppThemeSwitcherStubService {
     return of()
   }
 
-  // eslint-disable-next-line @typescript-eslint/no-empty-function
-  public switchColorScheme(): void {}
+  public switchColorScheme = relax
 }
