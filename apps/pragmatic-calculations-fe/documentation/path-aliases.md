@@ -1,4 +1,7 @@
-# Elaboration (web front-end and node). Code documentation. Path aliases
+# Pragmatic calculations front-end. Code documentation. Path aliases
+
+Purposes of using path aliases are described in
+[documentation/architectural-agreements/path-aliases][root-documentation-path-aliases].
 
 Purposes of using path aliases:
 
@@ -30,3 +33,6 @@ import { assertDefined } from '|@elaboration/dev'
 
 // …
 ```
+
+
+[root-documentation-path-aliases]: ../../../documentation/architectural-agreements/path-aliases.md
