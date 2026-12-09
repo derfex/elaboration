@@ -7,14 +7,7 @@ export class DevErrorUtility {
   readonly #generateMessageFunction: (message: string) => string
 
   constructor(options?: DevErrorUtilityOptions) {
-    const {
-      errorDefaultMessage,
-      errorPrefix,
-      errorPrefixWithNewLine,
-    } = this.#calculateOptions(options)
-    const optionalLine = errorPrefixWithNewLine ? line : ''
-    this.#errorPrefix = `${errorPrefix}${optionalLine}`
-    this.#errorDefaultMessage = errorDefaultMessage
+    ;[this.#errorPrefix, this.#errorDefaultMessage] = this.#calculateProperties(options)
     this.#generateMessageFunction = generateDevMessageFunction(this.#errorPrefix, this.#errorDefaultMessage)
   }
 
@@ -43,6 +36,12 @@ export class DevErrorUtility {
       errorPrefix,
       errorPrefixWithNewLine,
     }
+  }
+
+  #calculateProperties(options?: DevErrorUtilityOptions): readonly [string, string] {
+    const { errorDefaultMessage, errorPrefix, errorPrefixWithNewLine } = this.#calculateOptions(options)
+    const optionalLine = errorPrefixWithNewLine ? line : ''
+    return [`${errorPrefix}${optionalLine}`, errorDefaultMessage]
   }
 }
 
