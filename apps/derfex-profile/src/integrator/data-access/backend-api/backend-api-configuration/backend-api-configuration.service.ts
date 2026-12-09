@@ -10,7 +10,7 @@ import type {
 import { LoadingNotifierService } from '~integrator/data-access/loading-notifier/loading-notifier.service'
 import { LocaleSwitcherService } from '~integrator/data-access/locale/locale-switcher.service'
 import type { AppLocale } from '~integrator/data-access/locale/locale.type'
-import { assertDefined } from '~temp-libs/dev/dev-error.utility'
+import { assertDefined } from '~integrator/dev/util-dev.adapter'
 
 @Service()
 export class BackendAPIConfigurationService {
