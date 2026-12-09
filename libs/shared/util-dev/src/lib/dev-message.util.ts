@@ -18,5 +18,5 @@ function newDevError(devErrorPrefix: string, message: string, defaultMessage: st
 }
 
 export function generateDevMessageFunction(prefix: string, defaultMessage: string): (message: string) => string {
-  return (message: string): string => newDevError(prefix, defaultMessage, message).message
+  return (message: string): string => newDevError(prefix, message, defaultMessage).message
 }
