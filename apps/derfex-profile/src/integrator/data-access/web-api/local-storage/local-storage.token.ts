@@ -1,5 +1,6 @@
 import { inject, InjectionToken, PLATFORM_ID } from '@angular/core'
 import { WINDOW } from '~integrator/data-access/web-api/window.token'
+import { relax, relaxParameters } from '~integrator/dev/util-dev.adapter'
 
 export const LOCAL_STORAGE = new InjectionToken<Storage>('An abstraction over window local storage object', {
   factory: (): Storage => {
@@ -8,16 +9,17 @@ export const LOCAL_STORAGE = new InjectionToken<Storage>('An abstraction over wi
       if (storageIsAvailable(windowRef)) return windowRef.localStorage
     }
     return {
-      // eslint-disable-next-line @typescript-eslint/no-empty-function
-      clear(): void {},
+      clear: relax,
       // eslint-disable-next-line @typescript-eslint/no-unused-vars
       getItem(key: string): string | null {
         return null
       },
-      // eslint-disable-next-line @typescript-eslint/no-empty-function,@typescript-eslint/no-unused-vars
-      removeItem(key: string): void {},
-      // eslint-disable-next-line @typescript-eslint/no-empty-function,@typescript-eslint/no-unused-vars
-      setItem(key: string, value: string): void {},
+      removeItem(key: string): void {
+        relaxParameters(key)
+      },
+      setItem(key: string, value: string): void {
+        relaxParameters(key, value)
+      },
     } as Storage
   },
   providedIn: 'root',

@@ -3,6 +3,7 @@ import { type Observable, of } from 'rxjs'
 import { LocaleSwitcherService } from '~integrator/data-access/locale/locale-switcher.service'
 import type { AppLocale } from '~integrator/data-access/locale/locale.type'
 import { LocalStorageService } from '~integrator/data-access/web-api/local-storage/local-storage.service'
+import { relax } from '~integrator/dev/util-dev.adapter'
 import { AppThemeSwitcherService } from '~ui-kit/theming/app-theme-switcher.service'
 import { AppSettingsService } from './app-settings.service'
 
@@ -26,8 +27,7 @@ describe('AppSettingsService', (): void => {
 })
 
 class AppThemeSwitcherStubService {
-  // eslint-disable-next-line @typescript-eslint/no-empty-function
-  public observePrefersColorScheme(): void {}
+  public observePrefersColorScheme = relax
 }
 
 class LocalStorageStubService {
@@ -35,8 +35,7 @@ class LocalStorageStubService {
     return null
   }
 
-  // eslint-disable-next-line @typescript-eslint/no-empty-function
-  public setItem(): void {}
+  public setItem = relax
 }
 
 class LocaleSwitcherStubService {

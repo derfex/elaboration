@@ -4,6 +4,7 @@ import { TestBed } from '@angular/core/testing'
 import { type Observable, of } from 'rxjs'
 import { BackendAPIConfigurationService } from '~be/backend-api-configuration/backend-api-configuration.service'
 import { LoadingNotifierService } from '~integrator/data-access/loading-notifier/loading-notifier.service'
+import { relaxParameters } from '~integrator/dev/util-dev.adapter'
 import { HeroSectionMediatorService } from './hero-section-mediator.service'
 
 describe('HeroSectionMediatorService', (): void => {
@@ -46,6 +47,7 @@ class BackendAPIConfigurationStubService {
 }
 
 class LoadingNotifierStubService {
-  // eslint-disable-next-line @typescript-eslint/no-empty-function, @typescript-eslint/no-unused-vars
-  public setProcessLoading(processCodename: string, loading: boolean): void {}
+  public setProcessLoading(processCodename: string, loading: boolean): void {
+    relaxParameters(processCodename, loading)
+  }
 }
