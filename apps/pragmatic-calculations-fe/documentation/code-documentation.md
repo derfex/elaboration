@@ -18,16 +18,24 @@ There are a few character variants whose code is greater than the codes of the l
 |     `'}'` | `125` |
 |     `'~'` | `126` |
 
-* Aliases with `'~'` looks good. But we can not use them because of [vue-loader's transform rules][vue-loader's transform rules].
-* `'{'` and `'}'` looks strange.
-* Microsoft Windows does not allow file names to be named using the '|' character.
+- Aliases with `'~'` looks good.
+  But we can not use them because of [vue-loader's transform rules][vue-loader's transform rules].
+- `'{'` and `'}'` looks strange.
+- Microsoft Windows does not allow file names to be named using the '|' character.
 This means we have less to worry about ambiguity.
 So we use `'|'` for now.
 
-Another idea: `'§'`. Not all keyboards allow us to type `'§'` with one key.
+Other ideas:
+- `'¡'`, “Inverted Exclamation Mark”.
+  It could be interpreted as an abbreviation for “internal” and/or “import”.
+  The author of the idea has not seen any keyboards allow us to type `'¡'` with one key.
+- `'§'`, “Section”.
+  Not all keyboards allow us to type `'§'` with one key.
 
 | character |  code |
 |----------:|------:|
+|     `'¡'` | `161` |
+|         … |     … |
 |     `'§'` | `167` |
 
 ## Uniqueness
@@ -35,6 +43,17 @@ Another idea: `'§'`. Not all keyboards allow us to type `'§'` with one key.
 To make the sequence more unique, `||` is used.
 
 ## Example
+
+### TypeScript
+
+```typescript
+import { defineConfig, type UserConfig } from 'vite'
+import { example } from '|integrator/example'
+
+// …
+```
+
+### Vue
 
 ```vue
 <script lang="ts" setup>
@@ -52,7 +71,7 @@ import AppUser from '||/integrator/ui/app-users/AppUser.vue'
 <style lang="sass" scoped>
 @use 'sass:math'
 // TODO: Investigate. Such path alias does not work.
-@use '||/integrator/ui/ui-kit/ui-kit'
+@use '||/integrator/ui-kit/ui-kit'
 
 // …
 </style>
