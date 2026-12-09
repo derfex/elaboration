@@ -1,4 +1,4 @@
-import { assertDefined } from '|integrator/temp-libs/dev/dev-error.utility'
+import { assertDefined } from '|integrator/dev/util-dev.adapter'
 
 export function parseCommoditiesNotes(notes: string): ParseCommoditiesReport {
   const commodities: ParseCommoditiesReportCommodity[] = []
