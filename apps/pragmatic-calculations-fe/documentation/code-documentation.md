@@ -45,13 +45,13 @@ import AppUser from '||/integrator/ui/app-users/AppUser.vue'
 </script>
 
 <template>
-  <!-- TODO: Investigate. It does not work. -->
+  <!-- TODO: Investigate. Such path alias does not work. -->
   <img alt="Vue logo" src="||/integrator/ui/vue-example/assets/logo.svg" />
 </template>
 
 <style lang="sass" scoped>
 @use 'sass:math'
-// TODO: Investigate. It does not work.
+// TODO: Investigate. Such path alias does not work.
 @use '||/integrator/ui/ui-kit/ui-kit'
 
 // …
