@@ -240,6 +240,7 @@ Goals:
 - `NoInfer<…>`
 - `ReadonlyMap<…, …>`
 - `ReadonlySet<…>`
+- `Required<…>`
 - `ReturnType<…>`
 
 - `declare module …`
