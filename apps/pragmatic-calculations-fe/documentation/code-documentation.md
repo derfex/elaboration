@@ -12,13 +12,13 @@ so when sorting in ascending order, internal imports will be placed after third-
 
 There are a few character variants whose code is greater than the codes of the letters of the English alphabet and which can be entered from a keyboard.
 
-| symbol | code  |
-|--------|-------|
-| `'z'`  | `122` |
-| `'{'`  | `123` |
-| `'\|'` | `124` |
-| `'}'`  | `125` |
-| `'~'`  | `126` |
+| character |  code |
+|----------:|------:|
+|     `'z'` | `122` |
+|     `'{'` | `123` |
+|    `'\|'` | `124` |
+|     `'}'` | `125` |
+|     `'~'` | `126` |
 
 * Aliases with `'~'` looks good. But we can not use them because of [vue-loader's transform rules][vue-loader's transform rules].
 * `'{'` and `'}'` looks strange.
@@ -28,9 +28,9 @@ So we use `'|'` for now.
 
 Another idea: `'§'`. Not all keyboards allow us to type `'§'` with one key.
 
-| symbol | code  |
-|--------|-------|
-| `'§'`  | `167` |
+| character |  code |
+|----------:|------:|
+|     `'§'` | `167` |
 
 ### Uniqueness
 
