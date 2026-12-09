@@ -45,11 +45,13 @@ import AppUser from '||/integrator/ui/app-users/AppUser.vue'
 </script>
 
 <template>
+  <!-- TODO: Investigate. It does not work. -->
   <img alt="Vue logo" src="||/integrator/ui/vue-example/assets/logo.svg" />
 </template>
 
 <style lang="sass" scoped>
 @use 'sass:math'
+// TODO: Investigate. It does not work.
 @use '||/integrator/ui/ui-kit/ui-kit'
 
 // …
@@ -58,7 +60,38 @@ import AppUser from '||/integrator/ui/app-users/AppUser.vue'
 
 ## Configuration
 
-Aliases must be configured in the file `tsconfig.json`.
+The aliases need to be configured.
+
+`tsconfig.json` — for correct TypeScript imports.
+
+```json
+{
+  "compilerOptions": {
+    "paths": {
+      "||/*": ["./src/*"]
+    }
+  }
+}
+```
+
+`vite.config.mts` — TODO: investigate.
+
+```typescript
+import { fileURLToPath, URL } from 'node:url'
+import { defineConfig, type UserConfig } from 'vite'
+
+export default defineConfig(
+  (): UserConfig => ({
+    // …
+    resolve: {
+      alias: {
+        '||': fileURLToPath(new URL('./src', import.meta.url)),
+      },
+    },
+    // …
+  })
+)
+```
 
 
 [vue-loader's transform rules]: https://vue-loader.vuejs.org/guide/asset-url.html#transform-rules
