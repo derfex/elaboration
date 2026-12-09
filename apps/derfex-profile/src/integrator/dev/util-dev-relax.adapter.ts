@@ -1,1 +1,1 @@
-export { relax } from '~temp-libs/dev/relax.utility'
+export { relax } from '|@elaboration/dev'
