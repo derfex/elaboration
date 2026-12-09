@@ -1,14 +1,12 @@
-# Pragmatic calculations
+# Pragmatic calculations front-end. Code documentation. Path aliases
 
-## Aliases
-
-### Additional goal
+## Additional purpose
 
 To shorten internal paths for imports, `|` characters are used.
 The `|` character code is greater than the codes of the English alphabet characters and the `@` character,
 so when sorting in ascending order, internal imports will be placed after third-party imports.
 
-#### What other options are there?
+### What other options are there?
 
 There are a few character variants whose code is greater than the codes of the letters of the English alphabet and which can be entered from a keyboard.
 
@@ -32,11 +30,11 @@ Another idea: `'§'`. Not all keyboards allow us to type `'§'` with one key.
 |----------:|------:|
 |     `'§'` | `167` |
 
-### Uniqueness
+## Uniqueness
 
 To make the sequence more unique, `||` is used.
 
-#### Example
+## Example
 
 ```vue
 <script lang="ts" setup>
@@ -58,7 +56,7 @@ import AppUser from '||/integrator/ui/app-users/AppUser.vue'
 </style>
 ```
 
-### TypeScript and Vite
+## TypeScript and Vite
 
 Aliases must be configured in two files:
 1. `tsconfig.app.json` — for correct syntax highlighting.
