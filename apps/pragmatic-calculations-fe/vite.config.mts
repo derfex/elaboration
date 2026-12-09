@@ -1,6 +1,5 @@
 /// <reference types='vitest/config' />
 import viteVuePlugin from '@vitejs/plugin-vue'
-import { fileURLToPath, URL } from 'node:url'
 import { type ConfigEnv, defineConfig, type PluginOption, type UserConfig } from 'vite'
 import { VitePWA } from 'vite-plugin-pwa'
 import { viteStaticCopy } from 'vite-plugin-static-copy'
@@ -60,13 +59,6 @@ export default defineConfig(
     //   ],
     // },
     resolve: {
-      alias: {
-        '||': fileURLToPath(new URL('./src', import.meta.url)),
-        '|integrator': fileURLToPath(new URL('./src/integrator', import.meta.url)),
-        '|logic': fileURLToPath(new URL('./src/architecture/logic', import.meta.url)),
-        '|ui': fileURLToPath(new URL('./src/integrator/ui', import.meta.url)),
-        '|ui-kit': fileURLToPath(new URL('./src/integrator/ui-kit', import.meta.url)),
-      },
       tsconfigPaths: true,
     },
     root: import.meta.dirname,
