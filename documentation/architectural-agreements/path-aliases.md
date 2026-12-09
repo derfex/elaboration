@@ -101,7 +101,7 @@ Other ideas:
 
 To make the sequence more unique, `||` is used.
 
-## Example
+## Examples
 
 ### TypeScript
 
