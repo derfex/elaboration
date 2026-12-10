@@ -14,5 +14,5 @@ Details and explanation are described in
 [documentation/architectural-agreements/path-aliases][root-documentation-path-aliases:additional-purpose].
 
 
-[root-documentation-path-aliases]: ../../../documentation/architectural-agreements/code-documentation.md
-[root-documentation-path-aliases:additional-purpose]: ../../../documentation/architectural-agreements/code-documentation.md#Additional-purpose
+[root-documentation-path-aliases]: ../../../documentation/architectural-agreements/path-aliases.md
+[root-documentation-path-aliases:additional-purpose]: ../../../documentation/architectural-agreements/path-aliases.md#Additional-purpose
