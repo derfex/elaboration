@@ -84,10 +84,10 @@ There are a few character variants whose code is greater than the codes of the l
 |     `'}'` | `125` |
 |     `'~'` | `126` |
 
-* Aliases with `'~'` looks good.
+- Aliases with `'~'` looks good.
   But we can not use them with Vue because of [vue-loader's transform rules][vue-loader's transform rules].
-* `'{'` and `'}'` looks strange.
-* Microsoft Windows does not allow file names to be named using the '|' character.
+- `'{'` and `'}'` looks strange.
+- Microsoft Windows does not allow file names to be named using the '|' character.
 This means we have less to worry about ambiguity.
 So we use `'|'` for now.
 …and `~` sometimes.
