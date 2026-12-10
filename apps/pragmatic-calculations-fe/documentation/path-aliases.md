@@ -13,12 +13,6 @@ Purposes of using path aliases, examples, configuration, etc. are described in
 Details and explanation are described in
 [documentation/architectural-agreements/path-aliases][root-documentation-path-aliases:additional-purpose].
 
-## Examples
-
-Examples are described in
-[documentation/architectural-agreements/path-aliases][root-documentation-path-aliases:examples].
-
 
 [root-documentation-path-aliases]: ../../../documentation/architectural-agreements/path-aliases.md
 [root-documentation-path-aliases:additional-purpose]: ../../../documentation/architectural-agreements/path-aliases.md#Additional-purpose
-[root-documentation-path-aliases:examples]: ../../../documentation/architectural-agreements/path-aliases.md#Examples
