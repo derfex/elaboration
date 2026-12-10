@@ -19,6 +19,6 @@ Examples are described in
 [documentation/architectural-agreements/path-aliases][root-documentation-path-aliases:examples]
 
 
-[root-documentation-path-aliases]: ../../../documentation/architectural-agreements/code-documentation.md
-[root-documentation-path-aliases:additional-purpose]: ../../../documentation/architectural-agreements/code-documentation.md#Additional-purpose
-[root-documentation-path-aliases:examples]: ../../../documentation/architectural-agreements/code-documentation.md#Examples
+[root-documentation-path-aliases]: ../../../documentation/architectural-agreements/path-aliases.md
+[root-documentation-path-aliases:additional-purpose]: ../../../documentation/architectural-agreements/path-aliases.md#Additional-purpose
+[root-documentation-path-aliases:examples]: ../../../documentation/architectural-agreements/path-aliases.md#Examples
