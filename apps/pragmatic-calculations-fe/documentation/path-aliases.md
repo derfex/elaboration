@@ -1,4 +1,4 @@
-# Elaboration (web front-end and node). Code documentation. Path aliases
+# Pragmatic calculations front-end. Code documentation. Path aliases
 
 Purposes of using path aliases:
 

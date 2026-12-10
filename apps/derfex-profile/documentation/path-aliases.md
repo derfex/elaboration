@@ -1,6 +1,7 @@
-# Web-invitation front-end. Code documentation. Path aliases
+# `derfex` profile front-end. Code documentation. Path aliases
 
-Purposes of using path aliases are described in [documentation/path-aliases][root-documentation-path-aliases].
+Purposes of using path aliases, examples, configuration, etc. are described in
+[documentation/architectural-agreements/path-aliases][root-documentation-path-aliases].
 
 ## Additional purpose
 
@@ -12,7 +13,7 @@ Purposes of using path aliases are described in [documentation/path-aliases][roo
 Group imports in the following order:
 - Import paths for third-party NPM packages.
 - Import paths for internal libraries.
-- Import paths for files specific to a particular project (`web-invitation`).
+- Import paths for files specific to a particular project (`derfex-profile`).
 
 For a universal solution, we use alphabetical sorting. It is enough to consider the first character.
 
@@ -92,15 +93,11 @@ Other ideas:
 |         … |     … |
 |     `'§'` | `167` |
 
-## Example
+## Examples
 
-```typescript
-import { defineConfig, type UserConfig } from 'vite'
-import { assertDefined } from '|@elaboration/dev'
-import { example } from '~integrator/example'
-
-// …
-```
+Examples are described in
+[documentation/architectural-agreements/path-aliases][root-documentation-path-aliases:examples]
 
 
-[root-documentation-path-aliases]: ../../../documentation/path-aliases.md
+[root-documentation-path-aliases]: ../../../documentation/architectural-agreements/code-documentation.md
+[root-documentation-path-aliases:examples]: ../../../documentation/architectural-agreements/code-documentation.md#Examples

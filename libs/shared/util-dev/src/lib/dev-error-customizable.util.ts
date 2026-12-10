@@ -11,6 +11,10 @@ export class DevErrorUtility {
     this.#generateMessageFunction = generateDevMessageFunction(this.#errorPrefix, this.#errorDefaultMessage)
   }
 
+  public generateMessage(message: string): string {
+    return this.#generateMessageFunction(message)
+  }
+
   public newDevError(message: string): Error {
     return new Error(this.#generateMessageFunction(message))
   }
