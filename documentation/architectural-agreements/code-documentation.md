@@ -1,3 +1,7 @@
+<!--
+TODO: Delete. Will be replaced.
+-->
+
 # Elaboration (web front-end and node). Architectural agreements. Path aliases
 
 Purposes of using path aliases:
