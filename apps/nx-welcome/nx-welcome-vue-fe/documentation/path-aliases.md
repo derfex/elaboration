@@ -1,5 +1,3 @@
-[//]: # (TODO: Rename to `path-aliases.md`)
-
 # Nx welcome Vue front-end. Code documentation. Path aliases
 
 Purposes of using path aliases, examples, configuration, etc. are described in
