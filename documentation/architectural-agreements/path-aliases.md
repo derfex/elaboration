@@ -1,9 +1,4 @@
-# Pragmatic calculations front-end. Code documentation. Path aliases
-
-<!--
-TODO: Move to `architectural-agreements`.
 # Elaboration (web front-end and node). Architectural agreements. Path aliases
--->
 
 Purposes of using path aliases:
 
