@@ -11,9 +11,13 @@ Purposes of using path aliases:
 
 ## Additional purpose
 
+### Resume
+
 To shorten internal paths for imports, `|` characters are used.
 The `|` character code is greater than the codes of the English alphabet characters and the `@` character,
 so when sorting in ascending order, internal imports will be placed after third-party imports.
+
+### Explanation
 
 Group imports in the following order:
 - Import paths for third-party NPM packages.
@@ -53,6 +57,8 @@ and which can be entered from a keyboard.
 |     `'z'` | `122` |
 |         … |     … |
 |    `'\|'` | `124` |
+|         … |     … |
+|     `'~'` | `126` |
 
 The `|@elaboration/` characters are used to shorten the import paths of internal libraries.
 Note the first character in the sequence.
@@ -62,6 +68,7 @@ the import paths for internal libraries will be placed after the import paths fo
 
 The `|` character is used as a prefix to shorten the import paths of the project's files.
 The `|a` character codes are greater than `|@elaboration/` characters codes,
+the `~` character code is greater than `|` character code,
 so when sorting in ascending order,
 the import paths of the project's files will be placed after the import paths for internal libraries.
 
@@ -77,12 +84,13 @@ There are a few character variants whose code is greater than the codes of the l
 |     `'}'` | `125` |
 |     `'~'` | `126` |
 
-- Aliases with `'~'` looks good.
-  But we can not use them because of [vue-loader's transform rules][vue-loader's transform rules].
-- `'{'` and `'}'` looks strange.
-- Microsoft Windows does not allow file names to be named using the '|' character.
+* Aliases with `'~'` looks good.
+  But we can not use them with Vue because of [vue-loader's transform rules][vue-loader's transform rules].
+* `'{'` and `'}'` looks strange.
+* Microsoft Windows does not allow file names to be named using the '|' character.
 This means we have less to worry about ambiguity.
 So we use `'|'` for now.
+…and `~` sometimes.
 
 Other ideas:
 - `'¡'`, “Inverted Exclamation Mark”.
@@ -108,7 +116,8 @@ To make the sequence more unique, `||` is used.
 ```typescript
 import { defineConfig, type UserConfig } from 'vite'
 import { assertDefined } from '|@elaboration/dev'
-import { example } from '|integrator/example'
+import { example1 } from '|integrator/example1'
+import { example2 } from '~integrator/example2'
 
 // …
 ```
