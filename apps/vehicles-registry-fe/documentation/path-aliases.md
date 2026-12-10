@@ -1,6 +1,6 @@
 # Vehicles registry front-end. Code documentation. Path aliases
 
-Purposes of using path aliases are described in
+Purposes of using path aliases, examples, configuration, etc. are described in
 [documentation/architectural-agreements/path-aliases][root-documentation-path-aliases].
 
 ## Additional purpose
@@ -13,7 +13,7 @@ Purposes of using path aliases are described in
 Details and explanation are described in
 [documentation/architectural-agreements/path-aliases][root-documentation-path-aliases:additional-purpose]
 
-## Example
+## Examples
 
 Examples are described in
 [documentation/architectural-agreements/path-aliases][root-documentation-path-aliases:examples]
