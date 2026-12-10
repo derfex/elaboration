@@ -7,7 +7,7 @@
 ## Code documentation
 
 [Architectural agreements](documentation/architectural-agreements/architectural-agreements.md)  
-[Path aliases](documentation/architectural-agreements/code-documentation.md)  
+[Path aliases](documentation/architectural-agreements/path-aliases.md)  
 
 ## Migrations
 
