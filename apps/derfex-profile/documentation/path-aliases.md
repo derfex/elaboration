@@ -96,7 +96,7 @@ Other ideas:
 ## Examples
 
 Examples are described in
-[documentation/architectural-agreements/path-aliases][root-documentation-path-aliases:examples]
+[documentation/architectural-agreements/path-aliases][root-documentation-path-aliases:examples].
 
 
 [root-documentation-path-aliases]: ../../../documentation/architectural-agreements/code-documentation.md

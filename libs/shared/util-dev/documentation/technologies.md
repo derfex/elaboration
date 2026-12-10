@@ -17,7 +17,6 @@
 
 - `as const`
 - `asserts` (`asserts value is Type`)
-- `extends` (`<Type extends …>`)
 - `readonly`
 
 - `Required<…>`
