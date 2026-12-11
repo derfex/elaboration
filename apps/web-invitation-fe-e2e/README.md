@@ -8,7 +8,7 @@ It has no value.
 
 ## Launch
 
-To run `e2e` tests of `web-invitation` the application run `nx run web-invitation-e2e:e2e`.
+To run `e2e` tests of `web-invitation-fe` the application run `nx run web-invitation-fe-e2e:e2e`.
 
 ## Technologies
 
