@@ -6,7 +6,7 @@ import { viteStaticCopy } from 'vite-plugin-static-copy'
 // https://vitejs.dev/config
 export default defineConfig(
   (): UserConfig => ({
-    cacheDir: '../../node_modules/.vite/apps/web-invitation',
+    cacheDir: '../../node_modules/.vite/apps/web-invitation-fe',
     plugins: [
       viteAngularPlugin(),
       viteStaticCopy({
@@ -38,12 +38,12 @@ export default defineConfig(
     test: {
       coverage: {
         provider: 'v8' as const,
-        reportsDirectory: '../../coverage/apps/web-invitation',
+        reportsDirectory: '../../coverage/apps/web-invitation-fe',
       },
       environment: 'jsdom',
       globals: true,
       include: ['{src,tests}/**/*.{test,spec}.{js,mjs,cjs,ts,mts,cts,jsx,tsx}'],
-      name: 'web-invitation',
+      name: 'web-invitation-fe',
       reporters: ['default'],
       setupFiles: ['src/test-setup.ts'],
       watch: false,
