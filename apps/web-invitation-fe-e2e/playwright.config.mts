@@ -67,7 +67,7 @@ export default defineConfig({
   },
   /* Run your local dev server before starting the tests */
   webServer: {
-    command: 'npx nx run web-invitation:serve',
+    command: 'npx nx run web-invitation-fe:serve',
     cwd: workspaceRoot,
     reuseExistingServer: true,
     url: 'http://localhost:4200',

@@ -1,0 +1,9 @@
+{
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "implicitDependencies": ["web-invitation-fe"],
+  "name": "web-invitation-fe-e2e",
+  "projectType": "application",
+  "sourceRoot": "apps/web-invitation-fe-e2e/src",
+  "// targets": "to see all targets run: nx show project web-invitation-fe-e2e --web",
+  "targets": {}
+}

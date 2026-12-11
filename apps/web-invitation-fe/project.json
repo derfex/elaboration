@@ -1,9 +1,9 @@
 {
   "$schema": "../../node_modules/nx/schemas/project-schema.json",
-  "name": "web-invitation",
+  "name": "web-invitation-fe",
   "prefix": "app",
   "projectType": "application",
-  "sourceRoot": "apps/web-invitation/src",
+  "sourceRoot": "apps/web-invitation-fe/src",
   "tags": ["scope:web-invitation-fe", "type:app"],
   "targets": {
     "build": {
@@ -35,21 +35,21 @@
         "assets": [
           {
             "glob": "**/*",
-            "input": "apps/web-invitation/public"
+            "input": "apps/web-invitation-fe/public"
           }
         ],
-        "browser": "apps/web-invitation/src/main.ts",
+        "browser": "apps/web-invitation-fe/src/main.ts",
         "inlineStyleLanguage": "sass",
-        "outputPath": "dist/apps/web-invitation",
-        "styles": ["apps/web-invitation/src/styles.sass"],
-        "tsConfig": "apps/web-invitation/tsconfig.app.json"
+        "outputPath": "dist/apps/web-invitation-fe",
+        "styles": ["apps/web-invitation-fe/src/styles.sass"],
+        "tsConfig": "apps/web-invitation-fe/tsconfig.app.json"
       },
       "outputs": ["{options.outputPath}"]
     },
     "extract-i18n": {
       "executor": "@angular/build:extract-i18n",
       "options": {
-        "buildTarget": "web-invitation:build"
+        "buildTarget": "web-invitation-fe:build"
       }
     },
     "lint": {
@@ -58,10 +58,10 @@
     "serve": {
       "configurations": {
         "development": {
-          "buildTarget": "web-invitation:build:development"
+          "buildTarget": "web-invitation-fe:build:development"
         },
         "production": {
-          "buildTarget": "web-invitation:build:production"
+          "buildTarget": "web-invitation-fe:build:production"
         }
       },
       "continuous": true,
@@ -72,19 +72,19 @@
       "continuous": true,
       "executor": "@nx/web:file-server",
       "options": {
-        "buildTarget": "web-invitation:build",
+        "buildTarget": "web-invitation-fe:build",
         "port": 4200,
         "spa": true,
-        "staticFilePath": "dist/apps/web-invitation/browser"
+        "staticFilePath": "dist/apps/web-invitation-fe/browser"
       }
     },
     "test": {
       "options": {
-        "coverage.reportsDirectory": "../../../coverage/apps/web-invitation"
+        "coverage.reportsDirectory": "../../../coverage/apps/web-invitation-fe"
       },
       "outputs": [
         "{projectRoot}/{options.coverage.reportsDirectory}",
-        "{workspaceRoot}/coverage/apps/web-invitation"
+        "{workspaceRoot}/coverage/apps/web-invitation-fe"
       ]
     }
   }
