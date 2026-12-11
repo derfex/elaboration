@@ -371,7 +371,7 @@ Used directly by the applications:
 - [`pet-shop-fe-e2e`](../apps/pet-shop-fe-e2e)
 - [`pragmatic-calculations-fe-e2e`](../apps/pragmatic-calculations-fe-e2e)
 - [`vehicles-registry-fe-e2e`](../apps/vehicles-registry-fe-e2e)
-- [`web-invitation-e2e`](../apps/web-invitation-e2e)
+- [`web-invitation-fe-e2e`](../apps/web-invitation-fe-e2e)
 
 ### `eslint-plugin-vue`
 
