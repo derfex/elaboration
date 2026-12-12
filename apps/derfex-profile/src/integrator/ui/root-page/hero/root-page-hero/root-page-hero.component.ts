@@ -1,5 +1,5 @@
 import { Component, computed, input } from '@angular/core'
-import { ArrowLeftIconComponent } from '~ui-kit/button/arrow-left-icon/arrow-left-icon.component'
+import { ArrowLeftIconComponent } from '~ui-kit/interactive/button/arrow-left-icon/arrow-left-icon.component'
 import { GitHubInvertocatLogotypeComponent } from '~ui/dx-contacts/logotypes/github-invertocat-logotype/github-invertocat-logotype.component'
 import { GmailLogotypeComponent } from '~ui/dx-contacts/logotypes/gmail-logotype/gmail-logotype.component'
 import { TelegramLogotypeComponent } from '~ui/dx-contacts/logotypes/telegram-logotype/telegram-logotype.component'
