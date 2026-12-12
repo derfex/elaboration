@@ -1,4 +1,5 @@
 @use '../../../ui-kit/identity/transitions'
+@use '../../../ui-kit/interactive/link/link'
 @use '../../../ui-kit/layout/layout'
 @use '../../../ui-kit/typography/typography'
 @use '../../../ui-kit/ui-kit'
@@ -13,7 +14,7 @@
 
 .app-link
   @include transitions.app-transitions_transition-mixin(color)
-  @include ui-kit.app-ui-kit_link-mixin
+  @include link.app-link_link-mixin
 
   display: inline-flex
   align-items: center
