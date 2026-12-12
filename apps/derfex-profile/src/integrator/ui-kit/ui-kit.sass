@@ -28,7 +28,8 @@
     color: var(--app-link--fg-color-selection)
 
 @mixin app-ui-kit_scrollbar-mixin
-  scroll-behavior: smooth
+  @media (prefers-reduced-motion: no-preference)
+    scroll-behavior: smooth
   scrollbar-width: thin
 
 @mixin app-ui-kit_switch-button-mixin
