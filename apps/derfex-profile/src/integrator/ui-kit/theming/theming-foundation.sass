@@ -14,6 +14,12 @@
     // TODO: `--app-color--on-background--theme` is unused.
     --app-color--on-background--theme: var(--app-color-primitive--white)
 
+    // ### Interactive
+
+    // #### States
+
+    @include _interactive-tertiary-semantic-dark-mixin
+
     --app-color--background--badge: var(--app-color-primitive--gray-094)
     --app-color--foreground--badge: var(--app-color-primitive--white)
 
@@ -38,6 +44,12 @@
     // TODO: `--app-color--on-background--theme` is unused.
     --app-color--on-background--theme: var(--app-color-primitive--black)
 
+    // ### Interactive
+
+    // #### States
+
+    @include _interactive-tertiary-semantic-light-mixin
+
     --app-color--background--badge: var(--app-color-primitive--gray-006)
     --app-color--foreground--badge: var(--app-color-primitive--black)
 
@@ -53,12 +65,52 @@
     @include _logotypes-light-mixin
 
   :root
+    // ## Component?
+
+    @include _buttons-tertiary_component-mixin
+
     // ## Semantic // Or Component?
 
     --app-root-surface--bg-color: var(--app-color--background--theme)
     --app-root-surface--fg-color: var(--app-color--foreground--theme)
 
     --app-overlay--bg-color: #{color-palette-utility.app-color-palette_color-mix(84, var(--app-color--background--theme), #0000)}
+
+@mixin _interactive-tertiary-semantic-dark-mixin
+  // ##### Background and on background
+
+  --app-color--background--base-state--tertiary: var(--app-color-primitive--gray-090)
+  --app-color--on-background--base-state--tertiary: var(--app-color-primitive--gray-010)
+  --app-color--on-background--base-state--tertiary--neutral: var(--app-color-primitive--gray-080)
+
+  --app-color--background--disabled--tertiary: var(--app-color-primitive--gray-095)
+  --app-color--on-background--disabled--tertiary: var(--app-color-primitive--gray-020)
+
+  --app-color--background--hover--tertiary: var(--app-color-primitive--gray-070)
+
+@mixin _interactive-tertiary-semantic-light-mixin
+  // ##### Background and on background
+
+  --app-color--background--base-state--tertiary: var(--app-color-primitive--gray-010)
+  --app-color--on-background--base-state--tertiary: var(--app-color-primitive--gray-090)
+  --app-color--on-background--base-state--tertiary--neutral: var(--app-color-primitive--gray-020)
+
+  --app-color--background--disabled--tertiary: var(--app-color-primitive--gray-005)
+  --app-color--on-background--disabled--tertiary: var(--app-color-primitive--gray-080)
+
+  --app-color--background--hover--tertiary: var(--app-color-primitive--gray-030)
+
+// `bg` — “background”.
+// `ob` — “on-background”.
+// `fg` — “foreground”.
+@mixin _buttons-tertiary_component-mixin
+  --app-button-tertiary--bg-color: var(--app-color--background--base-state--tertiary)
+  --app-button-tertiary--ob-color: var(--app-color--on-background--base-state--tertiary)
+  --app-button-tertiary--disabled--bg-color: var(--app-color--background--disabled--tertiary)
+  --app-button-tertiary--disabled--ob-color: var(--app-color--on-background--disabled--tertiary)
+  --app-button-tertiary--hover--bg-color: var(--app-color--background--hover--tertiary)
+
+// ## Other
 
 @mixin _logotypes-dark-mixin
   --app-angular-logotype-fill-color: #fff
