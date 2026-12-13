@@ -1,6 +1,11 @@
 @mixin app-switch-button_button-mixin
+  $_padding-block: 4px
+  $_padding-inline: 8px
+
+  $_padding: $_padding-block $_padding-inline
+
   border: none
-  padding: 4px 8px
+  padding: $_padding
   line-height: initial
 
   &:not(:disabled)
