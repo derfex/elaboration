@@ -26,6 +26,8 @@
     --app-color--decor--foggy: var(--app-color-primitive--gray-094)
     --app-color--decor--fuzzy: var(--app-color-primitive--gray-097)
 
+    @include _logotypes-dark-mixin
+
   #{$_app-color-scheme-light-selector}
     color-scheme: light
 
@@ -48,6 +50,8 @@
     --app-color--decor--foggy: var(--app-color-primitive--gray-006)
     --app-color--decor--fuzzy: var(--app-color-primitive--gray-003)
 
+    @include _logotypes-light-mixin
+
   :root
     // ## Semantic // Or Component?
 
@@ -56,20 +60,20 @@
 
     --app-overlay--bg-color: #{color-palette-utility.app-color-palette_color-mix(84, var(--app-color--background--theme), #0000)}
 
-  #{$_app-color-scheme-dark-selector}
-    --app-angular-logotype-fill-color: #fff
-    --app-git-logotype-sign-color: #fff
-    --app-git-logotype-text-color: #fff
-    --app-github-invertocat-logotype-color: #fff
-    --app-github-logotype-fill-color: #fff
-    --app-html5-logotype-text-fill-color: #fff
-    --app-node-js-logotype-text-fill-color: #fff
+@mixin _logotypes-dark-mixin
+  --app-angular-logotype-fill-color: #fff
+  --app-git-logotype-sign-color: #fff
+  --app-git-logotype-text-color: #fff
+  --app-github-invertocat-logotype-color: #fff
+  --app-github-logotype-fill-color: #fff
+  --app-html5-logotype-text-fill-color: #fff
+  --app-node-js-logotype-text-fill-color: #fff
 
-  #{$_app-color-scheme-light-selector}
-    --app-angular-logotype-fill-color: #0f0f11
-    --app-git-logotype-sign-color: #f03c2e
-    --app-git-logotype-text-color: #362701
-    --app-github-invertocat-logotype-color: #24292f
-    --app-github-logotype-fill-color: #151013
-    --app-html5-logotype-text-fill-color: #000
-    --app-node-js-logotype-text-fill-color: #333
+@mixin _logotypes-light-mixin
+  --app-angular-logotype-fill-color: #0f0f11
+  --app-git-logotype-sign-color: #f03c2e
+  --app-git-logotype-text-color: #362701
+  --app-github-invertocat-logotype-color: #24292f
+  --app-github-logotype-fill-color: #151013
+  --app-html5-logotype-text-fill-color: #000
+  --app-node-js-logotype-text-fill-color: #333
