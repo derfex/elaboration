@@ -7,6 +7,16 @@
   border: none
   padding: $_padding
   line-height: initial
+  background: var(--app-button-tertiary--base-state--bg-color)
+  color: var(--app-button-tertiary--base-state--ob-color)
 
   &:not(:disabled)
     cursor: pointer
+
+  @media (hover: hover)
+    &:not(:disabled):hover
+      background: var(--app-button-tertiary--hover--bg-color)
+
+  &:disabled
+    background: var(--app-button-tertiary--disabled--bg-color)
+    color: var(--app-button-tertiary--disabled--ob-color)
