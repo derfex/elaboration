@@ -1,0 +1,11 @@
+@mixin app-link_link-mixin
+  text-decoration: none
+  color: var(--app-link--fg-color)
+
+  &:hover
+    color: var(--app-link--fg-color-hover)
+
+  ::selection
+    text-decoration: underline
+    background: transparent
+    color: var(--app-link--fg-color-selection)

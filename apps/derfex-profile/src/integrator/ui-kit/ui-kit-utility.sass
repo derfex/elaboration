@@ -1,0 +1,12 @@
+// # Scroll
+
+// Allocate space for a scroll bar.
+// This requires the additional setting of the `overflow` CSS property. For example, `overflow-y: auto`.
+@mixin app-ui-kit-utility_allocate-scrollbar-mixin
+  scrollbar-gutter: stable
+  scrollbar-width: thin
+
+@mixin app-ui-kit-utility_scrollbar-mixin
+  @include app-ui-kit-utility_allocate-scrollbar-mixin
+  @media (prefers-reduced-motion: no-preference)
+    scroll-behavior: smooth

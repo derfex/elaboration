@@ -1,5 +1,5 @@
 @use '../../ui-kit/layout/layout'
-@use '../../ui-kit/ui-kit'
+@use '../../ui-kit/ui-kit-utility'
 
 :host
   display: grid
@@ -17,9 +17,15 @@
 .app-scrollable-container
   grid-area: scrollable-container
 
+.app-header-section-container
+  @media (layout.$app-device-width-small <= width)
+    overflow-y: auto
+
+    @include ui-kit-utility.app-ui-kit-utility_allocate-scrollbar-mixin
+
 .app-scrollable-container
   display: flex
   flex-direction: column
   overflow-y: auto
 
-  @include ui-kit.app-ui-kit_scrollbar-mixin
+  @include ui-kit-utility.app-ui-kit-utility_scrollbar-mixin

@@ -20,9 +20,13 @@ They contain fundamental definitions such as CSS custom properties and basic CSS
 
 ### `*-utility.sass`
 
-Also: `*-util.sass`.
-
 Files with the `*-utility.sass` postfix can be used by files `*-foundation.sass` and `*.sass`.
 They contain utility mixins.
 From the perspective of CSS architecture, these files may be redundant,
 making them the first candidates for reorganization.
+
+### Mixins
+
+```sass
+@mixin app-<file_name_as_category>_<primary_idea_name>-mixin
+```

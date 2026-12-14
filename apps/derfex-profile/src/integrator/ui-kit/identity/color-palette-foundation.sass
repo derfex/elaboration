@@ -1,7 +1,7 @@
-@use 'color-palette-util'
+@use 'color-palette-utility'
 
 @function _app-color-mix-bw($_percent)
-  @return color-palette-util.app-color-palette_color-mix-vars($_percent, --app-color-primitive--black, --app-color-primitive--white)
+  @return color-palette-utility.app-color-palette_color-mix-vars($_percent, --app-color-primitive--black, --app-color-primitive--white)
 
 @mixin app-color-palette-foundation_custom-properties-mixin
   // # Colors, shades, tints, tones
@@ -26,13 +26,7 @@
   // ## Primitive
 
   :root
-    // ### Brand
-
-    --dx-color-primitive--crayola-dark-blue: #16d
-
-    --dx-color-primitive--crayola-dark-blue--transparent-500: color-mix(in display-p3, var(--dx-color-primitive--crayola-dark-blue), #0000)
-
-    // ### Black, gray, white
+    // ### Neutral palette
 
     --app-color-primitive--black: #000
     --app-color-primitive--white: #fff
@@ -80,6 +74,12 @@
     // 098 — used
     // 099 — unused
 
+    // ### Primary palette
+
+    --dx-color-primitive--crayola-dark-blue: #16d
+
+    --dx-color-primitive--crayola-dark-blue--transparent-500: color-mix(in display-p3, var(--dx-color-primitive--crayola-dark-blue), #0000)
+
   // ## Semantic
 
   :root
@@ -92,7 +92,7 @@
 
   :root
     --app-gradient-color-from: var(--app-color--foreground--brand)
-    --app-gradient-color-to: #{color-palette-util.app-color-palette_color-mix-50-vars(--app-gradient-color-from, --app-color-primitive--white)}
+    --app-gradient-color-to: #{color-palette-utility.app-color-palette_color-mix-50-vars(--app-gradient-color-from, --app-color-primitive--white)}
     --app-gradient-diagonal: linear-gradient(135deg, var(--app-gradient-color-from) 0%, var(--app-gradient-color-to) 100%)
 
     --app-selection--bg-color: var(--dx-color-primitive--crayola-dark-blue--transparent-500)

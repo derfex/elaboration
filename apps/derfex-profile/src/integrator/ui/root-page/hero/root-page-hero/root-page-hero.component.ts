@@ -1,5 +1,5 @@
 import { Component, computed, input } from '@angular/core'
-import { ArrowLeftIconComponent } from '~ui-kit/button/arrow-left-icon/arrow-left-icon.component'
+import { ArrowLeftIconComponent } from '~ui-kit/interactive/button/arrow-left-icon/arrow-left-icon.component'
 import { GitHubInvertocatLogotypeComponent } from '~ui/dx-contacts/logotypes/github-invertocat-logotype/github-invertocat-logotype.component'
 import { GmailLogotypeComponent } from '~ui/dx-contacts/logotypes/gmail-logotype/gmail-logotype.component'
 import { TelegramLogotypeComponent } from '~ui/dx-contacts/logotypes/telegram-logotype/telegram-logotype.component'
@@ -27,22 +27,22 @@ export class RootPageHeroComponent {
 
   readonly #titleParts = computed<TitleParts>(() => {
     const title = this.titleXML()
-    const [start, rest] = title.split('<highlight>')
+    const [begin, rest] = title.split('<highlight>')
     const [highlight, end] = rest.split('</highlight>')
     return {
+      begin,
       end,
       highlight,
-      start,
     }
   })
 
+  protected readonly titleBeginText = computed<string>(() => this.#titleParts().begin)
   protected readonly titleEndText = computed<string>(() => this.#titleParts().end)
   protected readonly titleHighlightText = computed<string>(() => this.#titleParts().highlight)
-  protected readonly titleStartText = computed<string>(() => this.#titleParts().start)
 }
 
 interface TitleParts {
+  readonly begin: string
   readonly end: string
   readonly highlight: string
-  readonly start: string
 }

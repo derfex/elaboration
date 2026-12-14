@@ -1,0 +1,57 @@
+@use '../../identity/transitions'
+@use '../../layout/layout'
+
+@mixin app-switch-button_button-mixin
+  $_expected-height: 24px
+  $_flex-gap: 4px
+  $_mark-width: 8px
+  $_padding-block: 4px
+  $_padding-inline: 8px
+
+  $_line-height: $_expected-height - 2 * $_padding-block
+  $_padding: $_padding-block $_padding-inline
+
+  display: inline-flex
+  align-items: center
+  gap: $_flex-gap
+  border: none
+  padding: $_padding
+  font-family: inherit
+  font-size: 14px
+  letter-spacing: 0.03em
+  line-height: $_line-height
+  background: var(--app-button-tertiary--base-state--bg-color)
+  color: var(--app-button-tertiary--base-state--ob-color)
+
+  @include transitions.app-transitions_transition-mixin(background, color)
+
+  &:not(:disabled)
+    cursor: pointer
+
+  &::before
+    content: ''
+    width: $_mark-width
+    height: $_mark-width
+    background: var(--app-button-tertiary--base-state--neutral--ob-color)
+
+  &[aria-checked="true"]::before
+    background: var(--app-color--foreground--brand)
+
+  @media (hover: hover)
+    &:not(:disabled):hover
+      background: var(--app-button-tertiary--hover--bg-color)
+
+  &:disabled
+    background: var(--app-button-tertiary--disabled--bg-color)
+    color: var(--app-button-tertiary--disabled--ob-color)
+
+  // TODO: Delete once the settings panel has been created.
+  @media (layout.$app-device-width-small >= width)
+    gap: 2px
+    padding-inline: 6px
+    font-size: 13px
+
+  &::before
+    content: ''
+    width: 2px
+    height: 5px

@@ -1,7 +1,10 @@
-@use '../../../ui-kit/ui-kit'
+@use '../../../ui-kit/interactive/switch-button/switch-button'
 
 :host
   display: block
 
 .app-color-scheme-item
-  @include ui-kit.app-ui-kit_switch-button-mixin
+  @include switch-button.app-switch-button_button-mixin
+
+.app-radio-group
+  display: flex
