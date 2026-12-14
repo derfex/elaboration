@@ -108,6 +108,7 @@ Goals:
   - `grid-template-columns: subgrid`
 - CSS Houdini
   - Custom Properties & Values
+- `@keyframes`
 - `@media`
   - `@media (min-width: …)`
   - `@media (… <= width)`
