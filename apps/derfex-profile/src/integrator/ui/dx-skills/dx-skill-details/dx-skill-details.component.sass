@@ -30,10 +30,17 @@
 
   @include transitions.app-transitions_transition-mixin(opacity)
 
-  opacity: .6
+  @media (hover: hover)
+    opacity: .6
 
-  &:hover
-    opacity: 1
+    &:hover
+      opacity: 1
+
+  @media (hover: none)
+    opacity: .95
+
+    &:active
+      opacity: 1
 
 .app-ng-content-and-link-and-short-description-and-title-container
   display: flex
