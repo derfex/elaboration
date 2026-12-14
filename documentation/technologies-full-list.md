@@ -122,6 +122,7 @@ Goals:
   - `@media (… <= width)`
   - `@media (… < width)`, `@media (width > …)`
   - `@media (hover: hover)`
+  - `@media (hover: none)`
   - `@media (prefers-reduced-motion: no-preference)`
   - `@media screen`
 - `field-sizing: content`

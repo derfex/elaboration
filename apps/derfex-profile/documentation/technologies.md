@@ -78,6 +78,8 @@
   - Custom Properties & Values
 - `@media`
   - `@media (… <= width)`
+  - `@media (hover: hover)`
+  - `@media (hover: none)`
   - `@media (prefers-reduced-motion: no-preference)`
 
 ## ECMAScript

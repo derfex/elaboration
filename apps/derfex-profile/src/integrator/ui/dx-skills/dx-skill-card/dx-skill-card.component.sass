@@ -12,9 +12,14 @@
 
   @include transitions.app-transitions_transition-mixin(filter, opacity)
 
-  filter: grayscale(1)
-  opacity: .7
+  @media (hover: hover)
+    filter: grayscale(1)
+    opacity: .7
 
-  &:hover
-    filter: grayscale(0)
-    opacity: 1
+    &:hover
+      filter: grayscale(0)
+      opacity: 1
+
+  @media (hover: none)
+    filter: grayscale(.7)
+    opacity: .7
