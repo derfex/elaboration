@@ -1,12 +1,14 @@
 @mixin app-switch-button_button-mixin
+  $_expected-height: 24px
   $_padding-block: 4px
   $_padding-inline: 8px
 
+  $_line-height: $_expected-height - 2 * $_padding-block
   $_padding: $_padding-block $_padding-inline
 
   border: none
   padding: $_padding
-  line-height: initial
+  line-height: $_line-height
   background: var(--app-button-tertiary--base-state--bg-color)
   color: var(--app-button-tertiary--base-state--ob-color)
 
