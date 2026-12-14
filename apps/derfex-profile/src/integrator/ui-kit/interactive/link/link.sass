@@ -1,9 +1,11 @@
 @mixin app-link_link-mixin
-  text-decoration: none
   color: var(--app-link--fg-color)
 
-  &:hover
-    color: var(--app-link--fg-color-hover)
+  @media (hover: hover)
+    text-decoration: none
+
+    &:hover
+      color: var(--app-link--fg-color-hover)
 
   ::selection
     text-decoration: underline
