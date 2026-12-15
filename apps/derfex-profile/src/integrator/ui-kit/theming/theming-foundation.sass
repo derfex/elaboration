@@ -81,6 +81,14 @@
     @include _buttons-tertiary_component-mixin
     @include _overlay_component-mixin
 
+
+@mixin _brand_semantic-mixin
+  $_brand: var(--dx-color-primitive--crayola-dark-blue)
+
+  --app-color--background--brand-ob-theme: #{color-palette-utility.app-color-palette_color-mix(84, var(--app-color--background--theme), #0000)}
+  --app-color--on-background--brand-ob-theme: #{$_brand}
+
+
 @mixin _interactive-tertiary-semantic-dark-mixin
   // ##### Background and on background
 
@@ -117,10 +125,12 @@
   --app-button-tertiary--hover--bg-color: var(--app-color--background--hover--tertiary)
 
 @mixin _overlay_semantic-mixin
-  --app-color--background--overlay: #{color-palette-utility.app-color-palette_color-mix(84, var(--app-color--background--theme), #0000)}
+  --app-color--background--overlay: var(--app-color--background--brand-ob-theme)
+  --app-color--on-background--overlay: var(--app-color--on-background--brand-ob-theme)
 
 @mixin _overlay_component-mixin
   --app-overlay--bg-color: var(--app-color--background--overlay)
+  --app-overlay--ob-color: var(--app-color--on-background--overlay)
 
 // ## Other
 
