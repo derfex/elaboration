@@ -23,9 +23,9 @@
 - Semantic
     - Colors
         - `background`
-        - `on-background`
-        - `foreground`
-        - `stroke`
+        - `on-background` — cannot be used without a corresponding `background`.
+        - `foreground` — cannot be used with `background`, except for the default root `background`.
+        - `stroke` — includes, but is not limited to, `border` and `outline`.
         <details>
             <summary>Examples</summary>
 
