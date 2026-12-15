@@ -76,6 +76,7 @@
 - CSS grid layout
 - CSS Houdini
   - Custom Properties & Values
+- `@keyframes`
 - `@media`
   - `@media (… <= width)`
   - `@media (hover: hover)`
