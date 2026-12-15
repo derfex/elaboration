@@ -33,7 +33,7 @@
             `--app-color--background--base-state--primary`
             `--app-color--on-background--base-state--primary`
             `--app-color--on-background--base-state--primary--neutral`
-            `--app-color--foreground--brand`
+            `--app-color--foreground--brand-fg`
             `--app-color--stroke--base-state--primary`
         </details>
 - Component
