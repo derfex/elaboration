@@ -87,11 +87,13 @@
 
     // TODO: Do we need to use `accent` in `--app-color--accent--brand`?
     --app-color--accent--brand: var(--dx-color-primitive--crayola-dark-blue)
+    --app-color--background--brand-bg: #{$_brand}
+    --app-color--on-background--brand-bg: var(--app-color-primitive--white)
     --app-color--foreground--brand-fg: #{$_brand}
     --app-color--foreground--neutral: var(--app-color-primitive--gray-050)
 
-    --app-color--background--base-state--primary: #{$_brand}
-    --app-color--on-background--base-state--primary: var(--app-color-primitive--white)
+    --app-color--background--base-state--primary: var(--app-color--background--brand-bg)
+    --app-color--on-background--base-state--primary: var(--app-color--on-background--brand-bg)
     --app-color--stroke--base-state--primary: #{$_brand}
 
   // ## Component
