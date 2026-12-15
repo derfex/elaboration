@@ -83,10 +83,16 @@
   // ## Semantic
 
   :root
+    $_brand: var(--dx-color-primitive--crayola-dark-blue)
+
     // TODO: Do we need to use `accent` in `--app-color--accent--brand`?
     --app-color--accent--brand: var(--dx-color-primitive--crayola-dark-blue)
     --app-color--foreground--brand: var(--dx-color-primitive--crayola-dark-blue)
     --app-color--foreground--neutral: var(--app-color-primitive--gray-050)
+
+    --app-color--background--base-state--primary: #{$_brand}
+    --app-color--on-background--base-state--primary: var(--app-color-primitive--white)
+    --app-color--stroke--base-state--primary: #{$_brand}
 
   // ## Component
 

@@ -1,4 +1,5 @@
 @use './identity/identity-foundation'
+@use './interactive/button/button-foundation'
 @use './reset-foundation'
 @use './theming/theming-foundation'
 @use './typography/typography-foundation'
@@ -8,6 +9,7 @@
   @include identity-foundation.app-identity-foundation_styles-mixin
   @include theming-foundation.app-theming-foundation_styles-mixin
   @include typography-foundation.app-typography-foundation_styles-mixin
+  @include button-foundation.app-button-foundation_styles-mixin
 
   :root
     // ## Semantic. Auxiliary
