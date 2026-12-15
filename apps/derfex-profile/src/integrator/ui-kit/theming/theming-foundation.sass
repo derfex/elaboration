@@ -65,6 +65,10 @@
     @include _logotypes-light-mixin
 
   :root
+    // ## Semantic
+
+    @include _overlay_semantic-mixin
+
     // ## Component
 
     --app-root-surface--bg-color: var(--app-color--background--theme)
@@ -108,8 +112,11 @@
   --app-button-tertiary--disabled--ob-color: var(--app-color--on-background--disabled--tertiary)
   --app-button-tertiary--hover--bg-color: var(--app-color--background--hover--tertiary)
 
+@mixin _overlay_semantic-mixin
+  --app-color--background--overlay: #{color-palette-utility.app-color-palette_color-mix(84, var(--app-color--background--theme), #0000)}
+
 @mixin _overlay_component-mixin
-  --app-overlay--bg-color: #{color-palette-utility.app-color-palette_color-mix(84, var(--app-color--background--theme), #0000)}
+  --app-overlay--bg-color: var(--app-color--background--overlay)
 
 // ## Other
 
