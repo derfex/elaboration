@@ -1,3 +1,4 @@
+@use './identity/color-palette-utility'
 @use './identity/identity-foundation'
 @use './interactive/button/button-foundation'
 @use './interactive/link/link-foundation'
@@ -16,7 +17,8 @@
   :root
     // ## Semantic. Auxiliary
 
-    --app-color-auxiliary--brand--to--background--theme--050: color-mix(in display-p3, var(--app-color--foreground--brand-fg), var(--app-color--background--theme))
+    $_brand--to--background--theme--050: color-palette-utility.app-color-palette_color-mix-50-vars(--app-color--foreground--brand-fg, --app-color--background--theme)
+    --app-color-auxiliary--brand--to--background--theme--050: #{$_brand--to--background--theme--050}
     --app-color-auxiliary--foreground--brand--to--background--theme--050: var(--app-color-auxiliary--brand--to--background--theme--050)
 
   // ## Init
