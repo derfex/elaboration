@@ -11,8 +11,6 @@
   @include identity-foundation.app-identity-foundation_styles-mixin
   @include theming-foundation.app-theming-foundation_styles-mixin
   @include typography-foundation.app-typography-foundation_styles-mixin
-  @include link-foundation.app-link-foundation_styles-mixin
-  @include button-foundation.app-button-foundation_styles-mixin
 
   :root
     // ## Semantic. Auxiliary
@@ -20,6 +18,11 @@
     $_brand--to--background--theme--050: color-palette-utility.app-color-palette_color-mix-50-vars(--app-color--foreground--brand-fg, --app-color--background--theme)
     --app-color-auxiliary--brand--to--background--theme--050: #{$_brand--to--background--theme--050}
     --app-color-auxiliary--foreground--brand--to--background--theme--050: var(--app-color-auxiliary--brand--to--background--theme--050)
+
+  // ## Component
+
+  @include link-foundation.app-link-foundation_styles-mixin
+  @include button-foundation.app-button-foundation_styles-mixin
 
   // ## Init
 
