@@ -29,11 +29,11 @@
         <details>
             <summary>Examples</summary>
 
-            Pattern: `--app-color--<scope of application>--<state>--<semantic level><?'--'<modifier name>>`.
+            Pattern: `--app-color--<scope of application>--<?state>--<semantic level><?'--'<modifier name>>`.
             `--app-color--background--base-state--primary`
             `--app-color--on-background--base-state--primary`
             `--app-color--on-background--base-state--primary--neutral`
-            `--app-color--foreground--base-state--primary`
+            `--app-color--foreground--brand`
             `--app-color--stroke--base-state--primary`
         </details>
 - Component
@@ -41,12 +41,12 @@
         <details>
             <summary>Examples</summary>
 
-            Pattern: `--app-<component name>--<state><?'--'<modifier name>>--<abbreviated scope of application>-color`.
+            Pattern: `--app-<component name>--<?state><?'--'<modifier name>>--<abbreviated scope of application>-color`.
             `--app-button-primary--base-state--bg-color`
             `--app-button-primary--base-state--ob-color`
             `--app-button-primary--base-state--neutral--ob-color`
-            `--app-button-primary--disabled--fg-color`
             `--app-button-primary--hover--st-color`
+            `--app-root-surface--fg-color`
         </details>
 
 ### Conventional designations
