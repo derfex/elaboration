@@ -2,15 +2,14 @@
 
 ## Design tokens
 
-- Primary
-  - Colors
-    - Neutral palette
-    - Primary palette
+- Primitive
+    - Colors
+        - Neutral palette
+        - Primary palette
 - Semantic
-  - Colors
-    - `background`
-    - `on-background`
-    - `foreground`
-    - `border`
-      - TODO?: rename to `stroke`?
+    - Colors
+        - `background`
+        - `on-background`
+        - `foreground`
+        - `stroke`
 - Component
