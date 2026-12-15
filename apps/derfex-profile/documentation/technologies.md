@@ -76,8 +76,11 @@
 - CSS grid layout
 - CSS Houdini
   - Custom Properties & Values
+- `@keyframes`
 - `@media`
   - `@media (… <= width)`
+  - `@media (hover: hover)`
+  - `@media (hover: none)`
   - `@media (prefers-reduced-motion: no-preference)`
 
 ## ECMAScript

@@ -50,7 +50,7 @@
     // 002 — used
     // 003 — used
     // 004 — unused
-    // 005 — unused
+    // 005 — used
     // 006 — used
     // 007 — unused
     // 008 — unused
@@ -68,7 +68,7 @@
     // 092 — unused
     // 093 — unused
     // 094 — used
-    // 095 — unused
+    // 095 — used
     // 096 — unused
     // 097 — used
     // 098 — used
@@ -83,15 +83,23 @@
   // ## Semantic
 
   :root
-    // TODO: Do we need to use `accent` in `--app-color--accent--brand`?
-    --app-color--accent--brand: var(--dx-color-primitive--crayola-dark-blue)
-    --app-color--foreground--brand: var(--dx-color-primitive--crayola-dark-blue)
+    $_brand: var(--dx-color-primitive--crayola-dark-blue)
+
+    --app-color--background--brand-bg: #{$_brand}
+    --app-color--on-background--brand-bg: var(--app-color-primitive--white)
+
+    --app-color--foreground--brand-fg: #{$_brand}
+
     --app-color--foreground--neutral: var(--app-color-primitive--gray-050)
+
+    --app-color--background--base-state--primary: var(--app-color--background--brand-bg)
+    --app-color--on-background--base-state--primary: var(--app-color--on-background--brand-bg)
+    --app-color--stroke--base-state--primary: #{$_brand}
 
   // ## Component
 
   :root
-    --app-gradient-color-from: var(--app-color--foreground--brand)
+    --app-gradient-color-from: var(--app-color--foreground--brand-fg)
     --app-gradient-color-to: #{color-palette-utility.app-color-palette_color-mix-50-vars(--app-gradient-color-from, --app-color-primitive--white)}
     --app-gradient-diagonal: linear-gradient(135deg, var(--app-gradient-color-from) 0%, var(--app-gradient-color-to) 100%)
 

@@ -20,6 +20,8 @@
 
     @include _interactive-tertiary-semantic-dark-mixin
 
+    // ### Semantic (continuation)
+
     --app-color--background--badge: var(--app-color-primitive--gray-094)
     --app-color--foreground--badge: var(--app-color-primitive--white)
 
@@ -27,7 +29,7 @@
 
     --app-color--foreground--interlinear: var(--app-color-primitive--gray-050)
 
-    --app-color--border--foggy: var(--app-color-primitive--gray-094)
+    --app-color--stroke--foggy: var(--app-color-primitive--gray-094)
 
     --app-color--decor--foggy: var(--app-color-primitive--gray-094)
     --app-color--decor--fuzzy: var(--app-color-primitive--gray-097)
@@ -50,6 +52,8 @@
 
     @include _interactive-tertiary-semantic-light-mixin
 
+    // ### Semantic (continuation)
+
     --app-color--background--badge: var(--app-color-primitive--gray-006)
     --app-color--foreground--badge: var(--app-color-primitive--black)
 
@@ -57,7 +61,7 @@
 
     --app-color--foreground--interlinear: var(--app-color-primitive--gray-050)
 
-    --app-color--border--foggy: var(--app-color-primitive--gray-006)
+    --app-color--stroke--foggy: var(--app-color-primitive--gray-006)
 
     --app-color--decor--foggy: var(--app-color-primitive--gray-006)
     --app-color--decor--fuzzy: var(--app-color-primitive--gray-003)
@@ -65,23 +69,33 @@
     @include _logotypes-light-mixin
 
   :root
-    // ## Component?
+    // ## Semantic
 
-    @include _buttons-tertiary_component-mixin
+    @include _overlay_semantic-mixin
 
-    // ## Semantic // Or Component?
+    // ## Component
 
     --app-root-surface--bg-color: var(--app-color--background--theme)
     --app-root-surface--fg-color: var(--app-color--foreground--theme)
 
-    --app-overlay--bg-color: #{color-palette-utility.app-color-palette_color-mix(84, var(--app-color--background--theme), #0000)}
+    @include _buttons-tertiary_component-mixin
+    @include _overlay_component-mixin
+
+
+@mixin _brand_semantic-mixin
+  $_brand: var(--dx-color-primitive--crayola-dark-blue)
+
+  --app-color--background--brand-ob-theme: #{color-palette-utility.app-color-palette_color-mix(84, var(--app-color--background--theme), #0000)}
+  --app-color--on-background--brand-ob-theme: #{$_brand}
+
 
 @mixin _interactive-tertiary-semantic-dark-mixin
   // ##### Background and on background
 
   --app-color--background--base-state--tertiary: var(--app-color-primitive--gray-090)
   --app-color--on-background--base-state--tertiary: var(--app-color-primitive--gray-010)
-  --app-color--on-background--base-state--tertiary--neutral: var(--app-color-primitive--gray-080)
+  --app-color--on-background--base-state--tertiary--ob-checked: var(--dx-color-primitive--crayola-dark-blue)
+  --app-color--on-background--base-state--tertiary--ob-neutral: var(--app-color-primitive--gray-080)
 
   --app-color--background--disabled--tertiary: var(--app-color-primitive--gray-095)
   --app-color--on-background--disabled--tertiary: var(--app-color-primitive--gray-020)
@@ -93,23 +107,30 @@
 
   --app-color--background--base-state--tertiary: var(--app-color-primitive--gray-010)
   --app-color--on-background--base-state--tertiary: var(--app-color-primitive--gray-090)
-  --app-color--on-background--base-state--tertiary--neutral: var(--app-color-primitive--gray-020)
+  --app-color--on-background--base-state--tertiary--ob-checked: var(--dx-color-primitive--crayola-dark-blue)
+  --app-color--on-background--base-state--tertiary--ob-neutral: var(--app-color-primitive--gray-020)
 
   --app-color--background--disabled--tertiary: var(--app-color-primitive--gray-005)
   --app-color--on-background--disabled--tertiary: var(--app-color-primitive--gray-080)
 
   --app-color--background--hover--tertiary: var(--app-color-primitive--gray-030)
 
-// `bg` — “background”.
-// `ob` — “on-background”.
-// `fg` — “foreground”.
 @mixin _buttons-tertiary_component-mixin
   --app-button-tertiary--base-state--bg-color: var(--app-color--background--base-state--tertiary)
   --app-button-tertiary--base-state--ob-color: var(--app-color--on-background--base-state--tertiary)
-  --app-button-tertiary--base-state--neutral--ob-color: var(--app-color--on-background--base-state--tertiary--neutral)
+  --app-button-tertiary--base-state--checked--ob-color: var(--app-color--on-background--base-state--tertiary--ob-checked)
+  --app-button-tertiary--base-state--neutral--ob-color: var(--app-color--on-background--base-state--tertiary--ob-neutral)
   --app-button-tertiary--disabled--bg-color: var(--app-color--background--disabled--tertiary)
   --app-button-tertiary--disabled--ob-color: var(--app-color--on-background--disabled--tertiary)
   --app-button-tertiary--hover--bg-color: var(--app-color--background--hover--tertiary)
+
+@mixin _overlay_semantic-mixin
+  --app-color--background--overlay: var(--app-color--background--brand-ob-theme)
+  --app-color--on-background--overlay: var(--app-color--on-background--brand-ob-theme)
+
+@mixin _overlay_component-mixin
+  --app-overlay--bg-color: var(--app-color--background--overlay)
+  --app-overlay--ob-color: var(--app-color--on-background--overlay)
 
 // ## Other
 

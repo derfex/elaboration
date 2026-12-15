@@ -79,18 +79,19 @@ $_app-contacts-frame-color: var(--app-color--decor--fuzzy)
 .app-priority-method-of-communication
   display: flex
   align-items: center
-  column-gap: button.$app-primary-button_gap
-  border: 1px solid button.$app-primary-button_border-color
+  column-gap: button.$app-hero-button_gap
+  border: 1px solid button.$app-hero-button_border-color
   padding: 16px
   text-decoration: none
-  background: button.$app-primary-button_bg-color
-  color: button.$app-primary-button_fg-color
+  background: button.$app-hero-button_bg-color
+  color: button.$app-hero-button_ob-color
 
   @include transitions.app-transitions_transition-mixin(background, color)
 
-  &:hover
-    background: #0000
-    color: inherit
+  @media (hover: hover)
+    &:hover
+      background: #0000
+      color: inherit
 
 .app-priority-method-of-communication__content
   display: flex
@@ -100,20 +101,22 @@ $_app-contacts-frame-color: var(--app-color--decor--fuzzy)
 
   @include transitions.app-transitions_transition-mixin(translate)
 
-  .app-priority-method-of-communication:hover &
-    translate: button.$app-primary-button_translate-x
+  @media (hover: hover)
+    .app-priority-method-of-communication:hover &
+      translate: button.$app-hero-button_translate-x
 
 .app-arrow-left-icon-component-container
   flex-shrink: 0
-  width: button.$app-primary-button_arrow-size
-  height: button.$app-primary-button_arrow-size
-  color: button.$app-primary-button_fg-color
+  width: button.$app-hero-button_arrow-size
+  height: button.$app-hero-button_arrow-size
+  color: button.$app-hero-button_ob-color
 
   @include transitions.app-transitions_transition-mixin(opacity, translate)
 
-  .app-priority-method-of-communication:hover &
-    opacity: 0
-    translate: button.$app-primary-button_translate-x
+  @media (hover: hover)
+    .app-priority-method-of-communication:hover &
+      opacity: 0
+      translate: button.$app-hero-button_translate-x
 
 // ## Secondary contacts
 
@@ -124,12 +127,21 @@ $_app-contacts-frame-color: var(--app-color--decor--fuzzy)
 
   @include transitions.app-transitions_transition-mixin(filter, opacity)
 
-  filter: grayscale(1)
-  opacity: .7
+  @media (hover: hover)
+    filter: grayscale(1)
+    opacity: .7
 
-  .app-contacts:hover &
-    filter: grayscale(0)
-    opacity: 1
+    .app-contacts:hover &
+      filter: grayscale(0)
+      opacity: 1
+
+  @media (hover: none)
+    filter: grayscale(.3)
+    opacity: .7
+
+    &:active
+      filter: grayscale(0)
+      opacity: 1
 
 .app-secondary-contacts__list
   display: flex

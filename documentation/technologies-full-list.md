@@ -117,13 +117,18 @@ Goals:
   - `grid-template-columns: subgrid`
 - CSS Houdini
   - Custom Properties & Values
+- `@keyframes`
+- `@layer`
 - `@media`
   - `@media (min-width: …)`
   - `@media (… <= width)`
   - `@media (… < width)`, `@media (width > …)`
   - `@media (hover: hover)`
+  - `@media (hover: none)`
   - `@media (prefers-reduced-motion: no-preference)`
   - `@media screen`
+- `@property`
+- `@supports`
 - `field-sizing: content`
 
 ## ECMAScript
