@@ -20,14 +20,26 @@ export class AppSettingsService {
   }
 
   #initAndObserveLocale(): Observable<void> {
-    const locale = this.#localStorageService.getItem<AppLocale>('locale')
-    if (locale) {
+    const localeLocalStorageKeyDeprecated = 'locale'
+    const localeLocalStorageKey = appLocalStoragePrefix + localeLocalStorageKeyDeprecated
+
+    let locale
+    const localeDeprecated = this.#localStorageService.getItem<AppLocale>(localeLocalStorageKeyDeprecated)
+    if (localeDeprecated) {
+      locale = localeDeprecated
+      this.#localStorageService.removeItem(localeLocalStorageKeyDeprecated)
+      this.#localStorageService.setItem(localeLocalStorageKey, locale)
       this.#localeSwitcherService.locale = locale
+    } else {
+      locale = this.#localStorageService.getItem<AppLocale>(localeLocalStorageKey)
+      if (locale) {
+        this.#localeSwitcherService.locale = locale
+      }
     }
 
     return this.#localeSwitcherService.locale.pipe(
       map((locale: AppLocale): void => {
-        this.#localStorageService.setItem('locale', locale)
+        this.#localStorageService.setItem(localeLocalStorageKey, locale)
       }),
     )
   }
@@ -43,3 +55,5 @@ export class AppSettingsService {
     )
   }
 }
+
+const appLocalStoragePrefix = 'derfex-profile→'
