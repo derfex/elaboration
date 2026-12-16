@@ -23,18 +23,12 @@ export class AppSettingsService {
     const localeLocalStorageKeyDeprecated = 'locale'
     const localeLocalStorageKey = appLocalStoragePrefix + localeLocalStorageKeyDeprecated
 
-    let locale
-    const localeDeprecated = this.#localStorageService.getItem<AppLocale>(localeLocalStorageKeyDeprecated)
-    if (localeDeprecated) {
-      locale = localeDeprecated
-      this.#localStorageService.removeItem(localeLocalStorageKeyDeprecated)
-      this.#localStorageService.setItem(localeLocalStorageKey, locale)
+    const locale = this.#getItemFromLocalStorageWithMigration<AppLocale>(
+      localeLocalStorageKey,
+      localeLocalStorageKeyDeprecated,
+    )
+    if (locale) {
       this.#localeSwitcherService.locale = locale
-    } else {
-      locale = this.#localStorageService.getItem<AppLocale>(localeLocalStorageKey)
-      if (locale) {
-        this.#localeSwitcherService.locale = locale
-      }
     }
 
     return this.#localeSwitcherService.locale.pipe(
@@ -48,17 +42,10 @@ export class AppSettingsService {
     const colorSchemeLocalStorageKeyDeprecated = 'colorScheme'
     const colorSchemeLocalStorageKey = appLocalStoragePrefix + colorSchemeLocalStorageKeyDeprecated
 
-    let colorScheme
-    const colorSchemeDeprecated = this.#localStorageService.getItem<ThemeColorSchemeCodename>(
+    const colorScheme = this.#getItemFromLocalStorageWithMigration<ThemeColorSchemeCodename>(
+      colorSchemeLocalStorageKey,
       colorSchemeLocalStorageKeyDeprecated,
     )
-    if (colorSchemeDeprecated) {
-      colorScheme = colorSchemeDeprecated
-      this.#localStorageService.removeItem(colorSchemeLocalStorageKeyDeprecated)
-      this.#localStorageService.setItem(colorSchemeLocalStorageKey, colorScheme)
-    } else {
-      colorScheme = this.#localStorageService.getItem<ThemeColorSchemeCodename>(colorSchemeLocalStorageKey)
-    }
     this.#appThemeSwitcherService.initColorScheme(renderer, colorScheme)
 
     return this.#appThemeSwitcherService.colorScheme.pipe(
@@ -66,6 +53,17 @@ export class AppSettingsService {
         this.#localStorageService.setItem(colorSchemeLocalStorageKey, colorScheme)
       }),
     )
+  }
+
+  #getItemFromLocalStorageWithMigration<T extends string>(key: string, deprecatedKey: string): T | null {
+    let value = this.#localStorageService.getItem<T>(deprecatedKey)
+    if (value) {
+      this.#localStorageService.removeItem(deprecatedKey)
+      this.#localStorageService.setItem(key, value)
+    } else {
+      value = this.#localStorageService.getItem<T>(key)
+    }
+    return value
   }
 }
 
