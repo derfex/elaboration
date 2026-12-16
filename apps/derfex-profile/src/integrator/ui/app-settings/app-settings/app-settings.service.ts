@@ -45,12 +45,25 @@ export class AppSettingsService {
   }
 
   #initAndObserveThemeColorScheme(renderer: Renderer2): Observable<void> {
-    const colorScheme = this.#localStorageService.getItem<ThemeColorSchemeCodename>('colorScheme')
+    const colorSchemeLocalStorageKeyDeprecated = 'colorScheme'
+    const colorSchemeLocalStorageKey = appLocalStoragePrefix + colorSchemeLocalStorageKeyDeprecated
+
+    let colorScheme
+    const colorSchemeDeprecated = this.#localStorageService.getItem<ThemeColorSchemeCodename>(
+      colorSchemeLocalStorageKeyDeprecated,
+    )
+    if (colorSchemeDeprecated) {
+      colorScheme = colorSchemeDeprecated
+      this.#localStorageService.removeItem(colorSchemeLocalStorageKeyDeprecated)
+      this.#localStorageService.setItem(colorSchemeLocalStorageKey, colorScheme)
+    } else {
+      colorScheme = this.#localStorageService.getItem<ThemeColorSchemeCodename>(colorSchemeLocalStorageKey)
+    }
     this.#appThemeSwitcherService.initColorScheme(renderer, colorScheme)
 
     return this.#appThemeSwitcherService.colorScheme.pipe(
       map((colorScheme: ThemeColorSchemeCodename): void => {
-        this.#localStorageService.setItem('colorScheme', colorScheme)
+        this.#localStorageService.setItem(colorSchemeLocalStorageKey, colorScheme)
       }),
     )
   }
