@@ -1,4 +1,4 @@
-import type { Renderer2 } from '@angular/core'
+import { Component, type Renderer2 } from '@angular/core'
 import { type ComponentFixture, TestBed } from '@angular/core/testing'
 import { type Observable, of } from 'rxjs'
 import { AppSettingsService } from '~ui/app-settings/app-settings/app-settings.service'
@@ -10,7 +10,13 @@ describe('AppSettingsComponent', (): void => {
 
   beforeEach(async (): Promise<void> => {
     await TestBed.configureTestingModule({
-      imports: [AppSettingsComponent],
+      imports: [
+        // TODO?: AppSettingsComponent,
+
+        // Stubs.
+        ColorSchemeSwitcherStubComponent,
+        LocaleSwitcherStubComponent,
+      ],
       providers: [{ provide: AppSettingsService, useClass: AppSettingsStubService }],
     }).compileComponents()
 
@@ -22,6 +28,12 @@ describe('AppSettingsComponent', (): void => {
     expect(component).toBeTruthy()
   })
 })
+
+@Component({ selector: 'app-color-scheme-switcher', template: '' })
+class ColorSchemeSwitcherStubComponent {}
+
+@Component({ selector: 'app-locale-switcher', template: '' })
+class LocaleSwitcherStubComponent {}
 
 class AppSettingsStubService {
   // eslint-disable-next-line @typescript-eslint/no-unused-vars
