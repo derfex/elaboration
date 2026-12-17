@@ -69,6 +69,9 @@
 - cycles:
   - `@for (… of …; track …)`
   - `@empty`
+- `<ng-container />`
+- `<ng-content />`
+- `<ng-template />`
 
 ## CSS
 
