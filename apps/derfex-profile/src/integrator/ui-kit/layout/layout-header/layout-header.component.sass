@@ -11,7 +11,11 @@
 
   @include layout.app-layout_padding-inline-mixin
 
-  height: 44px
+  // TODO: An implicitly duplicated value.
+  // Note: `44px` is the height of the header required to rotate the logotype without displaying a vertical scroll bar.
+  // `Math.sqrt(Math.pow(30, 2) * 2) = 42.426` → `44`.
+  // TODO: Obtain the value of the constant centrally. How to set up a configurable constant for SASS and TS?
+  min-height: 44px
 
   .app-logotype-container
     $_transition-duration: var(--app-transition-duration)
