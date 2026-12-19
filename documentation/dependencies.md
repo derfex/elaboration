@@ -454,3 +454,6 @@ Used directly by the applications:
 ### `vue-tsc`
 
 ### `webpack-cli`
+
+A peer dependency of:
+- `@nx/webpack` (optional)
