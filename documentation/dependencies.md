@@ -367,7 +367,7 @@ A peer dependency of:
 Used directly by the applications:
 - [`derfex-profile-e2e`](../apps/derfex-profile-e2e)
 - [`nx-welcome-angular-fe-e2e`](../apps/nx-welcome/nx-welcome-angular-fe-e2e)
-- [`nx-welcome-vue-e2e`](../apps/nx-welcome-vue-e2e)
+- [`nx-welcome-vue-fe-e2e`](../apps/nx-welcome/nx-welcome-vue-fe-e2e)
 - [`pet-shop-fe-e2e`](../apps/pet-shop-fe-e2e)
 - [`pragmatic-calculations-fe-e2e`](../apps/pragmatic-calculations-fe-e2e)
 - [`vehicles-registry-fe-e2e`](../apps/vehicles-registry-fe-e2e)
