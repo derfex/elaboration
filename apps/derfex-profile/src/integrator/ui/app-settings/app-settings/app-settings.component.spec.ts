@@ -16,6 +16,7 @@ describe('AppSettingsComponent', (): void => {
         // Stubs.
         ColorSchemeSwitcherStubComponent,
         LocaleSwitcherStubComponent,
+        SettingIconStubComponent,
       ],
       providers: [{ provide: AppSettingsService, useClass: AppSettingsStubService }],
     }).compileComponents()
@@ -34,6 +35,9 @@ class ColorSchemeSwitcherStubComponent {}
 
 @Component({ selector: 'app-locale-switcher', template: '' })
 class LocaleSwitcherStubComponent {}
+
+@Component({ selector: 'app-settings-icon', template: '' })
+class SettingIconStubComponent {}
 
 class AppSettingsStubService {
   // eslint-disable-next-line @typescript-eslint/no-unused-vars
