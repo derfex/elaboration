@@ -12,6 +12,7 @@ export class UIKitPresentationComponent {
   protected readonly titleText = 'UI kit presentation'
 
   protected readonly headingsSubsection = this.#generateHeadingsSubsection()
+  protected readonly switchButtonsSubsection = this.#generateSwitchButtonsSubsection()
 
   #generateHeadingsSubsection(): HeadingsSubsection {
     return {
@@ -22,6 +23,16 @@ export class UIKitPresentationComponent {
       title: 'Headings',
     }
   }
+
+  #generateSwitchButtonsSubsection(): SwitchButtonsSubsection {
+    return {
+      baseStateCheckedText: 'Checked switch button',
+      baseStateText: 'Switch button',
+      disabledCheckedText: 'Disabled checked switch button',
+      disabledText: 'Disabled switch button',
+      title: 'Switch buttons',
+    }
+  }
 }
 
 interface HeadingsSubsection {
@@ -29,5 +40,13 @@ interface HeadingsSubsection {
   readonly heading3: string
   readonly heading4: string
   readonly paragraph: string
+  readonly title: string
+}
+
+interface SwitchButtonsSubsection {
+  readonly baseStateCheckedText: string
+  readonly baseStateText: string
+  readonly disabledCheckedText: string
+  readonly disabledText: string
   readonly title: string
 }

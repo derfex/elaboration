@@ -20,6 +20,42 @@
     <h6 class="app-headings__heading-4">{{headingsSubsection.heading4}}</h6>
     <p class="app-headings__paragraph">{{headingsSubsection.paragraph}}</p>
   </article>
+  <article>
+    <h3 class="app-switch-buttons__title">
+      <span class="app-switch-buttons__title-span">{{switchButtonsSubsection.title}}</span>
+    </h3>
+    <div class="app-switch-buttons__buttons-container">
+      <button
+        class="app-switch-buttons__button"
+        aria-checked="false"
+        role="radio"
+      >
+        {{switchButtonsSubsection.baseStateText}}
+      </button>
+      <button
+        class="app-switch-buttons__button"
+        aria-checked="true"
+        role="radio"
+      >
+        {{switchButtonsSubsection.baseStateCheckedText}}
+      </button>
+      <button
+        class="app-switch-buttons__button"
+        aria-checked="false"
+        disabled
+        role="radio"
+      >
+        {{switchButtonsSubsection.disabledText}}
+      </button>
+      <button
+        class="app-switch-buttons__button"
+        aria-checked="true"
+        disabled
+        role="radio"
+      >
+        {{switchButtonsSubsection.disabledCheckedText}}
+      </button>
+    </div>
+  </article>
   <app-colors-presentation />
 </article>
-

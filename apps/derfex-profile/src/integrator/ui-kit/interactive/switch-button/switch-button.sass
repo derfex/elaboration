@@ -22,6 +22,7 @@
   line-height: $_line-height
   background: var(--app-button-tertiary--base-state--bg-color)
   color: var(--app-button-tertiary--base-state--ob-color)
+  user-select: none
 
   @include transitions.app-transitions_transition-mixin(background, color)
 
@@ -33,6 +34,7 @@
     width: $_mark-width
     height: $_mark-width
     background: var(--app-button-tertiary--base-state--neutral--ob-color)
+    transition: inherit
 
   &[aria-checked="true"]::before
     background: var(--app-button-tertiary--base-state--checked--ob-color)
@@ -51,7 +53,6 @@
     padding-inline: 6px
     font-size: 13px
 
-  &::before
-    content: ''
-    width: 2px
-    height: 5px
+    &::before
+      width: 2px
+      height: 5px
