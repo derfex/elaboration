@@ -18,6 +18,7 @@
 
     // #### States
 
+    @include _interactive-secondary-semantic-dark-mixin
     @include _interactive-tertiary-semantic-dark-mixin
 
     // ### Semantic (continuation)
@@ -50,6 +51,7 @@
 
     // #### States
 
+    @include _interactive-secondary-semantic-light-mixin
     @include _interactive-tertiary-semantic-light-mixin
 
     // ### Semantic (continuation)
@@ -79,6 +81,7 @@
     --app-root-surface--bg-color: var(--app-color--background--theme)
     --app-root-surface--fg-color: var(--app-color--foreground--theme)
 
+    @include _buttons-secondary_component-mixin
     @include _buttons-tertiary_component-mixin
     @include _overlay_component-mixin
 
@@ -88,6 +91,40 @@
 
   --app-color--background--brand-ob-theme: #{color-palette-utility.app-color-palette_color-mix(84, var(--app-color--background--theme), #0000)}
   --app-color--on-background--brand-ob-theme: #{$_brand}
+
+
+@function _interactive-secondary-semantic_brand-color-mix($_percent1, $_color-var1)
+  $_color-var2: --dx-color-primitive--crayola-dark-blue
+  @return color-palette-utility.app-color-palette_color-mix($_percent1, var(#{$_color-var1}), var(#{$_color-var2}))
+
+@mixin _interactive-secondary-semantic-dark-mixin
+  // ##### Background and on background
+
+  --app-color--background--base-state--secondary: #{_interactive-secondary-semantic_brand-color-mix(70, --app-color-primitive--gray-090)}
+  --app-color--on-background--base-state--secondary: var(--app-color-primitive--gray-010)
+
+  --app-color--background--disabled--secondary: #{_interactive-secondary-semantic_brand-color-mix(90, --app-color-primitive--gray-090)}
+  --app-color--on-background--disabled--secondary: var(--app-color-primitive--gray-020)
+
+  --app-color--background--hover--secondary: #{_interactive-secondary-semantic_brand-color-mix(50, --app-color-primitive--gray-090)}
+
+@mixin _interactive-secondary-semantic-light-mixin
+  // ##### Background and on background
+
+  --app-color--background--base-state--secondary: #{_interactive-secondary-semantic_brand-color-mix(70, --app-color-primitive--gray-010)}
+  --app-color--on-background--base-state--secondary: var(--app-color-primitive--gray-090)
+
+  --app-color--background--disabled--secondary: #{_interactive-secondary-semantic_brand-color-mix(90, --app-color-primitive--gray-010)}
+  --app-color--on-background--disabled--secondary: var(--app-color-primitive--gray-080)
+
+  --app-color--background--hover--secondary: #{_interactive-secondary-semantic_brand-color-mix(50, --app-color-primitive--gray-010)}
+
+@mixin _buttons-secondary_component-mixin
+  --app-button-secondary--base-state--bg-color: var(--app-color--background--base-state--secondary)
+  --app-button-secondary--base-state--ob-color: var(--app-color--on-background--base-state--secondary)
+  --app-button-secondary--disabled--bg-color: var(--app-color--background--disabled--secondary)
+  --app-button-secondary--disabled--ob-color: var(--app-color--on-background--disabled--secondary)
+  --app-button-secondary--hover--bg-color: var(--app-color--background--hover--secondary)
 
 
 @mixin _interactive-tertiary-semantic-dark-mixin

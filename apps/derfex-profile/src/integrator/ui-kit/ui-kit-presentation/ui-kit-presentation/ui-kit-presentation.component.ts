@@ -11,8 +11,18 @@ export class UIKitPresentationComponent {
   protected readonly descriptionText = 'Examples of the UI kit elements.'
   protected readonly titleText = 'UI kit presentation'
 
+  protected readonly buttonsSubsection = this.#generateButtonsSubsection()
   protected readonly headingsSubsection = this.#generateHeadingsSubsection()
   protected readonly switchButtonsSubsection = this.#generateSwitchButtonsSubsection()
+
+  #generateButtonsSubsection(): ButtonsSubsection {
+    return {
+      secondaryButtonBaseStateText: 'Secondary button',
+      secondaryButtonDisabledText: 'Secondary disabled button',
+      secondaryButtonsTitleText: 'Secondary buttons',
+      title: 'Buttons',
+    }
+  }
 
   #generateHeadingsSubsection(): HeadingsSubsection {
     return {
@@ -33,6 +43,13 @@ export class UIKitPresentationComponent {
       title: 'Switch buttons',
     }
   }
+}
+
+interface ButtonsSubsection {
+  readonly secondaryButtonBaseStateText: string
+  readonly secondaryButtonDisabledText: string
+  readonly secondaryButtonsTitleText: string
+  readonly title: string
 }
 
 interface HeadingsSubsection {
