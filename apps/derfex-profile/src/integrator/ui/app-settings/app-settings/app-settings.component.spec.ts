@@ -1,6 +1,7 @@
 import { Component, type Renderer2 } from '@angular/core'
 import { type ComponentFixture, TestBed } from '@angular/core/testing'
 import { type Observable, of } from 'rxjs'
+import { beforeEach, describe, expect, it } from 'vitest'
 import { AppSettingsService } from '~ui/app-settings/app-settings/app-settings.service'
 import { AppSettingsComponent } from './app-settings.component'
 
@@ -16,6 +17,7 @@ describe('AppSettingsComponent', (): void => {
         // Stubs.
         ColorSchemeSwitcherStubComponent,
         LocaleSwitcherStubComponent,
+        SettingIconStubComponent,
       ],
       providers: [{ provide: AppSettingsService, useClass: AppSettingsStubService }],
     }).compileComponents()
@@ -34,6 +36,9 @@ class ColorSchemeSwitcherStubComponent {}
 
 @Component({ selector: 'app-locale-switcher', template: '' })
 class LocaleSwitcherStubComponent {}
+
+@Component({ selector: 'app-settings-icon', template: '' })
+class SettingIconStubComponent {}
 
 class AppSettingsStubService {
   // eslint-disable-next-line @typescript-eslint/no-unused-vars

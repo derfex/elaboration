@@ -1,5 +1,7 @@
+import { Component } from '@angular/core'
 import { type ComponentFixture, TestBed } from '@angular/core/testing'
 import { type Observable, of } from 'rxjs'
+import { beforeEach, describe, expect, it } from 'vitest'
 import { relax } from '~integrator/dev/util-dev.adapter'
 import { AppThemeSwitcherService } from '~ui-kit/theming/app-theme-switcher.service'
 import type { ThemeColorSchemeCodename } from '~ui-kit/theming/theming.type'
@@ -11,7 +13,12 @@ describe('ColorSchemeSwitcherComponent', (): void => {
 
   beforeEach(async (): Promise<void> => {
     await TestBed.configureTestingModule({
-      imports: [ColorSchemeSwitcherComponent],
+      imports: [
+        // TODO?: ColorSchemeSwitcherComponent,
+
+        // Stubs.
+        PentagonIconStubComponent,
+      ],
       providers: [{ provide: AppThemeSwitcherService, useClass: AppThemeSwitcherStubService }],
     }).compileComponents()
 
@@ -23,6 +30,9 @@ describe('ColorSchemeSwitcherComponent', (): void => {
     expect(component).toBeTruthy()
   })
 })
+
+@Component({ selector: 'app-pentagon-icon', template: '' })
+class PentagonIconStubComponent {}
 
 class AppThemeSwitcherStubService {
   public get colorScheme(): Observable<ThemeColorSchemeCodename> {

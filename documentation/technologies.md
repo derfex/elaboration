@@ -100,6 +100,9 @@ Goals:
   - `@for (… of …; track …)`
   - `@empty`
 - `@defer`
+- `<ng-container />`
+- `<ng-content />`
+- `<ng-template />`
 
 ## CSS
 

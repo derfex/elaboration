@@ -1,3 +1,4 @@
+@use '../../interactive/button/button'
 @use '../../interactive/switch-button/switch-button'
 @use '../../layout/layout'
 @use '../../typography/typography'
@@ -22,6 +23,27 @@
   @include ui-kit.app-ui-kit_h2-mixin
 
 // # Subsections
+
+// ## Buttons
+
+.app-buttons__buttons-container
+  margin-block: 8px
+  display: flex
+  gap: 4px
+
+.app-buttons__secondary-button
+  @include button.app-button_secondary-button-mixin
+
+.app-buttons__semantic-level-heading
+  @include ui-kit.app-ui-kit_h4-mixin
+
+  margin-block: 8px
+
+.app-buttons__title
+  @include ui-kit.app-ui-kit_h3-mixin
+
+.app-buttons__title-span
+  @include ui-kit.app-ui-kit_h3-span-mixin
 
 // ## Headings
 
@@ -52,7 +74,7 @@
 // ## Switch buttons
 
 .app-switch-buttons__button
-  @include switch-button.app-switch-button_button-mixin
+  @include switch-button.app-switch-button_button-mixin('.app-pentagon-icon-component')
 
 .app-switch-buttons__buttons-container
   margin-block: 8px

@@ -1,4 +1,17 @@
-<div class="app-container">
-  <app-color-scheme-switcher />
-  <app-locale-switcher />
+<div
+  class="app-container"
+  [class.app-container--expanded]="containerExpandedCSSClassIsApplied()"
+>
+  <div class="app-toggle-settings-button-and-settings-container">
+    <button
+      class="app-toggle-settings-button"
+      (click)="toggleSettingsButtonClickHandler()"
+    >
+      <app-settings-icon />
+    </button>
+    <app-locale-switcher class="app-locale-switcher-component" />
+    <div class="app-settings-container">
+      <app-color-scheme-switcher />
+    </div>
+  </div>
 </div>

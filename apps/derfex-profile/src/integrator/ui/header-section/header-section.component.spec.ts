@@ -1,5 +1,6 @@
 import { Component } from '@angular/core'
 import { type ComponentFixture, TestBed } from '@angular/core/testing'
+import { beforeEach, describe, expect, it } from 'vitest'
 import { WINDOW } from '~integrator/data-access/web-api/window.token'
 import { relax } from '~integrator/dev/util-dev.adapter'
 import { HeaderSectionComponent } from './header-section.component'
@@ -12,6 +13,7 @@ describe('HeaderSectionComponent', (): void => {
     await TestBed.configureTestingModule({
       imports: [
         // Stubs.
+        AppSettingsStubComponent,
         LayoutHeaderStubComponent,
       ],
       providers: [
@@ -28,6 +30,9 @@ describe('HeaderSectionComponent', (): void => {
     expect(component).toBeTruthy()
   })
 })
+
+@Component({ selector: 'app-settings', template: '' })
+class AppSettingsStubComponent {}
 
 @Component({ selector: 'app-layout-header', template: '' })
 class LayoutHeaderStubComponent {}

@@ -1,5 +1,6 @@
 import { Component } from '@angular/core'
 import { type ComponentFixture, TestBed } from '@angular/core/testing'
+import { beforeEach, describe, expect, it } from 'vitest'
 import { UIKitPresentationComponent } from './ui-kit-presentation.component'
 
 describe('UIKitPresentationComponent', (): void => {
@@ -11,6 +12,7 @@ describe('UIKitPresentationComponent', (): void => {
       imports: [
         // Stubs.
         ColorsPresentationStubComponent,
+        PentagonIconStubComponent,
       ],
     }).compileComponents()
 
@@ -25,3 +27,6 @@ describe('UIKitPresentationComponent', (): void => {
 
 @Component({ selector: 'app-colors-presentation', template: '' })
 class ColorsPresentationStubComponent {}
+
+@Component({ selector: 'app-pentagon-icon', template: '' })
+class PentagonIconStubComponent {}

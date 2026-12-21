@@ -1,4 +1,5 @@
 @use 'sass:math'
+@use '../../identity/transitions'
 
 $app-hero-button_arrow-size: 20px
 $app-hero-button_gap: 16px
@@ -7,3 +8,30 @@ $app-hero-button_translate-x: math.div($app-hero-button_gap + $app-hero-button_a
 $app-hero-button_bg-color: var(--app-hero-button--base-state--bg-color)
 $app-hero-button_border-color: var(--app-hero-button--base-state--st-color)
 $app-hero-button_ob-color: var(--app-hero-button--base-state--ob-color)
+
+@mixin app-button_secondary-button-mixin
+  $_padding-block: 4px
+  $_padding-inline: 8px
+
+  $_padding: $_padding-block $_padding-inline
+
+  border: none
+  padding: $_padding
+  font-family: inherit
+  font-size: inherit
+  line-height: inherit
+  background: var(--app-button-secondary--base-state--bg-color)
+  color: var(--app-button-secondary--base-state--ob-color)
+
+  @include transitions.app-transitions_transition-mixin(background, color)
+
+  &:not(:disabled)
+    cursor: pointer
+
+  @media (hover: hover)
+    &:not(:disabled):hover
+      background: var(--app-button-secondary--hover--bg-color)
+
+  &:disabled
+    background: var(--app-button-secondary--disabled--bg-color)
+    color: var(--app-button-secondary--disabled--ob-color)

@@ -1,0 +1,15 @@
+<svg
+  class="app-svg"
+  role="presentation"
+  aria-hidden="true"
+  viewBox="0 0 24 24"
+  xmlns="http://www.w3.org/2000/svg"
+>
+  <symbol id="pentagon-random-5Ef9" viewBox="0 0 64 64">
+    <path d="M32 8 55 24.5 46.5 52 17.5 52 9 24.5z" />
+  </symbol>
+  <line x1="4" y1="8" x2="20" y2="8" />
+  <line x1="4" y1="16" x2="20" y2="16" />
+  <use class="app-pentagon" href="#pentagon-random-5Ef9" width="10" x="3" y="-4.5" />
+  <use class="app-pentagon" href="#pentagon-random-5Ef9" width="10" x="11" y="3.5" />
+</svg>

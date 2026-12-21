@@ -1,7 +1,7 @@
 @use '../../identity/transitions'
 @use '../../layout/layout'
 
-@mixin app-switch-button_button-mixin
+@mixin app-switch-button_button-mixin($_mark-selector)
   $_expected-height: 24px
   $_flex-gap: 4px
   $_mark-width: 8px
@@ -29,15 +29,18 @@
   &:not(:disabled)
     cursor: pointer
 
-  &::before
-    content: ''
+  #{$_mark-selector}
     width: $_mark-width
     height: $_mark-width
-    background: var(--app-button-tertiary--base-state--neutral--ob-color)
-    transition: inherit
+    stroke-width: 14px
+    fill: var(--app-button-tertiary--base-state--neutral--ob-color)
+    stroke: var(--app-button-tertiary--base-state--neutral--ob-color)
 
-  &[aria-checked="true"]::before
-    background: var(--app-button-tertiary--base-state--checked--ob-color)
+    @include transitions.app-transitions_transition-mixin(fill, stroke)
+
+  &[aria-checked="true"] #{$_mark-selector}
+    fill: var(--app-button-tertiary--base-state--checked--ob-color)
+    stroke: var(--app-button-tertiary--base-state--checked--ob-color)
 
   @media (hover: hover)
     &:not(:disabled):hover
@@ -46,13 +49,3 @@
   &:disabled
     background: var(--app-button-tertiary--disabled--bg-color)
     color: var(--app-button-tertiary--disabled--ob-color)
-
-  // TODO: Delete once the settings panel has been created.
-  @media (layout.$app-device-width-small >= width)
-    gap: 2px
-    padding-inline: 6px
-    font-size: 13px
-
-    &::before
-      width: 2px
-      height: 5px

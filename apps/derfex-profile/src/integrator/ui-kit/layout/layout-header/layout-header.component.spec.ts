@@ -1,5 +1,6 @@
 import { Component } from '@angular/core'
 import { type ComponentFixture, TestBed } from '@angular/core/testing'
+import { beforeEach, describe, expect, it } from 'vitest'
 import { LayoutHeaderComponent } from './layout-header.component'
 
 describe('LayoutHeaderComponent', (): void => {
@@ -10,7 +11,6 @@ describe('LayoutHeaderComponent', (): void => {
     await TestBed.configureTestingModule({
       imports: [
         // Stubs.
-        AppSettingsStubComponent,
         DerfexLogotypeStubComponent,
       ],
     }).compileComponents()
@@ -23,9 +23,6 @@ describe('LayoutHeaderComponent', (): void => {
     expect(component).toBeTruthy()
   })
 })
-
-@Component({ selector: 'app-settings', template: '' })
-class AppSettingsStubComponent {}
 
 @Component({ selector: 'app-derfex-logotype', template: '' })
 class DerfexLogotypeStubComponent {}
