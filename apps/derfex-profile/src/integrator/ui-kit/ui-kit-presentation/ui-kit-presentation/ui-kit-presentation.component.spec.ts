@@ -11,6 +11,7 @@ describe('UIKitPresentationComponent', (): void => {
       imports: [
         // Stubs.
         ColorsPresentationStubComponent,
+        PentagonIconStubComponent,
       ],
     }).compileComponents()
 
@@ -25,3 +26,6 @@ describe('UIKitPresentationComponent', (): void => {
 
 @Component({ selector: 'app-colors-presentation', template: '' })
 class ColorsPresentationStubComponent {}
+
+@Component({ selector: 'app-pentagon-icon', template: '' })
+class PentagonIconStubComponent {}

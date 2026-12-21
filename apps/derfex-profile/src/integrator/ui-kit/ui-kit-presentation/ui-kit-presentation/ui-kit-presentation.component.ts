@@ -1,8 +1,13 @@
 import { Component } from '@angular/core'
+import { PentagonIconComponent } from '~ui-kit/interactive/switch-button/pentagon-icon/pentagon-icon.component'
 import { ColorsPresentationComponent } from '~ui-kit/ui-kit-presentation/colors-presentation/colors-presentation.component'
 
 @Component({
-  imports: [ColorsPresentationComponent],
+  imports: [
+    // Provided by the app.
+    ColorsPresentationComponent,
+    PentagonIconComponent,
+  ],
   selector: 'app-ui-kit-presentation',
   styleUrl: './ui-kit-presentation.component.sass',
   templateUrl: './ui-kit-presentation.component.html',

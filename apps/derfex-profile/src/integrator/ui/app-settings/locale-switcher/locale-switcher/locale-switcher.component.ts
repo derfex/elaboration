@@ -2,9 +2,11 @@ import { Component, DestroyRef, inject, type OnInit, Renderer2, signal } from '@
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop'
 import { LocaleSwitcherService } from '~integrator/data-access/locale/locale-switcher.service'
 import type { AppLocale } from '~integrator/data-access/locale/locale.type'
+import { PentagonIconComponent } from '~ui-kit/interactive/switch-button/pentagon-icon/pentagon-icon.component'
 import { DocumentLangSwitcherService } from '~ui/app-settings/locale-switcher/document-lang-switcher/document-lang-switcher.service'
 
 @Component({
+  imports: [PentagonIconComponent],
   selector: 'app-locale-switcher',
   styleUrl: './locale-switcher.component.sass',
   templateUrl: './locale-switcher.component.html',
