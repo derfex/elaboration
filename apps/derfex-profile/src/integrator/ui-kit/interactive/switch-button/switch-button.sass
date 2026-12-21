@@ -32,12 +32,11 @@
   #{$_mark-selector}
     width: $_mark-width
     height: $_mark-width
-    transition: inherit
     stroke-width: 14px
     fill: var(--app-button-tertiary--base-state--neutral--ob-color)
     stroke: var(--app-button-tertiary--base-state--neutral--ob-color)
 
-  @include transitions.app-transitions_transition-mixin(fill, stroke)
+    @include transitions.app-transitions_transition-mixin(fill, stroke)
 
   &[aria-checked="true"] #{$_mark-selector}
     fill: var(--app-button-tertiary--base-state--checked--ob-color)
