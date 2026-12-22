@@ -65,5 +65,5 @@ export class HeroSectionMediatorService {
 }
 
 function createProcessCodename(string: string): string {
-  return `HeroSectionMediatorService ${string}`
+  return `${HeroSectionMediatorService.name} ${string}`
 }

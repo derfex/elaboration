@@ -108,5 +108,5 @@ interface DXProjectsSectionMediatorListItem {
 }
 
 function createProcessCodename(string: string): string {
-  return `DXProjectsSectionMediatorService ${string}`
+  return `${DXProjectsSectionMediatorService.name} ${string}`
 }

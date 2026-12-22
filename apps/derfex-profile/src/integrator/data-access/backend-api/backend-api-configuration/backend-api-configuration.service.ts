@@ -57,28 +57,28 @@ export class BackendAPIConfigurationService {
       }),
       map((urlMap): string => {
         const url = urlMap.get(urlCodename)
-        assertDefined<string>(
-          url,
-          `[BackendAPIConfigurationService] Wrong data. The URL codename ('${urlCodename}') does not exist.`,
-        )
+        assertDefined<string>(url, makeErrorMessage(urlCodename))
         return url
       }),
       tap((): void => {
         this.#loadingNotifierService.setProcessLoading(processCodename, false)
       }),
     )
+    function makeErrorMessage(urlCodename: BackendAPIURLCodename): string {
+      return `[${BackendAPIConfigurationService.name}] Wrong data. The URL codename ('${urlCodename}') does not exist.`
+    }
   }
 
   #generateURLMapEntries(codenamesAndPostfixesRecord: BackendAPIConfigurationForBE): URLEntries {
     const relativeURLEntries: RelativeURLEntries = Object.entries(codenamesAndPostfixesRecord) as RelativeURLEntries
     return relativeURLEntries.map(([relativeURLCodename, postfix]: RelativeURLEntry): URLEntry => {
       const urlCodename = this.#relativeURLCodenamesMap.get(relativeURLCodename)
-      assertDefined<BackendAPIURLCodename>(
-        urlCodename,
-        `[BackendAPIConfigurationService] Wrong data. The relative URL codename ('${relativeURLCodename}') does not exist.`,
-      )
+      assertDefined<BackendAPIURLCodename>(urlCodename, makeErrorMessage(relativeURLCodename))
       return [urlCodename, prepareProfileDataBEAPIURL(postfix)]
     })
+    function makeErrorMessage(relativeURLCodename: keyof BackendAPIConfigurationForBE): string {
+      return `[${BackendAPIConfigurationService.name}] Wrong data. The relative URL codename ('${relativeURLCodename}') does not exist.`
+    }
   }
 
   #readConfiguration(httpClient: HttpClient): Observable<BackendAPIConfigurationForBE> {
@@ -91,7 +91,7 @@ export class BackendAPIConfigurationService {
         const backendAPIConfigurationURL = this.#configurationURLMap.get(locale)
         assertDefined<string>(
           backendAPIConfigurationURL,
-          `[BackendAPIConfigurationService] Wrong data. The locale ('${locale}') does not exist.`,
+          `[${BackendAPIConfigurationService.name}] Wrong data. The locale ('${locale}') does not exist.`,
         )
         return backendAPIConfigurationURL
       }),
@@ -111,5 +111,5 @@ type URLEntry = readonly [BackendAPIURLCodename, string]
 type URLEntries = readonly URLEntry[]
 
 function createProcessCodename(string: string): string {
-  return `BackendAPIConfigurationService ${string}`
+  return `${BackendAPIConfigurationService.name} ${string}`
 }
