@@ -238,6 +238,7 @@ Goals:
 - `asserts` (`asserts value is Type`)
 - `extends` (`<Type extends …>`)
 - `is` (`value is Type`)
+- `keyof` (`keyof Type`)
 - `readonly`
 - `satisfies`
 - `typeof`

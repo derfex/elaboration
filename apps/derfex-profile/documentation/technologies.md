@@ -138,6 +138,7 @@
 - `as const`
 - `asserts` (`asserts value is Type`)
 - `extends` (`<Type extends …>`)
+- `keyof` (`keyof Type`)
 - `readonly`
 - `satisfies`
 - `typeof`

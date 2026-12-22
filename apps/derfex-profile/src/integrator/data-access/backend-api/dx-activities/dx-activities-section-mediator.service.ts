@@ -63,7 +63,7 @@ export class DXActivitiesSectionMediatorService {
     const getPeriodTextFn = this.#getPeriodTextFnMap.get(locale)
     assertDefined<GetPeriodTextFn>(
       getPeriodTextFn,
-      `[DXActivitiesSectionMediatorService] Wrong data. The locale ('${locale}') does not exist.`,
+      `[${DXActivitiesSectionMediatorService.name}] Wrong data. The locale ('${locale}') does not exist.`,
     )
     return getPeriodTextFn
   }
@@ -89,10 +89,7 @@ export class DXActivitiesSectionMediatorService {
         const skills = activityForBE.skillCodenames
           .map((codename: string): string => {
             const skillTitle = dxActivitySkillsMap.get(codename)
-            assertDefined<string>(
-              skillTitle,
-              `[DXActivitiesSectionMediatorService] Wrong data. The DX activity skill codename ('${codename}') does not exist.`,
-            )
+            assertDefined<string>(skillTitle, makeErrorMessage(codename))
             return skillTitle
           })
           .sort()
@@ -106,6 +103,9 @@ export class DXActivitiesSectionMediatorService {
           role,
           shortDescription,
           skills,
+        }
+        function makeErrorMessage(codename: string): string {
+          return `[${DXActivitiesSectionMediatorService.name}] Wrong data. The DX activity skill codename ('${codename}') does not exist.`
         }
       })
       .sort((a: DXActivitiesSectionMediatorListItem, b: DXActivitiesSectionMediatorListItem): number => {
@@ -137,13 +137,13 @@ export class DXActivitiesSectionMediatorService {
     return queryItems.map(
       ({ codename }: DXActivitiesSectionParametersForBE['list']['query']['items'][number]): DXActivityForBE => {
         const dxActivity = dxActivitiesMap.get(codename)
-        assertDefined<DXActivityForBE>(
-          dxActivity,
-          `[DXActivitiesSectionMediatorService] Wrong data. The codename ('${codename}') does not exist.`,
-        )
+        assertDefined<DXActivityForBE>(dxActivity, makeErrorMessage(codename))
         return dxActivity
       },
     )
+    function makeErrorMessage(codename: string): string {
+      return `[${DXActivitiesSectionMediatorService.name}] Wrong data. The codename ('${codename}') does not exist.`
+    }
   }
 
   #readDXActivitiesAsCompiled(dxActivitiesURL: string): Observable<DXActivitiesCompiledForBE> {
@@ -307,5 +307,5 @@ interface DXActivitiesSectionMediatorListItem {
 }
 
 function createProcessCodename(string: string): string {
-  return `DXActivitiesSectionMediatorService ${string}`
+  return `${DXActivitiesSectionMediatorService.name} ${string}`
 }
