@@ -39,25 +39,25 @@ export class BackendAPIConfigurationService {
     return this.#urlMap$.pipe(
       map((urlMap): string => {
         const url = urlMap.get(urlCodename)
-        assertDefined<string>(
-          url,
-          `[BackendAPIConfigurationService] Wrong data. The URL codename ('${urlCodename}') does not exist.`,
-        )
+        assertDefined<string>(url, makeErrorMessage(urlCodename))
         return url
       }),
     )
+    function makeErrorMessage(urlCodename: BackendAPIURLCodename): string {
+      return `[${BackendAPIConfigurationService.name}] Wrong data. The URL codename ('${urlCodename}') does not exist.`
+    }
   }
 
   #generateURLMapEntries(codenamesAndPostfixesRecord: BackendAPIConfigurationForBE): URLEntries {
     const relativeURLEntries: RelativeURLEntries = Object.entries(codenamesAndPostfixesRecord) as RelativeURLEntries
     return relativeURLEntries.map(([relativeURLCodename, postfix]: RelativeURLEntry): URLEntry => {
       const urlCodename = this.#relativeURLCodenamesMap.get(relativeURLCodename)
-      assertDefined<BackendAPIURLCodename>(
-        urlCodename,
-        `[BackendAPIConfigurationService] Wrong data. The relative URL codename ('${relativeURLCodename}') does not exist.`,
-      )
+      assertDefined<BackendAPIURLCodename>(urlCodename, makeErrorMessage(relativeURLCodename))
       return [urlCodename, prepareWebInvitationDataBEAPIURL(postfix)]
     })
+    function makeErrorMessage(relativeURLCodename: keyof BackendAPIConfigurationForBE): string {
+      return `[${BackendAPIConfigurationService.name}] Wrong data. The relative URL codename ('${relativeURLCodename}') does not exist.`
+    }
   }
 
   #readConfiguration(httpClient: HttpClient): Observable<BackendAPIConfigurationForBE> {
