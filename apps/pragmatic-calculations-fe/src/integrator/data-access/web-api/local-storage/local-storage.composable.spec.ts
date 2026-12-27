@@ -1,4 +1,4 @@
-import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
+import { afterEach, beforeEach, describe, expect, it, type Mock, vi } from 'vitest'
 import { relax } from '|integrator/dev/util-dev.adapter'
 import { useLocalStorage } from './local-storage.composable'
 
@@ -10,7 +10,6 @@ describe('useLocalStorage', (): void => {
 
   beforeEach((): void => {
     window.localStorage.clear()
-    vi.spyOn(console, 'error').mockImplementation(relax)
   })
 
   afterEach((): void => {
@@ -39,9 +38,14 @@ describe('useLocalStorage', (): void => {
   })
 
   it('should handle JSON parse errors', (): void => {
+    const consoleErrorSpy = spyOnConsoleError()
     window.localStorage.setItem(testKey, 'invalid-json')
     const { state } = useLocalStorage(testKey, initialValue)
     expect(state.value).toEqual(initialValue)
-    expect(console.error).toHaveBeenCalled()
+    expect(consoleErrorSpy).toHaveBeenCalled()
   })
 })
+
+function spyOnConsoleError(): Mock<typeof console.error> {
+  return vi.spyOn(console, 'error').mockImplementation(relax)
+}
