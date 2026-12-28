@@ -25,19 +25,19 @@ describe('useLocalStorage', (): void => {
 
   it('should read value from `localStorage`', (): void => {
     const testValue = { count: 42 }
-    windowStubEnvironment.windowStub.localStorage.setItem(testKey, JSON.stringify(testValue))
+    windowStubEnvironment.data.set(testKey, JSON.stringify(testValue))
 
     const { state } = useLocalStorage(testKey, initialValue)
     expect(state.value).toEqual(testValue)
   })
 
   it('should write value to `localStorage`', (): void => {
-    const { writeValue } = useLocalStorage(testKey, initialValue)
-    const newValue = { count: 100 }
+    const newValue = { count: 1 }
 
+    const { writeValue } = useLocalStorage(testKey, initialValue)
     writeValue(newValue)
-    const testValue = windowStubEnvironment.windowStub.localStorage.getItem(testKey)
-    expect(JSON.parse(testValue || '')).toEqual(newValue)
+    const testValue = windowStubEnvironment.windowStub.localStorage.getItem(testKey) as string
+    expect(JSON.parse(testValue)).toEqual(newValue)
   })
 
   it('should handle JSON parse errors', (): void => {
