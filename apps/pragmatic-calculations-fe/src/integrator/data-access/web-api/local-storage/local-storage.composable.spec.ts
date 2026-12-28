@@ -11,7 +11,6 @@ describe('useLocalStorage', (): void => {
   beforeEach((): void => {
     windowStubEnvironment = createWindowStub()
     vi.stubGlobal('window', windowStubEnvironment.windowStub)
-    window.localStorage.clear()
   })
 
   afterEach((): void => {
@@ -26,7 +25,7 @@ describe('useLocalStorage', (): void => {
 
   it('should read value from `localStorage`', (): void => {
     const testValue = { count: 42 }
-    window.localStorage.setItem(testKey, JSON.stringify(testValue))
+    windowStubEnvironment.windowStub.localStorage.setItem(testKey, JSON.stringify(testValue))
 
     const { state } = useLocalStorage(testKey, initialValue)
     expect(state.value).toEqual(testValue)
