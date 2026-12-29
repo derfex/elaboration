@@ -36,8 +36,8 @@ describe('useLocalStorage', (): void => {
 
     const { writeValue } = useLocalStorage(testKey, initialValue)
     writeValue(newValue)
-    const testValue = windowStubEnvironment.windowStub.localStorage.getItem(testKey) as string
-    expect(JSON.parse(testValue)).toEqual(newValue)
+    const realValue = windowStubEnvironment.data.get(testKey) as string
+    expect(JSON.parse(realValue)).toEqual(newValue)
   })
 
   it('should handle JSON parse errors', (): void => {
