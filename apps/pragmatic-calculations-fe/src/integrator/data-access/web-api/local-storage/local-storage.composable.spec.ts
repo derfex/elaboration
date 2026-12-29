@@ -74,12 +74,12 @@ describe('useLocalStorage', (): void => {
   })
 
   it('should handle JSON parse errors and return initial value', (): void => {
-    const consoleErrorSpy = spyOnConsoleError()
     windowStubEnvironment.data.set(testKey, 'invalid-{json}')
+    const consoleErrorSpy = spyOnConsoleError()
 
     const { state } = useLocalStorage(testKey, initialValue)
     expect(state.value).toEqual(initialValue)
-    expect(consoleErrorSpy).toHaveBeenCalled()
+    expect(consoleErrorSpy).toHaveBeenCalledOnce()
   })
 })
 
