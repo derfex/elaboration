@@ -94,6 +94,27 @@ describe('useLocalStorage', (): void => {
     expect(state.value).toEqual(initialValue)
     expect(consoleErrorSpy).toHaveBeenCalledWith(...consoleErrorArguments)
   })
+
+  it('should intercept errors for `localStorage.clear`, `localStorage.removeItem`, `localStorage.setItem`', (): void => {
+    const error = new Error('`localStorage` failed')
+    windowStubEnvironment.localStorage.clear.mockImplementation((): never => {
+      throw error
+    })
+    windowStubEnvironment.localStorage.removeItem.mockImplementation((): never => {
+      throw error
+    })
+    windowStubEnvironment.localStorage.setItem.mockImplementation((): never => {
+      throw error
+    })
+    const consoleErrorSpy = spyOnConsoleError()
+    const newValue = { count: 1 }
+
+    const { clear, removeItem, writeValue } = useLocalStorage(testKey, initialValue)
+    expect((): void => clear()).not.toThrow()
+    expect((): void => removeItem()).not.toThrow()
+    expect((): void => writeValue(newValue)).not.toThrow()
+    expect(consoleErrorSpy).toHaveBeenCalledTimes(3)
+  })
 })
 
 function createWindowStub(): WindowStubEnvironment {
