@@ -53,9 +53,7 @@ function createWindowStub(): WindowStubEnvironment {
   const data = new Map<string, string>()
   const listeners: StorageListener[] = []
   const localStorage = {
-    clear: vi.fn((): void => {
-      data.clear()
-    }),
+    clear: vi.fn((): void => data.clear()),
     getItem: vi.fn((key: string): string | null => data.get(key) ?? null),
     removeItem: vi.fn((key: string): void => {
       data.delete(key)
@@ -81,23 +79,20 @@ function spyOnConsoleError(): Mock<typeof console.error> {
 }
 
 interface WindowStubEnvironment {
-  data: Map<string, string>
-  listeners: StorageListener[]
-  localStorage: {
-    clear: Mock<() => void>
-    getItem: Mock<(key: string) => string | null>
-    removeItem: Mock<(key: string) => void>
-    setItem: Mock<(key: string, value: string) => void>
+  readonly data: Map<string, string>
+  readonly listeners: StorageListener[]
+  readonly localStorage: WindowStubEnvironmentLocalStorage
+  readonly windowStub: {
+    readonly addEventListener: Mock<(type: string, listener: StorageListener) => void>
+    readonly localStorage: WindowStubEnvironmentLocalStorage
   }
-  windowStub: {
-    addEventListener: Mock<(type: string, listener: StorageListener) => void>
-    localStorage: {
-      clear: Mock<() => void>
-      getItem: Mock<(key: string) => string | null>
-      removeItem: Mock<(key: string) => void>
-      setItem: Mock<(key: string, value: string) => void>
-    }
-  }
+}
+
+interface WindowStubEnvironmentLocalStorage {
+  readonly clear: Mock<() => void>
+  readonly getItem: Mock<(key: string) => string | null>
+  readonly removeItem: Mock<(key: string) => void>
+  readonly setItem: Mock<(key: string, value: string) => void>
 }
 
 type StorageListener = (event: StorageEvent) => void
