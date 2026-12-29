@@ -40,6 +40,16 @@ describe('useLocalStorage', (): void => {
     expect(JSON.parse(realValue)).toEqual(newValue)
   })
 
+  it('should delete value from `localStorage`', (): void => {
+    const testValue = { count: 42 }
+    windowStubEnvironment.data.set(testKey, JSON.stringify(testValue))
+
+    const { removeItem } = useLocalStorage(testKey, initialValue)
+    removeItem()
+    expect(windowStubEnvironment.windowStub.localStorage.removeItem).toHaveBeenCalledWith(testKey)
+    expect(windowStubEnvironment.data.has(testKey)).toBe(false)
+  })
+
   it('should handle JSON parse errors', (): void => {
     const consoleErrorSpy = spyOnConsoleError()
     window.localStorage.setItem(testKey, 'invalid-json')
