@@ -81,6 +81,19 @@ describe('useLocalStorage', (): void => {
     expect(state.value).toEqual(initialValue)
     expect(consoleErrorSpy).toHaveBeenCalledOnce()
   })
+
+  it('should return initial value and output error in the console on `localStorage.getItem` error', (): void => {
+    const error = new Error('`localStorage.getItem` failed')
+    windowStubEnvironment.localStorage.getItem.mockImplementation((): never => {
+      throw error
+    })
+    const consoleErrorArguments = [`Error reading \`localStorage\` key “${testKey}”:`, error]
+    const consoleErrorSpy = spyOnConsoleError()
+
+    const { state } = useLocalStorage(testKey, initialValue)
+    expect(state.value).toEqual(initialValue)
+    expect(consoleErrorSpy).toHaveBeenCalledWith(...consoleErrorArguments)
+  })
 })
 
 function createWindowStub(): WindowStubEnvironment {
