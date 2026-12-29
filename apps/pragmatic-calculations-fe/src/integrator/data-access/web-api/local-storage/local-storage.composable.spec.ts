@@ -61,6 +61,18 @@ describe('useLocalStorage', (): void => {
     expect(state.value).toEqual(testValue)
   })
 
+  it('should not update `state` on `storage` event for the key not specified during initialization', (): void => {
+    const { state } = useLocalStorage(testKey, initialValue)
+
+    const testValue = { count: 42 }
+    windowStubEnvironment.data.set(testKey, JSON.stringify(testValue))
+    const anotherTestKey = testKey + '-another-key'
+    const event = { key: anotherTestKey } as StorageEvent
+    windowStubEnvironment.listeners[0]?.(event)
+
+    expect(state.value).toEqual(initialValue)
+  })
+
   it('should handle JSON parse errors', (): void => {
     const consoleErrorSpy = spyOnConsoleError()
     window.localStorage.setItem(testKey, 'invalid-json')
