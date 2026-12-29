@@ -84,7 +84,7 @@ describe('useLocalStorage', (): void => {
 
   it('should return initial value and output error in the console on `localStorage.getItem` error', (): void => {
     const error = new Error('`localStorage.getItem` failed')
-    windowStubEnvironment.localStorage.getItem.mockImplementation((): never => {
+    windowStubEnvironment.windowStub.localStorage.getItem.mockImplementation((): never => {
       throw error
     })
     const consoleErrorArguments = [`Error reading \`localStorage\` key “${testKey}”:`, error]
@@ -97,13 +97,14 @@ describe('useLocalStorage', (): void => {
 
   it('should intercept errors for `localStorage.clear`, `localStorage.removeItem`, `localStorage.setItem`', (): void => {
     const error = new Error('`localStorage` failed')
-    windowStubEnvironment.localStorage.clear.mockImplementation((): never => {
+    const { localStorage } = windowStubEnvironment.windowStub
+    localStorage.clear.mockImplementation((): never => {
       throw error
     })
-    windowStubEnvironment.localStorage.removeItem.mockImplementation((): never => {
+    localStorage.removeItem.mockImplementation((): never => {
       throw error
     })
-    windowStubEnvironment.localStorage.setItem.mockImplementation((): never => {
+    localStorage.setItem.mockImplementation((): never => {
       throw error
     })
     const consoleErrorSpy = spyOnConsoleError()
@@ -139,7 +140,7 @@ function createWindowStub(): WindowStubEnvironment {
     localStorage,
   }
 
-  return { data, listeners, localStorage, windowStub }
+  return { data, listeners, windowStub }
 }
 
 function spyOnConsoleError(): Mock<typeof console.error> {
@@ -148,8 +149,7 @@ function spyOnConsoleError(): Mock<typeof console.error> {
 
 interface WindowStubEnvironment {
   readonly data: Map<string, string>
-  readonly listeners: StorageListener[]
-  readonly localStorage: WindowStubEnvironmentLocalStorage
+  readonly listeners: readonly StorageListener[]
   readonly windowStub: {
     readonly addEventListener: Mock<(type: string, listener: StorageListener) => void>
     readonly localStorage: WindowStubEnvironmentLocalStorage
