@@ -66,6 +66,7 @@
 - `expect`
 - `it`
 - `vi`
+- `type Mock`
 
 ## Vue
 

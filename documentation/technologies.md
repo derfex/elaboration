@@ -268,6 +268,7 @@ Goals:
 - `expect`
 - `it`
 - `vi`
+- `type Mock`
 
 - `vitest/config`
   - `defineConfig`

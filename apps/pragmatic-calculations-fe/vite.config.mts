@@ -35,6 +35,17 @@ export default defineConfig(
             {
               sizes: 'any',
               src: 'assets/derfex-logotype.svg',
+              type: 'image/svg+xml',
+            },
+            {
+              sizes: '192x192',
+              src: 'assets/derfex-logotype-192x192.webp',
+              type: 'image/webp',
+            },
+            {
+              sizes: '512x512',
+              src: 'assets/derfex-logotype-512x512.png',
+              type: 'image/png',
             },
           ],
           name: 'Pragmatic calculations | by derfex',
