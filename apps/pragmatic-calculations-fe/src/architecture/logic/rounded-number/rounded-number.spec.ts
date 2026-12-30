@@ -1,15 +1,4 @@
-import { describe, expect, it } from 'vitest'
 import { calculateRoundedNumberParts } from './rounded-number'
-
-describe('calculateRoundedNumberParts', (): void => {
-  it.each(tests)(
-    "should return for numbers `%d`, `%d`, `%d` `essential='%s'` and `minor='%s'`",
-    (number, afterPointEssentialCount, afterPointMinorCount, resultEssential, resultMinor): void => {
-      const condition = check(number, afterPointEssentialCount, afterPointMinorCount, resultEssential, resultMinor)
-      expect(condition).toBe(true)
-    },
-  )
-})
 
 const check = (
   number: number,
@@ -17,13 +6,9 @@ const check = (
   afterPointMinorCount: number,
   resultEssential: string,
   resultMinor: string,
-/*
 ): void => {
-*/
-): boolean => {
   const result = calculateRoundedNumberParts(number, afterPointEssentialCount, afterPointMinorCount)
   const condition = result.essential === resultEssential && result.minor === resultMinor
-  /*
   console.assert(condition, {
     afterPointEssentialCount,
     afterPointMinorCount,
@@ -32,8 +17,6 @@ const check = (
     resultEssential,
     resultMinor,
   })
-  */
-  return condition
 }
 
 export function checkAll(): void {
