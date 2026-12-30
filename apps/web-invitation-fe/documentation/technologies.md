@@ -13,21 +13,21 @@
 - `type ApplicationConfig`
 - `type OnInit`
 - Signals
-  - `computed`
-  - `input`
-  - `signal`
+    - `computed`
+    - `input`
+    - `signal`
 
 ### `@angular/common`
 
 - `NgOptimizedImage`
 
 - `@angular/common/http`
-  - `HttpClient`
-  - `provideHttpClient`
+    - `HttpClient`
+    - `provideHttpClient`
 
 - `@angular/common/http/testing`
-  - `HttpTestingController`
-  - `provideHttpClientTesting`
+    - `HttpTestingController`
+    - `provideHttpClientTesting`
 
 ### `@angular/platform-browser`
 
@@ -36,8 +36,8 @@
 - `type SafeResourceUrl`
 
 - `@angular/platform-browser/testing`
-  - `BrowserTestingModule`
-  - `platformBrowserTesting`
+    - `BrowserTestingModule`
+    - `platformBrowserTesting`
 
 ### `@angular/router`
 
@@ -48,9 +48,9 @@
 ### Templates
 
 - conditions:
-  - `@if`
+    - `@if`
 - cycles:
-  - `@for (… of …; track …)`
+    - `@for (… of …; track …)`
 - `@defer`
 
 ## CSS
@@ -58,27 +58,27 @@
 - CSS flexible box layout
 - CSS grid layout
 - CSS Houdini
-  - Custom Properties & Values
+    - Custom Properties & Values
 - `@media`
-  - `@media (… <= width)`
-  - `@media (… < width)`, `@media (width > …)`
-  - `@media (hover: hover)`
+    - `@media (… <= width)`
+    - `@media (… < width)`, `@media (width > …)`
+    - `@media (hover: hover)`
 
 ## ECMAScript
 
 - ECMAScript 2018
-  - Spread operator.
+    - Spread operator.
 - ECMAScript 2017
-  - `async`, `await`.
-  - Trailing commas.
+    - `async`, `await`.
+    - Trailing commas.
 - ECMAScript 2015 (6)
-  - Arrow functions.
-  - `const`, `let`.
-  - ES6 classes.
-  - ES6 collections:
-    - `Map`
-  - ES6 modules.
-  - Promises.
+    - Arrow functions.
+    - `const`, `let`.
+    - ES6 classes.
+    - ES6 collections:
+        - `Map`
+    - ES6 modules.
+    - Promises.
 
 ## RxJS
 
@@ -91,7 +91,7 @@
 ## SASS
 
 - conditions:
-  - `@if`
+    - `@if`
 - `@include`
 - `@mixin`
 - `@use`

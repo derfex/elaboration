@@ -2,6 +2,7 @@
 
 The `ui-kit` folder contains helpers for building the UI kit and, consequently, the application's UI.
 It stores:
+
 - CSS custom properties
 - SASS mixins
 - Components

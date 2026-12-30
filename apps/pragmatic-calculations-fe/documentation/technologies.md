@@ -4,36 +4,36 @@
 
 - CSS flexible box layout
 - CSS grid layout
-  - `grid-template-columns: subgrid`
+    - `grid-template-columns: subgrid`
 - CSS Houdini
-  - Custom Properties & Values
+    - Custom Properties & Values
 - `@media`
-  - `@media (min-width: …)`
-  - `@media (… <= width)`
-  - `@media (hover: hover)`
-  - `@media (prefers-reduced-motion: no-preference)`
+    - `@media (min-width: …)`
+    - `@media (… <= width)`
+    - `@media (hover: hover)`
+    - `@media (prefers-reduced-motion: no-preference)`
 - `field-sizing: content`
 
 ## ECMAScript
 
 - ECMAScript 2018
-  - Spread operator.
+    - Spread operator.
 - ECMAScript 2017
-  - `async`, `await`.
-  - Trailing commas.
+    - `async`, `await`.
+    - Trailing commas.
 - ECMAScript 2015 (6)
-  - Arrow functions.
-  - `const`, `let`.
-  - Destructuring, object property shorthand.
-  - ES6 collections:
-    - `Map`
-  - ES6 modules.
-  - Promises.
+    - Arrow functions.
+    - `const`, `let`.
+    - Destructuring, object property shorthand.
+    - ES6 collections:
+        - `Map`
+    - ES6 modules.
+    - Promises.
 
 ## SASS
 
 - conditions:
-  - `@if`
+    - `@if`
 - `@include`
 - `@mixin`
 - `@use`
@@ -80,13 +80,13 @@
 - `defineProps`
 
 - Reactivity API: Core
-  - `computed`
-  - `ref`
-  - `watch`
-  - `watchEffect`
+    - `computed`
+    - `ref`
+    - `watch`
+    - `watchEffect`
 - Reactivity API: Advanced
-  - `shallowRef`
-  - `type ShallowRef`
+    - `shallowRef`
+    - `type ShallowRef`
 
 - `createApp`
 - `defineComponent`
@@ -113,7 +113,7 @@
 ## Unknown
 
 - Vite?
-  - `import.meta.env.BASE_URL`
+    - `import.meta.env.BASE_URL`
 
 - `import.meta.dirname`
 

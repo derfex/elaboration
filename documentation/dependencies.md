@@ -1,6 +1,7 @@
 # Elaboration (web front-end and node). Dependencies
 
 Goals:
+
 - Track the dependencies being used.
 - Identify unused dependencies and remove them.
 
@@ -9,6 +10,7 @@ Goals:
 ### `@angular/cdk`
 
 Main possibilities:
+
 - A11y
 - Clipboard
 - Drag and drop
@@ -24,6 +26,7 @@ Implements fundamental Angular framework functionality,
 including directives and pipes, location services used in routing, HTTP services, localization support, and so on.
 
 Used directly by the applications:
+
 - [`derfex-profile`](../apps/derfex-profile)
 - [`nx-welcome-angular-fe`](../apps/nx-welcome/nx-welcome-angular-fe)
 - [`pet-shop-fe`](../apps/pet-shop-fe)
@@ -34,6 +37,7 @@ Used directly by the applications:
 TODO.
 
 Used directly by the applications:
+
 - [`derfex-profile`](../apps/derfex-profile)
 - [`nx-welcome-angular-fe`](../apps/nx-welcome/nx-welcome-angular-fe)
 - [`web-invitation-fe`](../apps/web-invitation-fe)
@@ -43,6 +47,7 @@ Used directly by the applications:
 Implements Angular's core functionality, low-level services, and utilities.
 
 Used directly by the applications:
+
 - [`derfex-profile`](../apps/derfex-profile)
 - [`nx-welcome-angular-fe`](../apps/nx-welcome/nx-welcome-angular-fe)
 - [`pet-shop-fe`](../apps/pet-shop-fe)
@@ -53,6 +58,7 @@ Used directly by the applications:
 Forms.
 
 Used directly by the applications:
+
 - [`pet-shop-fe`](../apps/pet-shop-fe)
 
 ### `@angular/material`
@@ -60,6 +66,7 @@ Used directly by the applications:
 UI component infrastructure and Material Design components for Angular web applications.
 
 Used directly by the applications:
+
 - [`pet-shop-fe`](../apps/pet-shop-fe)
 
 ### `@angular/platform-browser`
@@ -67,6 +74,7 @@ Used directly by the applications:
 The web development framework for building modern apps.
 
 Used directly by the applications:
+
 - [`derfex-profile`](../apps/derfex-profile)
 - [`nx-welcome-angular-fe`](../apps/nx-welcome/nx-welcome-angular-fe)
 - [`pet-shop-fe`](../apps/pet-shop-fe)
@@ -79,6 +87,7 @@ FIXME?: Deprecated?
 Supports JIT compilation and execution of Angular apps on different supported browsers.
 
 Used directly by the applications:
+
 - [`pet-shop-fe`](../apps/pet-shop-fe)
 
 ### `@angular/router`
@@ -86,6 +95,7 @@ Used directly by the applications:
 Router.
 
 Used directly by the applications:
+
 - [`derfex-profile`](../apps/derfex-profile)
 - [`nx-welcome-angular-fe`](../apps/nx-welcome/nx-welcome-angular-fe)
 - [`pet-shop-fe`](../apps/pet-shop-fe)
@@ -96,6 +106,7 @@ Used directly by the applications:
 Webfont distribution for the Material Design Icons.
 
 Used directly by the applications:
+
 - [`pragmatic-calculations-fe`](../apps/pragmatic-calculations-fe)
 - [`vehicles-registry-fe`](../apps/vehicles-registry-fe)
 
@@ -127,9 +138,11 @@ Used directly by [`vehicles-registry-fe`](../apps/vehicles-registry-fe) applicat
 ### `reflect-metadata`
 
 A dependency of:
+
 - `@angular/compiler-cli`
 
 A peer dependency of:
+
 - `@nestjs/common`
 - `@nestjs/core`
 - `@nx/nest` (optional)
@@ -137,15 +150,18 @@ A peer dependency of:
 ### `rxjs`
 
 Used directly by the applications:
+
 - [`derfex-profile`](../apps/derfex-profile)
 - [`pet-shop-fe`](../apps/pet-shop-fe)
 - [`web-invitation-fe`](../apps/web-invitation-fe)
 
 A dependency of:
+
 - `@angular-devkit/core`
 - `@angular-devkit/schematics`
 
 A peer dependency of:
+
 - `@angular/cdk`
 - `@angular/common`
 - `@angular/core`
@@ -159,11 +175,13 @@ A peer dependency of:
 ### `vue`
 
 Used directly by the applications:
+
 - [`nx-welcome-vue-fe`](../apps/nx-welcome/nx-welcome-vue-fe)
 - [`pragmatic-calculations-fe`](../apps/pragmatic-calculations-fe)
 - [`vehicles-registry-fe`](../apps/vehicles-registry-fe)
 
 A peer dependency of:
+
 - `@vitejs/plugin-vue`
 - `@vue/test-utils`
 - `pinia`
@@ -173,11 +191,13 @@ A peer dependency of:
 ### `vue-router`
 
 Used directly by the applications:
+
 - [`nx-welcome-vue-fe`](../apps/nx-welcome/nx-welcome-vue-fe)
 - [`pragmatic-calculations-fe`](../apps/pragmatic-calculations-fe)
 - [`vehicles-registry-fe`](../apps/vehicles-registry-fe)
 
 A peer dependency of:
+
 - `@nx/vue`
 
 ### `vuetify`
@@ -185,6 +205,7 @@ A peer dependency of:
 Vuetify is a no-design-skills-required Open Source UI component framework for Vue.
 
 Used directly by the applications:
+
 - [`vehicles-registry-fe`](../apps/vehicles-registry-fe)
 
 ## Dev dependencies
@@ -194,6 +215,7 @@ TODO.
 ### `@analogjs/vite-plugin-angular`
 
 Used directly by the applications:
+
 - [`derfex-profile`](../apps/derfex-profile)
 - [`nx-welcome-angular-fe`](../apps/nx-welcome/nx-welcome-angular-fe)
 - [`pet-shop-fe`](../apps/pet-shop-fe)
@@ -202,6 +224,7 @@ Used directly by the applications:
 ### `@analogjs/vitest-angular`
 
 Used directly by the applications:
+
 - [`nx-welcome-angular-fe`](../apps/nx-welcome/nx-welcome-angular-fe)
 
 ### `@angular-devkit/core`
@@ -211,6 +234,7 @@ Used directly by the applications:
 ### `@angular/build`
 
 Used directly by the applications (`project.json` only):
+
 - [`derfex-profile`](../apps/derfex-profile)
 - [`nx-welcome-angular-fe`](../apps/nx-welcome/nx-welcome-angular-fe)
 - [`pet-shop-fe`](../apps/pet-shop-fe)
@@ -229,6 +253,7 @@ Used directly by the applications (`project.json` only):
 ### `@nestjs/testing`
 
 Used directly by the applications:
+
 - [`derfex-profile-data-server`](../apps/derfex-profile-data-server)
 
 ### `@nx/angular`
@@ -238,6 +263,7 @@ Used directly by the applications:
 ### `@nx/eslint`
 
 Used directly by the applications (`project.json` only):
+
 - [`derfex-profile`](../apps/derfex-profile)
 - [`nx-welcome-angular-fe`](../apps/nx-welcome/nx-welcome-angular-fe)
 - [`pet-shop-fe`](../apps/pet-shop-fe)
@@ -246,6 +272,7 @@ Used directly by the applications (`project.json` only):
 ### `@nx/eslint-plugin`
 
 Used directly by the applications:
+
 - [`derfex-profile`](../apps/derfex-profile)
 - [`nx-welcome-angular-fe`](../apps/nx-welcome/nx-welcome-angular-fe)
 - [`pet-shop-fe`](../apps/pet-shop-fe)
@@ -262,6 +289,7 @@ Used directly by the applications:
 ### `@nx/playwright`
 
 Used directly by the applications:
+
 - [`nx-welcome-angular-fe-e2e`](../apps/nx-welcome/nx-welcome-angular-fe-e2e)
 
 ### `@nx/vite`
@@ -284,6 +312,7 @@ Probably it is used indirectly by every Angular app's unit tests.
 ### `@playwright/test`
 
 Used directly by the applications:
+
 - [`nx-welcome-angular-fe-e2e`](../apps/nx-welcome/nx-welcome-angular-fe-e2e)
 
 ### `@schematics/angular`
@@ -291,11 +320,13 @@ Used directly by the applications:
 ### `@swc-node/register`
 
 A peer dependency of:
+
 - `nx` (optional)
 
 ### `@swc/core`
 
 A peer dependency of:
+
 - `@swc-node/register`
 - `nx` (optional)
 - `ts-node` (optional)
@@ -303,6 +334,7 @@ A peer dependency of:
 ### `@swc/helpers`
 
 A peer dependency of:
+
 - `@swc/core` (optional)
 
 ### `@types/fs-extra`
@@ -318,6 +350,7 @@ Used directly by [`eslint.config.mjs`](../eslint.config.mjs).
 ### `@typescript-eslint/parser`
 
 Used directly by the applications:
+
 - [`nx-welcome-vue-fe`](../apps/nx-welcome/nx-welcome-vue-fe)
 - [`pragmatic-calculations-fe`](../apps/pragmatic-calculations-fe)
 - [`vehicles-registry-fe`](../apps/vehicles-registry-fe)
@@ -327,6 +360,7 @@ Used directly by the applications:
 ### `@vitejs/plugin-vue`
 
 Used directly by the applications:
+
 - [`nx-welcome-vue-fe`](../apps/nx-welcome/nx-welcome-vue-fe)
 - [`pragmatic-calculations-fe`](../apps/pragmatic-calculations-fe)
 - [`vehicles-registry-fe`](../apps/vehicles-registry-fe)
@@ -346,6 +380,7 @@ Used directly by the applications:
 ### `@vue/test-utils`
 
 Used directly by the applications:
+
 - [`nx-welcome-vue-fe`](../apps/nx-welcome/nx-welcome-vue-fe)
 - [`pragmatic-calculations-fe`](../apps/pragmatic-calculations-fe)
 - [`vehicles-registry-fe`](../apps/vehicles-registry-fe)
@@ -357,14 +392,17 @@ Used directly by the applications:
 ### `eslint-config-prettier`
 
 A dependency of:
+
 - `@vue/eslint-config-prettier`
 
 A peer dependency of:
+
 - `@nx/eslint-plugin` (optional)
 
 ### `eslint-plugin-playwright`
 
 Used directly by the applications:
+
 - [`derfex-profile-e2e`](../apps/derfex-profile-e2e)
 - [`nx-welcome-angular-fe-e2e`](../apps/nx-welcome/nx-welcome-angular-fe-e2e)
 - [`nx-welcome-vue-fe-e2e`](../apps/nx-welcome/nx-welcome-vue-fe-e2e)
@@ -376,6 +414,7 @@ Used directly by the applications:
 ### `eslint-plugin-vue`
 
 Used directly by the applications:
+
 - [`nx-welcome-vue-fe`](../apps/nx-welcome/nx-welcome-vue-fe)
 - [`pragmatic-calculations-fe`](../apps/pragmatic-calculations-fe)
 - [`vehicles-registry-fe`](../apps/vehicles-registry-fe)
@@ -391,6 +430,7 @@ Used directly by the applications:
 ### `jsdom`
 
 A peer dependency of:
+
 - `vitest` (optional)
 
 ### `nx`
@@ -402,14 +442,17 @@ A peer dependency of:
 ### `ts-jest`
 
 Used directly by the applications:
+
 - [`derfex-profile-data-server`](../apps/derfex-profile-data-server) (`jest.config.cts`)
 
 A peer dependency of:
+
 - `@nx/jest` (optional)
 
 ### `ts-node`
 
 A peer dependency of:
+
 - `jest-config` (indirect dependence) (optional)
 
 ### `tslib`
@@ -421,6 +464,7 @@ A peer dependency of:
 ### `vite`
 
 Used directly by the applications:
+
 - [`derfex-profile`](../apps/derfex-profile)
 - [`nx-welcome-angular-fe`](../apps/nx-welcome/nx-welcome-angular-fe)
 - [`nx-welcome-vue-fe`](../apps/nx-welcome/nx-welcome-vue-fe)
@@ -432,11 +476,13 @@ Used directly by the applications:
 ### `vite-plugin-pwa`
 
 Used directly by the applications:
+
 - [`pragmatic-calculations-fe`](../apps/pragmatic-calculations-fe)
 
 ### `vite-plugin-static-copy`
 
 Used directly by the applications:
+
 - [`derfex-profile`](../apps/derfex-profile)
 - [`pet-shop-fe`](../apps/pet-shop-fe)
 - [`pragmatic-calculations-fe`](../apps/pragmatic-calculations-fe)
@@ -446,6 +492,7 @@ Used directly by the applications:
 ### `vitest`
 
 Used directly by the applications:
+
 - [`nx-welcome-angular-fe`](../apps/nx-welcome/nx-welcome-angular-fe)
 - [`nx-welcome-vue-fe`](../apps/nx-welcome/nx-welcome-vue-fe)
 - [`pragmatic-calculations-fe`](../apps/pragmatic-calculations-fe)
@@ -456,4 +503,5 @@ Used directly by the applications:
 ### `webpack-cli`
 
 A peer dependency of:
+
 - `@nx/webpack` (optional)

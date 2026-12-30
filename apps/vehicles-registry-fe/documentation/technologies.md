@@ -4,24 +4,24 @@
 
 - CSS flexible box layout
 - CSS Houdini
-  - Custom Properties & Values
+    - Custom Properties & Values
 
 ## ECMAScript
 
 - ECMAScript 2018
-  - Spread operator.
+    - Spread operator.
 - ECMAScript 2017
-  - `async`, `await`.
-  - Trailing commas.
+    - `async`, `await`.
+    - Trailing commas.
 - ECMAScript 2015 (6)
-  - Arrow functions.
-  - `const`, `let`.
-  - Destructuring, object property shorthand.
-  - ES6 classes.
-  - ES6 collections:
-    - `Map`
-  - ES6 modules.
-  - Promises.
+    - Arrow functions.
+    - `const`, `let`.
+    - Destructuring, object property shorthand.
+    - ES6 classes.
+    - ES6 collections:
+        - `Map`
+    - ES6 modules.
+    - Promises.
 
 ## Pinia
 
@@ -71,11 +71,11 @@
 - `defineProps`
 
 - Reactivity API: Core
-  - `computed`
-  - `watch`
-  - `type ComputedRef`
+    - `computed`
+    - `watch`
+    - `type ComputedRef`
 - Reactivity API: Advanced
-  - `shallowRef`
+    - `shallowRef`
 
 - `createApp`
 - `defineComponent`
@@ -101,7 +101,7 @@
 ## Unknown
 
 - Vite?
-  - `import.meta.env.BASE_URL`
+    - `import.meta.env.BASE_URL`
 
 - `import.meta.dirname`
 

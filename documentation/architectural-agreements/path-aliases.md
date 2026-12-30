@@ -20,6 +20,7 @@ so when sorting in ascending order, internal imports will be placed after third-
 ### Explanation
 
 Group imports in the following order:
+
 - Import paths for third-party NPM packages.
 - Import paths for internal libraries.
 - Import paths for files specific to a particular project.
@@ -28,9 +29,11 @@ For a universal solution, we use alphabetical sorting. It is enough to consider 
 
 Import paths for third-party NPM packages can begin with letters of the English alphabet, digits, and the `@` character.
 The character codes can be calculated using JavaScript.
+
 ```javascript
 '@'.charCodeAt()
 ```
+
 Let’s take a look at the character code table.
 
 | character |  code |
@@ -43,6 +46,7 @@ Let’s take a look at the character code table.
 
 Therefore, to achieve our purpose, we need to start the aliases with characters whose code is greater than `122`.
 The character codes and the subsequent characters can be calculated using JavaScript.
+
 ```javascript
 const npmPackageNameCharacters = ['@', 'z', '9']
 const greatestNPMPackageNameCharacterCode = Math.max(...npmPackageNameCharacters.map(char => char.charCodeAt()))
@@ -88,11 +92,13 @@ There are a few character variants whose code is greater than the codes of the l
   But we can not use them with Vue because of [vue-loader's transform rules][vue-loader's transform rules].
 - `'{'` and `'}'` looks strange.
 - Microsoft Windows does not allow file names to be named using the '|' character.
-This means we have less to worry about ambiguity.
+  This means we have less to worry about ambiguity.
+
 So we use `'|'` for now.
 …and `~` sometimes.
 
 Other ideas:
+
 - `'¡'`, “Inverted Exclamation Mark”.
   It could be interpreted as an abbreviation for “internal” and/or “import”.
   The author of the idea has not seen any keyboards allow us to type `'¡'` with one key.
@@ -128,7 +134,7 @@ import { example2 } from '~integrator/example2'
 <script lang="ts" setup>
 import { computed } from 'vue'
 import AppUser from '||/integrator/ui/app-users/AppUser.vue'
-  
+
 // …
 </script>
 

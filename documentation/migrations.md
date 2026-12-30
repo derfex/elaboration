@@ -14,6 +14,7 @@ nx migrate <package>@<version>
 npm install --ignore-scripts
 nx migrate --run-migrations
 ```
+
 ### Check list
 
 - [ ] Angular compatibility: [Angular Nx version matrix][Angular Nx version matrix].
@@ -63,6 +64,7 @@ For `nx@22.7.12` to `nx@23.0.2` migration we have a conflict of our dependencies
 
 The problem is for `@nx/vue@23.0.2`.  
 Source: https://www.npmjs.com/package/@nx/vue/v/23.0.2?activeTab=code
+
 ```json
 {  
   "peerDependencies": {
@@ -72,6 +74,7 @@ Source: https://www.npmjs.com/package/@nx/vue/v/23.0.2?activeTab=code
   }
 }
 ```
+
 It seems that `vue-router`'s versions 4 and 5 are almost entirely backward compatible.
 
 2026-10-30: Solution: the version of `vue-router@5.0.3` was (temporary?) downgraded to `vue-router@^4.5.0`.  
@@ -91,4 +94,5 @@ https://pictogrammers.com/library/mdi/icon/plus
 
 
 [Angular Nx version matrix]: https://nx.dev/docs/technologies/angular/guides/angular-nx-version-matrix
+
 [Node Nx version matrix]: https://nx.dev/docs/technologies/node/introduction#requirements

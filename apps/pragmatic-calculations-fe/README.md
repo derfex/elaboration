@@ -15,6 +15,7 @@ As a buyer, I want to know the unit prices of goods so I can make a better purch
 Specify the `base` parameter in the `vite.config.mts` or `vite.config.ts` file.
 It will be used as a prefix for the files.
 For example:
+
 ```typescript
 export default defineConfig(() => ({
   base: '/portfolio/pragmatic-calculations/app/',
@@ -23,6 +24,7 @@ export default defineConfig(() => ({
 ```
 
 Run
+
 ```shell
 nx run pragmatic-calculations-fe:build
 ```
