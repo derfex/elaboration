@@ -3,15 +3,15 @@
 ## ECMAScript
 
 - ECMAScript 2018
-  - Spread operator.
+    - Spread operator.
 - ECMAScript 2017
-  - Trailing commas.
+    - Trailing commas.
 - ECMAScript 2015 (6)
-  - Arrow functions.
-  - `const`, `let`.
-  - Destructuring, object property shorthand.
-  - ES6 classes.
-  - ES6 modules.
+    - Arrow functions.
+    - `const`, `let`.
+    - Destructuring, object property shorthand.
+    - ES6 classes.
+    - ES6 modules.
 
 ## TypeScript
 
@@ -32,7 +32,7 @@
 - `it`
 
 - `vitest/config`
-  - `defineConfig`
+    - `defineConfig`
 
 ## Unknown
 
