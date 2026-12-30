@@ -18,21 +18,21 @@
 - `type ElementRef<…>`
 - `type OnInit`
 - Signals
-  - `computed`
-  - `input`
-  - `linkedSignal`
-  - `signal`
-  - `viewChild`
-  - `type InputSignal`
+    - `computed`
+    - `input`
+    - `linkedSignal`
+    - `signal`
+    - `viewChild`
+    - `type InputSignal`
 
 - `@angular/core/rxjs-interop`
-  - `takeUntilDestroyed`
-  - `toSignal`
+    - `takeUntilDestroyed`
+    - `toSignal`
 
 - `@angular/core/testing`
-  - `TestBed`
-  - `getTestBed`
-  - `type ComponentFixture`
+    - `TestBed`
+    - `getTestBed`
+    - `type ComponentFixture`
 
 ### `@angular/common`
 
@@ -40,20 +40,20 @@
 - `NgTemplateOutlet`
 
 - `@angular/common/http`
-  - `HttpClient`
-  - `provideHttpClient`
+    - `HttpClient`
+    - `provideHttpClient`
 
 - `@angular/common/http/testing`
-  - `HttpTestingController`
-  - `provideHttpClientTesting`
+    - `HttpTestingController`
+    - `provideHttpClientTesting`
 
 ### `@angular/platform-browser`
 
 - `bootstrapApplication`
 
 - `@angular/platform-browser/testing`
-  - `BrowserTestingModule`
-  - `platformBrowserTesting`
+    - `BrowserTestingModule`
+    - `platformBrowserTesting`
 
 ### `@angular/router`
 
@@ -64,11 +64,11 @@
 ### Templates
 
 - conditions:
-  - `@if`
-  - `@else`
+    - `@if`
+    - `@else`
 - cycles:
-  - `@for (… of …; track …)`
-  - `@empty`
+    - `@for (… of …; track …)`
+    - `@empty`
 - `<ng-container />`
 - `<ng-content />`
 - `<ng-template />`
@@ -78,31 +78,31 @@
 - CSS flexible box layout
 - CSS grid layout
 - CSS Houdini
-  - Custom Properties & Values
+    - Custom Properties & Values
 - `@keyframes`
 - `@media`
-  - `@media (… <= width)`
-  - `@media (hover: hover)`
-  - `@media (hover: none)`
-  - `@media (prefers-reduced-motion: no-preference)`
+    - `@media (… <= width)`
+    - `@media (hover: hover)`
+    - `@media (hover: none)`
+    - `@media (prefers-reduced-motion: no-preference)`
 
 ## ECMAScript
 
 - ECMAScript 2018
-  - Spread operator.
+    - Spread operator.
 - ECMAScript 2017
-  - `async`, `await`.
-  - Trailing commas.
+    - `async`, `await`.
+    - Trailing commas.
 - ECMAScript 2015 (6)
-  - Arrow functions.
-  - `const`, `let`.
-  - Destructuring, object property shorthand.
-  - ES6 classes.
-  - ES6 collections:
-    - `Map`
-    - `Set`
-  - ES6 modules.
-  - Promises.
+    - Arrow functions.
+    - `const`, `let`.
+    - Destructuring, object property shorthand.
+    - ES6 classes.
+    - ES6 collections:
+      - `Map`
+      - `Set`
+    - ES6 modules.
+    - Promises.
 
 ## RxJS
 
@@ -125,8 +125,8 @@
 ## SASS
 
 - conditions:
-  - `@if`
-  - `@else`
+    - `@if`
+    - `@else`
 - cycles: `@for $_i from $_a through $_b`
 - `@function`, `@return`
 - `@include`
@@ -155,8 +155,8 @@
 ## Web API
 
 - CSSOM view API
-  - `MediaQueryList`
-  - `MediaQueryListEvent`
+    - `MediaQueryList`
+    - `MediaQueryListEvent`
 - Console API
 - Web Storage API
 
