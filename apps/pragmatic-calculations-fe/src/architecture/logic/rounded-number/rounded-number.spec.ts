@@ -5,30 +5,20 @@ describe('calculateRoundedNumberParts', (): void => {
   it.each(tests)(
     "should return for numbers `%d`, `%d`, `%d` `essential='%s'` and `minor='%s'`",
     (number, afterPointEssentialCount, afterPointMinorCount, expectedEssential, expectedMinor): void => {
-      const result = calculateRoundedNumberParts(number, afterPointEssentialCount, afterPointMinorCount)
-      const condition = result.essential === expectedEssential && result.minor === expectedMinor
-      expect(condition).toBe(true)
+      expect(check(number, afterPointEssentialCount, afterPointMinorCount, expectedEssential, expectedMinor)).toBe(true)
     },
   )
 })
 
-const check = (
+function check(
   number: number,
   afterPointEssentialCount: number,
   afterPointMinorCount: number,
-  resultEssential: string,
-  resultMinor: string,
-): void => {
+  expectedEssential: string,
+  expectedMinor: string,
+): boolean {
   const result = calculateRoundedNumberParts(number, afterPointEssentialCount, afterPointMinorCount)
-  const condition = result.essential === resultEssential && result.minor === resultMinor
-  console.assert(condition, {
-    afterPointEssentialCount,
-    afterPointMinorCount,
-    number,
-    result,
-    resultEssential,
-    resultMinor,
-  })
+  return result.essential === expectedEssential && result.minor === expectedMinor
 }
 
 const tests = [
@@ -45,7 +35,3 @@ const tests = [
   [0.09900990099009901, 2, 4, '0.09', '9010'],
   [365, 0, 0, '365', ''],
 ] as const
-
-export function checkAll(): void {
-  tests.forEach((test: readonly [number, number, number, string, string]): void => check(...test))
-}
