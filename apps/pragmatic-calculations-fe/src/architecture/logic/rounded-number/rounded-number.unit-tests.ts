@@ -1,8 +1,15 @@
-import { describe, it } from 'vitest'
+import { describe, expect, it } from 'vitest'
 import { calculateRoundedNumberParts } from './rounded-number'
 
 describe('calculateRoundedNumberParts', (): void => {
-  it.todo('calculateRoundedNumberParts')
+  it.each(tests)(
+    "should return for numbers `%d`, `%d`, `%d` `essential='%s'` and `minor='%s'`",
+    (number, afterPointEssentialCount, afterPointMinorCount, expectedEssential, expectedMinor): void => {
+      const result = calculateRoundedNumberParts(number, afterPointEssentialCount, afterPointMinorCount)
+      const condition = result.essential === expectedEssential && result.minor === expectedMinor
+      expect(condition).toBe(true)
+    },
+  )
 })
 
 const check = (
@@ -24,10 +31,6 @@ const check = (
   })
 }
 
-export function checkAll(): void {
-  tests.forEach((test: readonly [number, number, number, string, string]): void => check(...test))
-}
-
 const tests = [
   [0, 2, 4, '0.00', '0000'],
   [0.1, 2, 4, '0.10', '0000'],
@@ -42,3 +45,7 @@ const tests = [
   [0.09900990099009901, 2, 4, '0.09', '9010'],
   [365, 0, 0, '365', ''],
 ] as const
+
+export function checkAll(): void {
+  tests.forEach((test: readonly [number, number, number, string, string]): void => check(...test))
+}
