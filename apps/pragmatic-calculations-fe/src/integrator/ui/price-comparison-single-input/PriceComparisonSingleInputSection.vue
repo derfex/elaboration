@@ -5,12 +5,12 @@ import PriceComparisonSingleInput from './PriceComparisonSingleInput.vue'
 
 // # Private configuration
 
-const calculatorLocaleStorageKey = 'pragmatic-calculations:price-comparison-v2→singleInputText'
+const calculatorLocalStorageKey = 'pragmatic-calculations:price-comparison-v2→singleInputText'
 const singleInputTextDefault = ''
 
 // # Uses in the template
 
-const singleInputTextLS = useLocalStorage(calculatorLocaleStorageKey, singleInputTextDefault)
+const singleInputTextLS = useLocalStorage(calculatorLocalStorageKey, singleInputTextDefault)
 const singleInputTextModel = shallowRef(singleInputTextLS.state.value)
 const singleInputHintText = 'ⓘ Type “{price} {package size} {optional comment}” lines and press “Parse”'
 const singleInputTextAreaPlaceholder = '89.99 950 milk A\n129.99 1500 milk B'
@@ -27,12 +27,12 @@ const reportInitialMessage = 'Here will be a report on the best prices.'
 const resetButtonText = 'Reset'
 const titleText = 'Price comparison: single input'
 
-const clearLocaleStorageButtonText = 'Clear locale storage'
-const clearLocaleStorageForCalculatorButtonText = 'Clear locale storage for the calculator'
-function clearLocaleStorageButtonClickHandler(): void {
+const clearLocalStorageButtonText = 'Clear local storage'
+const clearLocalStorageForCalculatorButtonText = 'Clear local storage for the calculator'
+function clearLocalStorageButtonClickHandler(): void {
   singleInputTextLS.clear()
 }
-function clearLocaleStorageForCalculatorButtonClickHandler(): void {
+function clearLocalStorageForCalculatorButtonClickHandler(): void {
   singleInputTextLS.removeItem()
 }
 </script>
@@ -57,18 +57,18 @@ function clearLocaleStorageForCalculatorButtonClickHandler(): void {
           />
           <div class="app-extra-buttons">
             <button
-              class="app-clear-locale-storage-for-calculator-button"
+              class="app-clear-local-storage-for-calculator-button"
               type="button"
-              @click="clearLocaleStorageForCalculatorButtonClickHandler"
+              @click="clearLocalStorageForCalculatorButtonClickHandler"
             >
-              {{ clearLocaleStorageForCalculatorButtonText }}
+              {{ clearLocalStorageForCalculatorButtonText }}
             </button>
             <button
-              class="app-clear-locale-storage-for-calculator-button"
+              class="app-clear-local-storage-for-calculator-button"
               type="button"
-              @click="clearLocaleStorageButtonClickHandler"
+              @click="clearLocalStorageButtonClickHandler"
             >
-              {{ clearLocaleStorageButtonText }}
+              {{ clearLocalStorageButtonText }}
             </button>
           </div>
         </div>
@@ -92,10 +92,10 @@ function clearLocaleStorageForCalculatorButtonClickHandler(): void {
   @include layout.app-layout_flex-column-mixin(16px)
 
 
-.app-clear-locale-storage-button
+.app-clear-local-storage-button
   @include buttons.app-interactive-standalone-buttons_button-secondary-mixin
 
-.app-clear-locale-storage-for-calculator-button
+.app-clear-local-storage-for-calculator-button
   @include buttons.app-interactive-standalone-buttons_button-secondary-mixin
 
 .app-extra-buttons
