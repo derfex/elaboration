@@ -11,6 +11,7 @@ Purposes of using path aliases, examples, configuration, etc. are described in
 > - The `~` character is used as a prefix to shorten the import paths of the application's files.
 
 Group imports in the following order:
+
 - Import paths for third-party NPM packages.
 - Import paths for internal libraries.
 - Import paths for files specific to a particular project (`derfex-profile`).
@@ -19,9 +20,11 @@ For a universal solution, we use alphabetical sorting. It is enough to consider 
 
 Import paths for third-party NPM packages can begin with letters of the English alphabet, digits, and the `@` character.
 The character codes can be calculated using JavaScript.
+
 ```javascript
 '@'.charCodeAt()
 ```
+
 Let’s take a look at the character code table.
 
 | character |  code |
@@ -34,6 +37,7 @@ Let’s take a look at the character code table.
 
 Therefore, to achieve our purpose, we need to start the aliases with characters whose code is greater than `122`.
 The character codes and the subsequent characters can be calculated using JavaScript.
+
 ```javascript
 const npmPackageNameCharacters = ['@', 'z', '9']
 const greatestNPMPackageNameCharacterCode = Math.max(...npmPackageNameCharacters.map(char => char.charCodeAt()))
@@ -77,10 +81,12 @@ There are a few character variants whose code is greater than the codes of the l
 - Aliases with `'~'` looks good.
 - `'{'` and `'}'` looks strange.
 - Microsoft Windows does not allow file names to be named using the '|' character.
-This means we have less to worry about ambiguity.
+  This means we have less to worry about ambiguity.
+
 So we use `'|'` and `'~'` for now.
 
 Other ideas:
+
 - `'¡'`, “Inverted Exclamation Mark”.
   It could be interpreted as an abbreviation for “internal” and/or “import”.
   The author of the idea has not seen any keyboards allow us to type `'¡'` with one key.
@@ -100,4 +106,5 @@ Examples are described in
 
 
 [root-documentation-path-aliases]: ../../../documentation/architectural-agreements/path-aliases.md
+
 [root-documentation-path-aliases:examples]: ../../../documentation/architectural-agreements/path-aliases.md#Examples

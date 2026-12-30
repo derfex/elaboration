@@ -3,16 +3,16 @@
 ## ECMAScript
 
 - ECMAScript 2018
-  - Spread operator.
+    - Spread operator.
 - ECMAScript 2017
-  - `async`, `await`.
-  - Trailing commas.
+    - `async`, `await`.
+    - Trailing commas.
 - ECMAScript 2015 (6)
-  - Arrow functions.
-  - `const`, `let`.
-  - Object property shorthand.
-  - ES6 modules.
-  - Promises.
+    - Arrow functions.
+    - `const`, `let`.
+    - Object property shorthand.
+    - ES6 modules.
+    - Promises.
 
 ## Nx
 

@@ -7,7 +7,7 @@
         - Neutral palette
             <details>
                 <summary>Examples</summary>
-                
+
                 Pattern: `--app-color-primitive--<name>`.
                 `--app-color-primitive--white`
                 `--app-color-primitive--gray-001`

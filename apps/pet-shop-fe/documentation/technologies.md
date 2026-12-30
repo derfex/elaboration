@@ -13,31 +13,31 @@
 - `type ApplicationConfig`
 - `type OnInit`
 - Signals
-  - `computed`
-  - `effect`
-  - `input`
-  - `output`
-  - `signal`
+    - `computed`
+    - `effect`
+    - `input`
+    - `output`
+    - `signal`
 
 - `@angular/core/rxjs-interop`
-  - `takeUntilDestroyed`
+    - `takeUntilDestroyed`
 
 - `@angular/core/testing`
-  - `TestBed`
-  - `getTestBed`
-  - `type ComponentFixture`
+    - `TestBed`
+    - `getTestBed`
+    - `type ComponentFixture`
 
 ### `@angular/cdk`
 
 - `@angular/cdk/collections`
-  - `SelectionModel`
-  - `type SelectionChange`
+    - `SelectionModel`
+    - `type SelectionChange`
 
 ### `@angular/common`
 
 - `@angular/common/http`
-  - `HttpClient`
-  - `provideHttpClient`
+    - `HttpClient`
+    - `provideHttpClient`
 
 ### `@angular/forms`
 
@@ -48,8 +48,8 @@
 - `bootstrapApplication`
 
 - `@angular/platform-browser-dynamic/testing`, deprecated
-  - `BrowserDynamicTestingModule`
-  - `platformBrowserDynamicTesting`
+    - `BrowserDynamicTestingModule`
+    - `platformBrowserDynamicTesting`
 
 ### `@angular/router`
 
@@ -60,10 +60,10 @@
 ### Templates
 
 - conditions:
-  - `@if`
-  - `@else`
+    - `@if`
+    - `@else`
 - cycles:
-  - `@for (… of …; track …)`
+    - `@for (… of …; track …)`
 
 ## CSS
 
@@ -72,20 +72,20 @@
 ## ECMAScript
 
 - ECMAScript 2018
-  - Spread operator.
+    - Spread operator.
 - ECMAScript 2017
-  - `async`, `await`.
-  - Trailing commas.
+    - `async`, `await`.
+    - Trailing commas.
 - ECMAScript 2015 (6)
-  - Arrow functions.
-  - `const`, `let`.
-  - Destructuring, object property shorthand.
-  - ES6 classes.
-  - ES6 collections:
-    - `Map`
-    - `Set`
-  - ES6 modules.
-  - Promises.
+    - Arrow functions.
+    - `const`, `let`.
+    - Destructuring, object property shorthand.
+    - ES6 classes.
+    - ES6 collections:
+        - `Map`
+        - `Set`
+    - ES6 modules.
+    - Promises.
 
 ## RxJS
 

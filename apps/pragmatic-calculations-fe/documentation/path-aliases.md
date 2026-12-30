@@ -16,6 +16,7 @@ Purposes of using path aliases:
 > - The `|@elaboration/` characters are used to shorten the import paths of internal libraries.
 
 Group imports in the following order:
+
 - Import paths for third-party NPM packages.
 - Import paths for internal libraries.
 - Import paths for files specific to a particular project.
