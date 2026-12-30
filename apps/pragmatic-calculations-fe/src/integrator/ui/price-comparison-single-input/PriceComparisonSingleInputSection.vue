@@ -27,8 +27,8 @@ const reportInitialMessage = 'Here will be a report on the best prices.'
 const resetButtonText = 'Reset'
 const titleText = 'Price comparison: single input'
 
-const clearLocalStorageButtonText = 'Clear locale storage'
-const clearLocalStorageForCalculatorButtonText = 'Clear locale storage for the calculator'
+const clearLocalStorageButtonText = 'Clear local storage'
+const clearLocalStorageForCalculatorButtonText = 'Clear local storage for the calculator'
 function clearLocalStorageButtonClickHandler(): void {
   singleInputTextLS.clear()
 }
