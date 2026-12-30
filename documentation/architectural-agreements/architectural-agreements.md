@@ -12,4 +12,5 @@ See also: [path-aliases][path-aliases].
 
 
 [glossary:coupling]: glossary.md#Coupling
+
 [path-aliases]: path-aliases.md

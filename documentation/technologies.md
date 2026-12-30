@@ -1,6 +1,7 @@
 # Elaboration (web front-end and node). Technologies. Used
 
 Goals:
+
 - Track the technologies being used.
 - Identify outdated technologies that should be replaced.
 
@@ -29,29 +30,29 @@ Goals:
 - `type ElementRef<…>`
 - `type OnInit`
 - Signals
-  - `computed`
-  - `effect`
-  - `input`
-  - `linkedSignal`
-  - `output`
-  - `signal`
-  - `viewChild`
-  - `type InputSignal`
+    - `computed`
+    - `effect`
+    - `input`
+    - `linkedSignal`
+    - `output`
+    - `signal`
+    - `viewChild`
+    - `type InputSignal`
 
 - `@angular/core/rxjs-interop`
-  - `takeUntilDestroyed`
-  - `toSignal`
+    - `takeUntilDestroyed`
+    - `toSignal`
 
 - `@angular/core/testing`
-  - `TestBed`
-  - `getTestBed`
-  - `type ComponentFixture`
+    - `TestBed`
+    - `getTestBed`
+    - `type ComponentFixture`
 
 ### `@angular/cdk`
 
 - `@angular/cdk/collections`
-  - `SelectionModel`
-  - `type SelectionChange`
+    - `SelectionModel`
+    - `type SelectionChange`
 
 ### `@angular/common`
 
@@ -60,12 +61,12 @@ Goals:
 - `NgTemplateOutlet`
 
 - `@angular/common/http`
-  - `HttpClient`
-  - `provideHttpClient`
+    - `HttpClient`
+    - `provideHttpClient`
 
 - `@angular/common/http/testing`
-  - `HttpTestingController`
-  - `provideHttpClientTesting`
+    - `HttpTestingController`
+    - `provideHttpClientTesting`
 
 ### `@angular/forms`
 
@@ -78,12 +79,12 @@ Goals:
 - `type SafeResourceUrl`
 
 - `@angular/platform-browser/testing`
-  - `BrowserTestingModule`
-  - `platformBrowserTesting`
+    - `BrowserTestingModule`
+    - `platformBrowserTesting`
 
 - `@angular/platform-browser-dynamic/testing`, deprecated
-  - `BrowserDynamicTestingModule`
-  - `platformBrowserDynamicTesting`
+    - `BrowserDynamicTestingModule`
+    - `platformBrowserDynamicTesting`
 
 ### `@angular/router`
 
@@ -94,11 +95,11 @@ Goals:
 ### Templates
 
 - conditions:
-  - `@if`
-  - `@else`
+    - `@if`
+    - `@else`
 - cycles:
-  - `@for (… of …; track …)`
-  - `@empty`
+    - `@for (… of …; track …)`
+    - `@empty`
 - `@defer`
 - `<ng-container />`
 - `<ng-content />`
@@ -108,37 +109,37 @@ Goals:
 
 - CSS flexible box layout
 - CSS grid layout
-  - `grid-template-columns: subgrid`
+    - `grid-template-columns: subgrid`
 - CSS Houdini
-  - Custom Properties & Values
+    - Custom Properties & Values
 - `@keyframes`
 - `@media`
-  - `@media (min-width: …)`
-  - `@media (… <= width)`
-  - `@media (… < width)`, `@media (width > …)`
-  - `@media (hover: hover)`
-  - `@media (hover: none)`
-  - `@media (prefers-reduced-motion: no-preference)`
-  - `@media screen`
+    - `@media (min-width: …)`
+    - `@media (… <= width)`
+    - `@media (… < width)`, `@media (width > …)`
+    - `@media (hover: hover)`
+    - `@media (hover: none)`
+    - `@media (prefers-reduced-motion: no-preference)`
+    - `@media screen`
 - `field-sizing: content`
 
 ## ECMAScript
 
 - ECMAScript 2018
-  - Spread operator.
+    - Spread operator.
 - ECMAScript 2017
-  - `async`, `await`.
-  - Trailing commas.
+    - `async`, `await`.
+    - Trailing commas.
 - ECMAScript 2015 (6)
-  - Arrow functions.
-  - `const`, `let`.
-  - Destructuring, object property shorthand.
-  - ES6 classes.
-  - ES6 collections:
-    - `Map`
-    - `Set`
-  - ES6 modules.
-  - Promises.
+    - Arrow functions.
+    - `const`, `let`.
+    - Destructuring, object property shorthand.
+    - ES6 classes.
+    - ES6 collections:
+        - `Map`
+        - `Set`
+    - ES6 modules.
+    - Promises.
 
 ## Nest
 
@@ -168,8 +169,8 @@ Goals:
 ## Node
 
 - `'node:fs/promises'`
-  - `access`
-  - `constants`
+    - `access`
+    - `constants`
 - `'node:path'`
 
 - `__dirname`
@@ -224,8 +225,8 @@ Goals:
 ## SASS
 
 - conditions:
-  - `@if`
-  - `@else`
+    - `@if`
+    - `@else`
 - cycles: `@for $_i from $_a through $_b`
 - `@function`, `@return`
 - `@include`
@@ -271,7 +272,7 @@ Goals:
 - `type Mock`
 
 - `vitest/config`
-  - `defineConfig`
+    - `defineConfig`
 
 ## Vue
 
@@ -286,14 +287,14 @@ Goals:
 - `defineProps`
 
 - Reactivity API: Core
-  - `computed`
-  - `ref`
-  - `watch`
-  - `watchEffect`
-  - `type ComputedRef`
+    - `computed`
+    - `ref`
+    - `watch`
+    - `watchEffect`
+    - `type ComputedRef`
 - Reactivity API: Advanced
-  - `shallowRef`
-  - `type ShallowRef`
+    - `shallowRef`
+    - `type ShallowRef`
 
 - `createApp`
 - `defineComponent`
@@ -315,14 +316,14 @@ Goals:
 ## Web API
 
 - CSSOM view API
-  - `MediaQueryList`
-  - `MediaQueryListEvent`
+    - `MediaQueryList`
+    - `MediaQueryListEvent`
 - Console API
 - Web Storage API
 
 ## Unknown
 
 - Vite?
-  - `import.meta.env.BASE_URL`
+    - `import.meta.env.BASE_URL`
 
 - `import.meta.dirname`
