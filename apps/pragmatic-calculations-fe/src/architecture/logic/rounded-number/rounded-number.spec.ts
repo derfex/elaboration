@@ -1,4 +1,9 @@
+import { describe, it } from 'vitest'
 import { calculateRoundedNumberParts } from './rounded-number'
+
+describe('calculateRoundedNumberParts', (): void => {
+  it.todo('calculateRoundedNumberParts')
+})
 
 const check = (
   number: number,
