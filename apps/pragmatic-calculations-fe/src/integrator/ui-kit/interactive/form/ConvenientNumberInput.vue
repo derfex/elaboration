@@ -165,7 +165,7 @@ function _updateModels(number: number): void {
 <style lang="sass" scoped>
 @use '../../ui-kit'
 @use '../buttons'
-@use 'form'
+@use './form'
 
 .app-component-independent-root
   display: grid
