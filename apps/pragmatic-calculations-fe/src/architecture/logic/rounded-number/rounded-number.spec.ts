@@ -1,6 +1,10 @@
 import { describe, it } from 'vitest'
 import { calculateRoundedNumberParts } from './rounded-number'
 
+describe('calculateRoundedNumberParts', (): void => {
+  it.todo('calculateRoundedNumberParts')
+})
+
 const check = (
   number: number,
   afterPointEssentialCount: number,
@@ -38,7 +42,3 @@ const tests = [
   [0.09900990099009901, 2, 4, '0.09', '9010'],
   [365, 0, 0, '365', ''],
 ] as const
-
-describe('calculateRoundedNumberParts', (): void => {
-  it.todo('calculateRoundedNumberParts')
-})
