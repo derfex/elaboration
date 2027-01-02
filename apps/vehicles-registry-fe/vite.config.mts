@@ -16,9 +16,6 @@ export default defineConfig(
       port: 4300,
     },
     build: {
-      commonjsOptions: {
-        transformMixedEsModules: true,
-      },
       emptyOutDir: true,
       outDir: '../../dist/apps/vehicles-registry-fe',
       reportCompressedSize: true,

@@ -6,7 +6,7 @@ import { viteStaticCopy } from 'vite-plugin-static-copy'
 
 // https://vitejs.dev/config
 export default defineConfig(
-  ({ command }): UserConfig => ({
+  ({ command }: ConfigEnv): UserConfig => ({
     cacheDir: '../../node_modules/.vite/apps/pragmatic-calculations-fe',
     server: {
       host: 'localhost',
@@ -17,9 +17,6 @@ export default defineConfig(
       port: 4300,
     },
     build: {
-      commonjsOptions: {
-        transformMixedEsModules: true,
-      },
       emptyOutDir: true,
       outDir: '../../dist/apps/pragmatic-calculations-fe',
       reportCompressedSize: true,
