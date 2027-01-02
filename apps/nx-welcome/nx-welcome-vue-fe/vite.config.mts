@@ -15,9 +15,6 @@ export default defineConfig(
       port: 4300,
     },
     build: {
-      commonjsOptions: {
-        transformMixedEsModules: true,
-      },
       emptyOutDir: true,
       outDir: '../../../dist/apps/nx-welcome/nx-welcome-vue-fe',
       reportCompressedSize: true,
